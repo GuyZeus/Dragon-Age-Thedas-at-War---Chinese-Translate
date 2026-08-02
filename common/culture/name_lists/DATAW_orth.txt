@@ -1,0 +1,177 @@
+name_list_ander = {
+
+	cadet_dynasty_names = {
+		"dynn_Augustin"
+		"dynn_Babenberg"
+		"dynn_Bach"
+		"dynn_Bauer"
+		"dynn_Bluome"
+		"dynn_Brauchitsch"
+		"dynn_Dernheim"
+		"dynn_Gaspin"
+		"dynn_Grelle"
+		"dynn_Grunsmann"
+		"dynn_Hainaut"
+		"dynn_Kaunitz"
+		"dynn_Orlamunde"
+		"dynn_Pernstein"
+		"dynn_Pontival"
+		"dynn_Reiniger"
+		"dynn_Roes"
+		"dynn_Rubsamen"
+		"dynn_Suerbeer"
+		"dynn_Verschel"
+		{ "dynnp_von" "dynn_Eichweill" }
+		{ "dynnp_von" "dynn_Fenhold" }
+		{ "dynnp_von" "dynn_Geltberg" }
+		{ "dynnp_von" "dynn_Hossberg" }
+		{ "dynnp_von" "dynn_Kassel" }
+		{ "dynnp_von" "dynn_Lavendel" }
+		{ "dynnp_von" "dynn_Laysh" }
+		{ "dynnp_von" "dynn_Nordbotten" }
+		{ "dynnp_von" "dynn_Sundarin" }
+		"dynn_Voss"
+		"dynn_Weimar"
+	}
+
+	dynasty_names = {
+		"dynn_Augustin"
+		"dynn_Babenberg"
+		"dynn_Bach"
+		"dynn_Bauer"
+		"dynn_Bluome"
+		"dynn_Brauchitsch"
+		"dynn_Dernheim"
+		"dynn_Gaspin"
+		"dynn_Grelle"
+		"dynn_Grunsmann"
+		"dynn_Hainaut"
+		"dynn_Kaunitz"
+		"dynn_Orlamunde"
+		"dynn_Pernstein"
+		"dynn_Pontival"
+		"dynn_Reiniger"
+		"dynn_Roes"
+		"dynn_Rubsamen"
+		"dynn_Suerbeer"
+		"dynn_Verschel"
+		{ "dynnp_von" "dynn_Eichweill" }
+		{ "dynnp_von" "dynn_Fenhold" }
+		{ "dynnp_von" "dynn_Geltberg" }
+		{ "dynnp_von" "dynn_Hossberg" }
+		{ "dynnp_von" "dynn_Kassel" }
+		{ "dynnp_von" "dynn_Lavendel" }
+		{ "dynnp_von" "dynn_Laysh" }
+		{ "dynnp_von" "dynn_Nordbotten" }
+		{ "dynnp_von" "dynn_Sundarin" }
+		"dynn_Voss"
+		"dynn_Weimar"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			安德耶斯 安斯厄尔 阿克厄尔
+			布阿尔德厄沃因 布阿斯伊安 布厄尔恩德 布伊阿乌斯
+			德厄特尔厄弗
+			埃尔弗阿斯 厄沃阿尔德
+			弗耶德阿尔
+			格厄尔尔阿什 格厄格奥尔 格伊夫奥德
+			赫安斯厄尔 赫厄恩阿乌尔特 赫奥尔德恩
+			吉阿克奥布 吉安克奥 吉奥赫安恩
+			克奥恩尔阿德
+			尔厄赫奥尔 尔厄奥恩伊德阿斯
+			奥特奥 奥特因 奥斯阿尔
+			尔艾姆温德 尔恩克 尔乌普厄尔特
+			斯厄克阿赫
+			夫厄尔克厄尔
+			沃伊尔赫厄尔姆 沃伊利厄姆
+		}
+		1 = { #Filler names
+			阿德阿尔布厄尔奥 阿德阿尔布厄尔特 阿德阿尔格奥德 阿德阿尔赫阿尔 阿德阿姆 阿德厄姆阿尔 阿德奥尔弗 阿尔阿尔伊什 阿尔布厄尔伊什 阿尔布尔厄克赫特 阿姆阿德厄斯 阿姆阿尔尔伊什 安恩奥 
+			安斯格阿尔 阿尔克赫厄姆阿尔德 阿尔恩奥尔德 阿尔恩乌尔弗 奥格乌斯因 
+			布阿尔德阿尔伊什 布阿尔德奥姆阿尔 布阿尔德乌尔 布厄尔阿尔 布厄尔厄恩格阿尔 布厄尔恩赫阿尔 布厄尔特赫奥尔德 布乌恩奥 布乌尔克赫阿尔 
+			克赫尔伊斯奥弗厄尔 
+		    德耶特厄尔 德耶特姆阿尔 德耶特普奥尔德 德耶特伊什 德耶特因 德奥格奥 
+			厄布阿尔阿尔 厄格伊恩奥尔弗 厄赫尔恩弗耶德 厄克布厄尔特 厄克克厄赫阿尔 厄姆厄尔尔伊什 厄姆伊什 厄姆厄尔伊什 厄姆温德 厄恩格厄尔布厄尔特 厄尔伊什 厄尔恩斯特 厄兹兹奥 
+			弗阿尔阿布厄尔特 弗厄尔德伊恩阿恩德 弗伊尔伊布厄尔特 弗奥尔克赫阿尔 弗奥尔克姆阿尔 弗奥尔姆阿尔 弗安兹 弗耶德伊什 
+			格奥茨厄尔因 格厄布赫阿尔 格厄奥尔格 格厄尔阿尔 格伊斯厄尔布厄尔特 格奥特特弗尔耶德 格奥特特赫阿尔 格奥特特斯克赫阿尔克 格奥茨厄尔奥 格温特阿姆 格温兹厄尔因 格温斯厄尔 
+			赫安斯 赫阿尔特姆安恩 赫阿尔特沃伊格 赫阿尔德沃因 赫阿特奥 赫安尔伊什 赫厄尔弗厄尔伊什 赫厄尔伊布厄尔特 赫厄尔姆安恩 赫厄尔奥尔德 赫厄斯奥 赫奥格厄尔 赫乌格奥 赫乌姆厄尔特 赫乌普奥尔德 
+			伊沃奥 
+			吉乌尔格恩 
+			克阿尔尔 克阿尔尔姆安恩 克阿斯阿尔 克乌恩奥 
+			尔阿姆厄尔特 尔安德奥尔弗 尔厄奥普奥尔德 尔尤德奥尔弗 尔尤特布厄尔特 尔尤特布尔安德 尔尤特普奥尔德 尔奥斯阿尔 尔乌德奥尔弗 尔乌德伊格 尔乌特布厄尔特 
+			姆阿尼乌斯 姆阿恩厄格奥尔德 姆安弗厄德 姆阿尔克沃阿尔 姆阿尔特因 姆阿特特赫亚斯 姆厄格因赫阿尔 姆厄格因赫厄尔 姆安赫阿尔 姆伊什厄尔 姆伊尔奥 
+			恩伊克奥尔奥斯 恩奥尔布厄尔特 
+			奥特布厄尔特 
+			普厄特厄尔 弗伊尔伊普 普奥普奥 
+			尔阿德布奥特 尔厄格伊恩阿尔 尔安赫阿尔 尔安赫奥尔德 尔乌德奥尔弗 尔乌普厄克赫特 尔乌特格厄尔 
+			斯耶格弗尔耶德 斯耶格阿尔 斯耶格姆温德 斯伊格伊斯温德 斯伊姆翁 斯厄弗安 
+			特阿格伊恩奥 斯阿什乌尔弗 斯安克乌尔弗 斯厄奥德奥尔伊什 斯耶特姆阿尔 斯奥姆阿斯 
+			乌德阿尔尔伊什 乌尔尔伊什 
+			夫伊克特奥尔 
+			沃阿尔德厄姆阿尔 沃阿尔尔阿姆 沃阿尔特赫厄尔 沃阿尔特厄尔 沃厄尔弗 沃恩兹厄尔 沃厄尔恩赫阿尔 沃厄尔恩厄尔 沃伊德奥 沃伊格厄尔伊什 沃伊尔布厄尔特 沃奥尔弗格昂 沃奥尔弗尔阿姆 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+		    阿德厄尔赫埃德 安克
+			布厄尔伊斯 
+			克阿特因 克阿尔阿
+			厄利阿 厄姆伊尔亚
+			格伊斯厄尔德阿 格温德阿
+			赫厄尔姆伊恩厄
+			伊德阿
+			吉阿恩阿
+			克奥尔因恩
+			尔耶斯
+			姆阿尔伊沃恩 姆阿尔尔伊斯 姆阿尔特阿 姆伊尔阿 姆伊恩阿
+			恩阿尔伊克阿 
+			普阿德因
+			特阿尔伊斯阿 斯耶 
+			乌尔斯阿 乌夫阿什阿
+			沃伊尔尔赫厄姆伊恩阿 
+		}
+		1 = { #Filler names
+			阿德厄尔阿 阿德厄尔因德 阿格阿斯 阿尼厄斯 阿尔布厄尔阿德 阿姆阿尔布厄尔格阿 阿姆阿尔耶
+			布阿尔布阿尔阿 布耶特伊克 布厄恩厄德伊克特阿 布厄尔克赫特 布厄尔特阿 布温赫伊尔德 
+			克厄克伊尔耶 克赫尔伊斯伊恩厄 克奥斯伊尔德阿 
+			德奥尔奥斯耶 
+			厄尔伊斯阿布厄斯 厄姆阿 厄恩格厄尔特尔奥德 厄尔姆恩阿尔 厄弗厄姆亚 
+			弗伊德阿 弗耶德伊克阿 
+			格厄尔布厄尔格阿 格厄尔伊尔德 格厄尔特尔乌德 格伊斯厄尔阿 格乌德温 格温赫伊尔德阿 
+			赫厄德伊格 赫埃克 赫埃尔沃伊夫阿 赫厄尔厄恩厄 赫厄尔格阿 赫厄姆阿 赫恩尔伊克 赫艾尔沃伊格 赫伊尔德厄布乌尔格 赫伊尔德厄格阿尔 
+			伊尔斯阿 伊恩格阿 伊恩格厄尔特尔乌德 伊尔姆厄尔 伊尔姆厄尔特尔乌德 伊尔姆格阿尔 伊斯恩特乌德 
+			吉乌特阿 
+			克阿尔尔奥特 克阿斯阿尔伊恩阿 克阿尔阿 克厄姆恩特亚 克奥恩斯特安兹 克耶姆赫伊尔德 克乌恩伊格温德 
+			尔韦特格阿尔 
+			姆阿尔格阿尔厄特 姆阿尔亚 姆厄克赫特赫伊尔德 
+			奥德阿 奥斯厄尔伊尔德 
+			尔伊什阿尔阿 尔伊什恩兹阿 尔伊克赫沃阿尔阿 尔奥姆伊尔德阿 
+			斯厄尔伊尔德阿 斯奥弗耶 斯伊布伊耶 
+			特乌德 
+			乌尔尔伊克 乌尔斯乌尔阿 乌特 
+			沃阿尔普乌尔格阿 沃伊尔赫厄尔姆伊恩阿 沃伊尔特尔乌德 沃因弗伊德阿 沃乌尔弗赫伊尔德 
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_von"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_great_company" coat_of_arms = "mc_great_company" }
+		{ name = "mercenary_company_ander_company" }
+		{ name = "mercenary_company_thuringian_blades" }
+		{ name = "mercenary_company_rhenish_band" }
+		{ name = "mercenary_company_new_orths" }
+	}
+}

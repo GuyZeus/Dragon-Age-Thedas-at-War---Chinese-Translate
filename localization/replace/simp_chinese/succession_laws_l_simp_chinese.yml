@@ -1,0 +1,11 @@
+﻿l_simp_chinese:
+ saxon_elective_succession_law:1 "Landsmeet"
+ saxon_elective_succession_law_subname:0 "Elective"
+ saxon_elective_succession_law_effects:1 "[ruler|E]以及位于[title|E]之下、隶属于一或两级[ranks|E]的所有直系成年[de_jure|E]封臣，可从他们之中最[powerful_vassal|E]者、统治者的[legitimate|E]子女，以及任何其他符合条件的[claimant|E]中提名一位[title_heir|E]。"
+ tooltip_landsmeet_diplomacy_vote_strength:0 "说服 $VALUE|=+0$"
+ tooltip_landsmeet_martial_vote_strength:0 "威力 $VALUE|=+0$"
+ tooltip_landsmeet_intrigue_vote_strength:0 "胁迫 $VALUE|=+0$"
+ saxon_elective_candidates:0 "近亲、宣称者与封臣"
+ saxon_elective_candidates_tooltip:1 "要在议会会议下成为有效候选人，角色须满足以下任一条件：\n$EFFECT_LIST_BULLET$身为现任统治者的[close_family|E]成员，且不在神权制或共和制的继承序列中\n$EFFECT_LIST_BULLET$身为该头衔的[claimant|E]，且不在神权制或共和制的继承序列中。候选人的子女不可被提名\n$EFFECT_LIST_BULLET$身为该头衔的[powerful_vassal_powerful|E][de_jure]封建封臣"
+ saxon_elective_electors:0 "$feudal_elective_electors$"
+ saxon_elective_electors_tooltip:0 "要在议会会议下成为有效的[elector|E]，封臣须满足以下全部条件：\n$EFFECT_LIST_BULLET$为该头衔的法理封臣\n$EFFECT_LIST_BULLET$不得为男爵\n$EFFECT_LIST_BULLET$不得为无能者"

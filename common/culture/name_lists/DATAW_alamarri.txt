@@ -1,0 +1,3628 @@
+
+name_list_avvar = {
+
+	cadet_dynasty_names = {
+		"dynn_Axe_Eyes"
+		"dynn_Bear_Claw"
+		"dynn_Bear_Paw"
+		"dynn_Bear_Rune"
+		"dynn_Bear_Tooth"
+		"dynn_Blood_Axe"
+		"dynn_Blood_Beak"
+		"dynn_Blood_Bear"
+		"dynn_Blood_Crow"
+		"dynn_Blood_Eagle"
+		"dynn_Blood_Elk"
+		"dynn_Blood_Falcon"
+		"dynn_Blood_Fang"
+		"dynn_Blood_Hawk"
+		"dynn_Blood_Holm"
+		"dynn_Blood_Mace"
+		"dynn_Blood_Maul"
+		"dynn_Blood_Paw"
+		"dynn_Blood_Raven"
+		"dynn_Blood_Rune"
+		"dynn_Blood_Sky"
+		"dynn_Blood_Spear"
+		"dynn_Blood_Stone"
+		"dynn_Blood_Sun"
+		"dynn_Blood_Sword"
+		"dynn_Blood_Tooth"
+		"dynn_Blood_Wing"
+		"dynn_Blood_Wolf"
+		"dynn_Chill_Wind"
+		"dynn_Cloud_Bear"
+		"dynn_Cloud_Deer"
+		"dynn_Cloud_Eagle"
+		"dynn_Cloud_Fox"
+		"dynn_Cloud_Home"
+		"dynn_Cloud_Ram"
+		"dynn_Cloud_Reach"
+		"dynn_Cloud_Rune"
+		"dynn_Cloud_Sheep"
+		"dynn_Cloud_Talon"
+		"dynn_Cloud_Wing"
+		"dynn_Crow_Eyed"
+		"dynn_Crow_Wind"
+		"dynn_Dark_Axe"
+		"dynn_Dark_Bear"
+		"dynn_Dark_Beard"
+		"dynn_Dark_Blood"
+		"dynn_Dark_Claw"
+		"dynn_Dark_Crow"
+		"dynn_Dark_Dragon"
+		"dynn_Dark_Elk"
+		"dynn_Dark_Eyed"
+		"dynn_Dark_Fang"
+		"dynn_Dark_Fennec"
+		"dynn_Dark_Fire"
+		"dynn_Dark_Forest"
+		"dynn_Dark_Fox"
+		"dynn_Dark_Hammer"
+		"dynn_Dark_Hand"
+		"dynn_Dark_Heart"
+		"dynn_Dark_Hill"
+		"dynn_Dark_Holm"
+		"dynn_Dark_Owl"
+		"dynn_Dark_Peak"
+		"dynn_Dark_Reach"
+		"dynn_Dark_Rune"
+		"dynn_Dark_Sheep"
+		"dynn_Dark_Sky"
+		"dynn_Dark_Song"
+		"dynn_Dark_Spirit"
+		"dynn_Dark_Stone"
+		"dynn_Dark_Sun"
+		"dynn_Dark_Talon"
+		"dynn_Dark_Wolf"
+		"dynn_Dark_Wood"
+		"dynn_Dragon_Blood"
+		"dynn_Dragon_Fire"
+		"dynn_Dragon_Sky"
+		"dynn_Eagle_Hill"
+		"dynn_Eagle_Sky"
+		"dynn_Eagle_Talon"
+		"dynn_Eagle_Wind"
+		"dynn_Eagle_Wing"
+		"dynn_Falcon_Claw"
+		"dynn_Falcon_Eye"
+		"dynn_Falcon_Eyed"
+		"dynn_Falcon_Eyes"
+		"dynn_Falcon_Fire"
+		"dynn_Falcon_Wind"
+		"dynn_Falcon_Wing"
+		"dynn_Fang_Hold"
+		"dynn_Fang_Rune"
+		"dynn_Fennec_Blood"
+		"dynn_Fennec_Claw"
+		"dynn_Fennec_Eye"
+		"dynn_Fennec_Fang"
+		"dynn_Fennec_Fire"
+		"dynn_Fennec_Paw"
+		"dynn_Fennec_Rune"
+		"dynn_Fire_Axe"
+		"dynn_Fire_Crow"
+		"dynn_Fire_Eyed"
+		"dynn_Fire_Eyes"
+		"dynn_Fire_Hart"
+		"dynn_Fire_Heart"
+		"dynn_Fire_Mead"
+		"dynn_Fire_Sky"
+		"dynn_Fire_Stone"
+		"dynn_Fire_Wind"
+		"dynn_Flame_Rune"
+		"dynn_Flame_Sword"
+		"dynn_Fox_Eyed"
+		"dynn_Frost_Axe"
+		"dynn_Frost_Beard"
+		"dynn_Frost_Blood"
+		"dynn_Frost_Claw"
+		"dynn_Frost_Crow"
+		"dynn_Frost_Deer"
+		"dynn_Frost_Dragon"
+		"dynn_Frost_Eagle"
+		"dynn_Frost_Elk"
+		"dynn_Frost_Eyed"
+		"dynn_Frost_Eyes"
+		"dynn_Frost_Falcon"
+		"dynn_Frost_Fang"
+		"dynn_Frost_Fennec"
+		"dynn_Frost_Fire"
+		"dynn_Frost_Forest"
+		"dynn_Frost_Goat"
+		"dynn_Frost_Hammer"
+		"dynn_Frost_Hand"
+		"dynn_Frost_Hart"
+		"dynn_Frost_Heart"
+		"dynn_Frost_Hill"
+		"dynn_Frost_Hold"
+		"dynn_Frost_Holm"
+		"dynn_Frost_Lion"
+		"dynn_Frost_Mace"
+		"dynn_Frost_Maul"
+		"dynn_Frost_Mead"
+		"dynn_Frost_Owl"
+		"dynn_Frost_Paw"
+		"dynn_Frost_Peak"
+		"dynn_Frost_Raven"
+		"dynn_Frost_Rune"
+		"dynn_Frost_Shield"
+		"dynn_Frost_Sky"
+		"dynn_Frost_Spear"
+		"dynn_Frost_Spirit"
+		"dynn_Frost_Sun"
+		"dynn_Frost_Sword"
+		"dynn_Frost_Talon"
+		"dynn_Frost_Tooth"
+		"dynn_Frost_Tree"
+		"dynn_Frost_Wind"
+		"dynn_Frost_Wing"
+		"dynn_Frost_Wolf"
+		"dynn_Frost_Wood"
+		"dynn_Gnarl_Claw"
+		"dynn_Gnarl_Fang"
+		"dynn_Gnarl_Tree"
+		"dynn_Gnarl_Wing"
+		"dynn_Gnarl_Wood"
+		"dynn_Gold_Bear"
+		"dynn_Gold_Crow"
+		"dynn_Gold_Falcon"
+		"dynn_Gold_Hawk"
+		"dynn_Gold_Lion"
+		"dynn_Gold_Owl"
+		"dynn_Gold_Sky"
+		"dynn_Hawk_Talon"
+		"dynn_Hawk_Wind"
+		"dynn_Hawk_Wing"
+		"dynn_Hearth_Home"
+		"dynn_Ice_Blood"
+		"dynn_Ice_Eyes"
+		"dynn_Ice_Stone"
+		"dynn_Iron_Hand"
+		"dynn_Iron_Holm"
+		"dynn_Iron_Rune"
+		"dynn_Lion_Blood"
+		"dynn_Lion_Heart"
+		"dynn_Long_Sword"
+		"dynn_Mead_Bear"
+		"dynn_Mead_Goat"
+		"dynn_Mead_Owl"
+		"dynn_Moon_Axe"
+		"dynn_Moon_Bear"
+		"dynn_Moon_Beard"
+		"dynn_Moon_Blood"
+		"dynn_Moon_Crow"
+		"dynn_Moon_Deer"
+		"dynn_Moon_Dog"
+		"dynn_Moon_Dragon"
+		"dynn_Moon_Eagle"
+		"dynn_Moon_Elk"
+		"dynn_Moon_Eyed"
+		"dynn_Moon_Falcon"
+		"dynn_Moon_Fang"
+		"dynn_Moon_Fennec"
+		"dynn_Moon_Fire"
+		"dynn_Moon_Fish"
+		"dynn_Moon_Forest"
+		"dynn_Moon_Hammer"
+		"dynn_Moon_Hart"
+		"dynn_Moon_Hawk"
+		"dynn_Moon_Hill"
+		"dynn_Moon_Hold"
+		"dynn_Moon_Lion"
+		"dynn_Moon_Mace"
+		"dynn_Moon_Maul"
+		"dynn_Moon_Mead"
+		"dynn_Moon_Owl"
+		"dynn_Moon_Paw"
+		"dynn_Moon_Peak"
+		"dynn_Moon_Raven"
+		"dynn_Moon_Reach"
+		"dynn_Moon_Rune"
+		"dynn_Moon_Sheep"
+		"dynn_Moon_Shield"
+		"dynn_Moon_Sky"
+		"dynn_Moon_Spear"
+		"dynn_Moon_Spirit"
+		"dynn_Moon_Stone"
+		"dynn_Moon_Sword"
+		"dynn_Moon_Talon"
+		"dynn_Moon_Tree"
+		"dynn_Moon_Wind"
+		"dynn_Moon_Wing"
+		"dynn_Moon_Wolf"
+		"dynn_New_Reach"
+		"dynn_New_Hold"
+		"dynn_New_Holm"
+		"dynn_New_Home"
+		"dynn_New_Heart"
+		"dynn_New_Sun"
+		"dynn_New_Moon"
+		"dynn_New_Storm"
+		"dynn_New_Mountain"
+		"dynn_New_Stream"
+		"dynn_New_Spirit"
+		"dynn_New_Peak"
+		"dynn_New_Sky"
+		"dynn_New_Wood"
+		"dynn_New_Lake"
+		"dynn_New_Fire"
+		"dynn_New_Forest"
+		"dynn_New_Axe"
+		"dynn_New_Sword"
+		"dynn_New_Shield"
+		"dynn_New_Spear"
+		"dynn_New_Mace"
+		"dynn_New_Maul"
+		"dynn_New_Hammer"
+		"dynn_New_Hill"
+		"dynn_New_Cave"
+		"dynn_New_Day"
+		"dynn_New_Light"
+		"dynn_New_Tooth"
+		"dynn_New_Blood"
+		"dynn_New_Frost"
+		"dynn_New_Oak"
+		"dynn_New_Pine"
+		"dynn_New_Spruce"
+		"dynn_New_Birch"
+		"dynn_New_Beech"
+		"dynn_New_Tree"
+		"dynn_New_Snow"
+		"dynn_New_Wind"
+		"dynn_New_Talon"
+		"dynn_New_Star"
+		"dynn_Oak_Beard"
+		"dynn_Oak_Fang"
+		"dynn_Oak_Heart"
+		"dynn_Oak_Sun"
+		"dynn_Owl_Sky"
+		"dynn_Owl_Talon"
+		"dynn_Owl_Wing"
+		"dynn_Poison_Fang"
+		"dynn_Ram_Blood"
+		"dynn_Ram_Shield"
+		"dynn_Raven_Blood"
+		"dynn_Raven_Eye"
+		"dynn_Raven_Eyed"
+		"dynn_Raven_Eyes"
+		"dynn_Raven_Hill"
+		"dynn_Raven_Rune"
+		"dynn_Raven_Sky"
+		"dynn_Raven_Song"
+		"dynn_Raven_Tree"
+		"dynn_Raven_Wind"
+		"dynn_Raven_Wing"
+		"dynn_Raven_Wolf"
+		"dynn_Red_Hawk"
+		"dynn_Red_Wing"
+		"dynn_Rune_Axe"
+		"dynn_Rune_Bear"
+		"dynn_Rune_Blood"
+		"dynn_Rune_Dog"
+		"dynn_Rune_Dragon"
+		"dynn_Rune_Eagle"
+		"dynn_Rune_Eye"
+		"dynn_Rune_Fang"
+		"dynn_Rune_Fish"
+		"dynn_Rune_Hammer"
+		"dynn_Rune_Heart"
+		"dynn_Rune_Hill"
+		"dynn_Rune_Lion"
+		"dynn_Rune_Owl"
+		"dynn_Rune_Sky"
+		"dynn_Rune_Sun"
+		"dynn_Rune_Sword"
+		"dynn_Rune_Talon"
+		"dynn_Rune_Wind"
+		"dynn_Shadow_Fire"
+		"dynn_Shadow_Fox"
+		"dynn_Shadow_Raven"
+		"dynn_Shadow_Sky"
+		"dynn_Shield_Rune"
+		"dynn_Skull_Tree"
+		"dynn_Sky_Axe"
+		"dynn_Sky_Beak"
+		"dynn_Sky_Bear"
+		"dynn_Sky_Beard"
+		"dynn_Sky_Blood"
+		"dynn_Sky_Claw"
+		"dynn_Sky_Deer"
+		"dynn_Sky_Dog"
+		"dynn_Sky_Dragon"
+		"dynn_Sky_Elk"
+		"dynn_Sky_Eye"
+		"dynn_Sky_Eyed"
+		"dynn_Sky_Eyes"
+		"dynn_Sky_Fang"
+		"dynn_Sky_Fennec"
+		"dynn_Sky_Fire"
+		"dynn_Sky_Fish"
+		"dynn_Sky_Fist"
+		"dynn_Sky_Forest"
+		"dynn_Sky_Fox"
+		"dynn_Sky_Goat"
+		"dynn_Sky_Hammer"
+		"dynn_Sky_Hand"
+		"dynn_Sky_Hart"
+		"dynn_Sky_Heart"
+		"dynn_Sky_Hill"
+		"dynn_Sky_Holm"
+		"dynn_Sky_Home"
+		"dynn_Sky_Lion"
+		"dynn_Sky_Mace"
+		"dynn_Sky_Maul"
+		"dynn_Sky_Mead"
+		"dynn_Sky_Paw"
+		"dynn_Sky_Peak"
+		"dynn_Sky_Ram"
+		"dynn_Sky_Reach"
+		"dynn_Sky_Reindeer"
+		"dynn_Sky_Rune"
+		"dynn_Sky_Sheep"
+		"dynn_Sky_Shield"
+		"dynn_Sky_Song"
+		"dynn_Sky_Spear"
+		"dynn_Sky_Spirit"
+		"dynn_Sky_Stone"
+		"dynn_Sky_Sword"
+		"dynn_Sky_Talon"
+		"dynn_Sky_Tooth"
+		"dynn_Sky_Touched"
+		"dynn_Sky_Tree"
+		"dynn_Sky_Wind"
+		"dynn_Sky_Wolf"
+		"dynn_Sky_Wood"
+		"dynn_Snow_Shield"
+		"dynn_Snow_Sky"
+		"dynn_Song_Bear"
+		"dynn_Song_Owl"
+		"dynn_Song_Raven"
+		"dynn_Spirit_Bear"
+		"dynn_Spirit_Blood"
+		"dynn_Spirit_Dragon"
+		"dynn_Spirit_Eye"
+		"dynn_Spirit_Eyes"
+		"dynn_Spirit_Falcon"
+		"dynn_Spirit_Fang"
+		"dynn_Spirit_Fire"
+		"dynn_Spirit_Forest"
+		"dynn_Spirit_Hart"
+		"dynn_Spirit_Holm"
+		"dynn_Spirit_Mace"
+		"dynn_Spirit_Owl"
+		"dynn_Spirit_Rune"
+		"dynn_Spirit_Sheep"
+		"dynn_Spirit_Sky"
+		"dynn_Spirit_Song"
+		"dynn_Spirit_Spear"
+		"dynn_Spirit_Stone"
+		"dynn_Spirit_Sun"
+		"dynn_Spirit_Sword"
+		"dynn_Spirit_Tree"
+		"dynn_Spirit_Wind"
+		"dynn_Spirit_Wing"
+		"dynn_Spirit_Wood"
+		"dynn_Stone_Axe"
+		"dynn_Stone_Beak"
+		"dynn_Stone_Beard"
+		"dynn_Stone_Blood"
+		"dynn_Stone_Claw"
+		"dynn_Stone_Crow"
+		"dynn_Stone_Deer"
+		"dynn_Stone_Dragon"
+		"dynn_Stone_Elk"
+		"dynn_Stone_Eyed"
+		"dynn_Stone_Eyes"
+		"dynn_Stone_Falcon"
+		"dynn_Stone_Fang"
+		"dynn_Stone_Fennec"
+		"dynn_Stone_Fire"
+		"dynn_Stone_Fish"
+		"dynn_Stone_Fist"
+		"dynn_Stone_Goat"
+		"dynn_Stone_Hammer"
+		"dynn_Stone_Hand"
+		"dynn_Stone_Hart"
+		"dynn_Stone_Hawk"
+		"dynn_Stone_Heart"
+		"dynn_Stone_Hill"
+		"dynn_Stone_Hold"
+		"dynn_Stone_Home"
+		"dynn_Stone_Lion"
+		"dynn_Stone_Mace"
+		"dynn_Stone_Maul"
+		"dynn_Stone_Owl"
+		"dynn_Stone_Paw"
+		"dynn_Stone_Peak"
+		"dynn_Stone_Ram"
+		"dynn_Stone_Raven"
+		"dynn_Stone_Reach"
+		"dynn_Stone_Rune"
+		"dynn_Stone_Shield"
+		"dynn_Stone_Sky"
+		"dynn_Stone_Song"
+		"dynn_Stone_Spear"
+		"dynn_Stone_Spirit"
+		"dynn_Stone_Sun"
+		"dynn_Stone_Sword"
+		"dynn_Stone_Talon"
+		"dynn_Stone_Tooth"
+		"dynn_Stone_Tree"
+		"dynn_Stone_Wind"
+		"dynn_Stone_Wing"
+		"dynn_Stone_Wolf"
+		"dynn_Storm_Bear"
+		"dynn_Storm_Beard"
+		"dynn_Storm_Blood"
+		"dynn_Storm_Crow"
+		"dynn_Storm_Deer"
+		"dynn_Storm_Dragon"
+		"dynn_Storm_Eagle"
+		"dynn_Storm_Elk"
+		"dynn_Storm_Eye"
+		"dynn_Storm_Eyed"
+		"dynn_Storm_Eyes"
+		"dynn_Storm_Fang"
+		"dynn_Storm_Fire"
+		"dynn_Storm_Fist"
+		"dynn_Storm_Goat"
+		"dynn_Storm_Hart"
+		"dynn_Storm_Hawk"
+		"dynn_Storm_Heart"
+		"dynn_Storm_Hill"
+		"dynn_Storm_Lion"
+		"dynn_Storm_Mace"
+		"dynn_Storm_Mead"
+		"dynn_Storm_Owl"
+		"dynn_Storm_Peak"
+		"dynn_Storm_Ram"
+		"dynn_Storm_Rune"
+		"dynn_Storm_Sky"
+		"dynn_Storm_Spirit"
+		"dynn_Storm_Stone"
+		"dynn_Storm_Sword"
+		"dynn_Storm_Talon"
+		"dynn_Storm_Wind"
+		"dynn_Storm_Wing"
+		"dynn_Storm_Wolf"
+		"dynn_Sun_Axe"
+		"dynn_Sun_Beak"
+		"dynn_Sun_Bear"
+		"dynn_Sun_Beard"
+		"dynn_Sun_Blessed"
+		"dynn_Sun_Blood"
+		"dynn_Sun_Claw"
+		"dynn_Sun_Crow"
+		"dynn_Sun_Deer"
+		"dynn_Sun_Dog"
+		"dynn_Sun_Dragon"
+		"dynn_Sun_Eagle"
+		"dynn_Sun_Elk"
+		"dynn_Sun_Eye"
+		"dynn_Sun_Eyed"
+		"dynn_Sun_Eyes"
+		"dynn_Sun_Falcon"
+		"dynn_Sun_Fang"
+		"dynn_Sun_Fennec"
+		"dynn_Sun_Fire"
+		"dynn_Sun_Fish"
+		"dynn_Sun_Fist"
+		"dynn_Sun_Forest"
+		"dynn_Sun_Fox"
+		"dynn_Sun_Goat"
+		"dynn_Sun_Hammer"
+		"dynn_Sun_Hand"
+		"dynn_Sun_Hart"
+		"dynn_Sun_Hawk"
+		"dynn_Sun_Hawke"
+		"dynn_Sun_Heart"
+		"dynn_Sun_Hill"
+		"dynn_Sun_Hold"
+		"dynn_Sun_Holm"
+		"dynn_Sun_Home"
+		"dynn_Sun_Hound"
+		"dynn_Sun_Kissed"
+		"dynn_Sun_Lion"
+		"dynn_Sun_Mace"
+		"dynn_Sun_Maul"
+		"dynn_Sun_Mead"
+		"dynn_Sun_Owl"
+		"dynn_Sun_Paw"
+		"dynn_Sun_Peak"
+		"dynn_Sun_Ram"
+		"dynn_Sun_Reach"
+		"dynn_Sun_Reindeer"
+		"dynn_Sun_Rune"
+		"dynn_Sun_Sheep"
+		"dynn_Sun_Shield"
+		"dynn_Sun_Song"
+		"dynn_Sun_Spear"
+		"dynn_Sun_Spirit"
+		"dynn_Sun_Stone"
+		"dynn_Sun_Storm"
+		"dynn_Sun_Sword"
+		"dynn_Sun_Talon"
+		"dynn_Sun_Tooth"
+		"dynn_Sun_Touched"
+		"dynn_Sun_Tree"
+		"dynn_Sun_Wind"
+		"dynn_Sun_Wing"
+		"dynn_Sun_Wood"
+		"dynn_Sun_Rune"
+		"dynn_Sun_Eyed"
+		"dynn_Sun_Eyes"
+		"dynn_Sun_Talon"
+		"dynn_Sun_Song"
+		"dynn_Sun_Elk"
+		"dynn_Sun_Hart"		
+		"dynn_Sword_Fang"
+		"dynn_Sword_Hawk"
+		"dynn_Thunder_Axe"
+		"dynn_Thunder_Elk"
+		"dynn_Thunder_Fang"
+		"dynn_Thunder_Goat"
+		"dynn_Thunder_Hand"
+		"dynn_Thunder_Heart"
+		"dynn_Thunder_Hill"
+		"dynn_Thunder_Hold"
+		"dynn_Thunder_Holm"
+		"dynn_Thunder_Maul"
+		"dynn_Thunder_Ram"
+		"dynn_Thunder_Sky"
+		"dynn_Thunder_Spear"
+		"dynn_Thunder_Stone"
+		"dynn_Thunder_Sun"
+		"dynn_Thunder_Sword"
+		"dynn_Thunder_Wing"
+		"dynn_Thunder_Wolf"
+		"dynn_Wind_Hold"
+		"dynn_Wind_Holm"
+		"dynn_Wind_Peak"
+		"dynn_Wind_Reach"
+		"dynn_Wind_Rune"
+		"dynn_Wind_Spear"
+		"dynn_Wind_Spirit"
+		"dynn_Wise_Eyed"
+		"dynn_Wise_Eyes"
+		"dynn_Wise_Fang"
+		"dynn_Wise_Owl"
+		"dynn_Wise_Stone"
+		"dynn_Wolf_Blood"
+		"dynn_Wolf_Claw"
+		"dynn_Wolf_Eye"
+		"dynn_Wolf_Eyed"
+		"dynn_Wolf_Fang"
+		"dynn_Wolf_Fire"
+		"dynn_Wolf_Paw"
+		"dynn_Wolf_Rune"
+		"dynn_Wolf_Song"
+		"dynn_Wolf_Spirit"
+		"dynn_Wolf_Tooth"
+		"dynn_Wood_Crow"
+	}
+
+	dynasty_names = {
+		"dynn_Axe_Eyes"
+		"dynn_Bear_Claw"
+		"dynn_Bear_Paw"
+		"dynn_Bear_Rune"
+		"dynn_Bear_Tooth"
+		"dynn_Blood_Axe"
+		"dynn_Blood_Beak"
+		"dynn_Blood_Bear"
+		"dynn_Blood_Crow"
+		"dynn_Blood_Eagle"
+		"dynn_Blood_Elk"
+		"dynn_Blood_Falcon"
+		"dynn_Blood_Fang"
+		"dynn_Blood_Hawk"
+		"dynn_Blood_Holm"
+		"dynn_Blood_Mace"
+		"dynn_Blood_Maul"
+		"dynn_Blood_Paw"
+		"dynn_Blood_Raven"
+		"dynn_Blood_Rune"
+		"dynn_Blood_Sky"
+		"dynn_Blood_Spear"
+		"dynn_Blood_Stone"
+		"dynn_Blood_Sun"
+		"dynn_Blood_Sword"
+		"dynn_Blood_Tooth"
+		"dynn_Blood_Wing"
+		"dynn_Blood_Wolf"
+		"dynn_Chill_Wind"
+		"dynn_Cloud_Bear"
+		"dynn_Cloud_Deer"
+		"dynn_Cloud_Eagle"
+		"dynn_Cloud_Fox"
+		"dynn_Cloud_Home"
+		"dynn_Cloud_Ram"
+		"dynn_Cloud_Reach"
+		"dynn_Cloud_Rune"
+		"dynn_Cloud_Sheep"
+		"dynn_Cloud_Talon"
+		"dynn_Cloud_Wing"
+		"dynn_Crow_Eyed"
+		"dynn_Crow_Wind"
+		"dynn_Dark_Axe"
+		"dynn_Dark_Bear"
+		"dynn_Dark_Beard"
+		"dynn_Dark_Blood"
+		"dynn_Dark_Claw"
+		"dynn_Dark_Crow"
+		"dynn_Dark_Dragon"
+		"dynn_Dark_Elk"
+		"dynn_Dark_Eyed"
+		"dynn_Dark_Fang"
+		"dynn_Dark_Fennec"
+		"dynn_Dark_Fire"
+		"dynn_Dark_Forest"
+		"dynn_Dark_Fox"
+		"dynn_Dark_Hammer"
+		"dynn_Dark_Hand"
+		"dynn_Dark_Heart"
+		"dynn_Dark_Hill"
+		"dynn_Dark_Holm"
+		"dynn_Dark_Owl"
+		"dynn_Dark_Peak"
+		"dynn_Dark_Reach"
+		"dynn_Dark_Rune"
+		"dynn_Dark_Sheep"
+		"dynn_Dark_Sky"
+		"dynn_Dark_Song"
+		"dynn_Dark_Spirit"
+		"dynn_Dark_Stone"
+		"dynn_Dark_Sun"
+		"dynn_Dark_Talon"
+		"dynn_Dark_Wolf"
+		"dynn_Dark_Wood"
+		"dynn_Dragon_Blood"
+		"dynn_Dragon_Fire"
+		"dynn_Dragon_Sky"
+		"dynn_Eagle_Hill"
+		"dynn_Eagle_Sky"
+		"dynn_Eagle_Talon"
+		"dynn_Eagle_Wind"
+		"dynn_Eagle_Wing"
+		"dynn_Falcon_Claw"
+		"dynn_Falcon_Eye"
+		"dynn_Falcon_Eyed"
+		"dynn_Falcon_Eyes"
+		"dynn_Falcon_Fire"
+		"dynn_Falcon_Wind"
+		"dynn_Falcon_Wing"
+		"dynn_Fang_Hold"
+		"dynn_Fang_Rune"
+		"dynn_Fennec_Blood"
+		"dynn_Fennec_Claw"
+		"dynn_Fennec_Eye"
+		"dynn_Fennec_Fang"
+		"dynn_Fennec_Fire"
+		"dynn_Fennec_Paw"
+		"dynn_Fennec_Rune"
+		"dynn_Fire_Axe"
+		"dynn_Fire_Crow"
+		"dynn_Fire_Eyed"
+		"dynn_Fire_Eyes"
+		"dynn_Fire_Hart"
+		"dynn_Fire_Heart"
+		"dynn_Fire_Mead"
+		"dynn_Fire_Sky"
+		"dynn_Fire_Stone"
+		"dynn_Fire_Wind"
+		"dynn_Flame_Rune"
+		"dynn_Flame_Sword"
+		"dynn_Fox_Eyed"
+		"dynn_Frost_Axe"
+		"dynn_Frost_Beard"
+		"dynn_Frost_Blood"
+		"dynn_Frost_Claw"
+		"dynn_Frost_Crow"
+		"dynn_Frost_Deer"
+		"dynn_Frost_Dragon"
+		"dynn_Frost_Eagle"
+		"dynn_Frost_Elk"
+		"dynn_Frost_Eyed"
+		"dynn_Frost_Eyes"
+		"dynn_Frost_Falcon"
+		"dynn_Frost_Fang"
+		"dynn_Frost_Fennec"
+		"dynn_Frost_Fire"
+		"dynn_Frost_Forest"
+		"dynn_Frost_Goat"
+		"dynn_Frost_Hammer"
+		"dynn_Frost_Hand"
+		"dynn_Frost_Hart"
+		"dynn_Frost_Heart"
+		"dynn_Frost_Hill"
+		"dynn_Frost_Hold"
+		"dynn_Frost_Holm"
+		"dynn_Frost_Lion"
+		"dynn_Frost_Mace"
+		"dynn_Frost_Maul"
+		"dynn_Frost_Mead"
+		"dynn_Frost_Owl"
+		"dynn_Frost_Paw"
+		"dynn_Frost_Peak"
+		"dynn_Frost_Raven"
+		"dynn_Frost_Rune"
+		"dynn_Frost_Shield"
+		"dynn_Frost_Sky"
+		"dynn_Frost_Spear"
+		"dynn_Frost_Spirit"
+		"dynn_Frost_Sun"
+		"dynn_Frost_Sword"
+		"dynn_Frost_Talon"
+		"dynn_Frost_Tooth"
+		"dynn_Frost_Tree"
+		"dynn_Frost_Wind"
+		"dynn_Frost_Wing"
+		"dynn_Frost_Wolf"
+		"dynn_Frost_Wood"
+		"dynn_Gnarl_Claw"
+		"dynn_Gnarl_Fang"
+		"dynn_Gnarl_Tree"
+		"dynn_Gnarl_Wing"
+		"dynn_Gnarl_Wood"
+		"dynn_Gold_Bear"
+		"dynn_Gold_Crow"
+		"dynn_Gold_Falcon"
+		"dynn_Gold_Hawk"
+		"dynn_Gold_Lion"
+		"dynn_Gold_Owl"
+		"dynn_Gold_Sky"
+		"dynn_Hawk_Talon"
+		"dynn_Hawk_Wind"
+		"dynn_Hawk_Wing"
+		"dynn_Hearth_Home"
+		"dynn_Ice_Blood"
+		"dynn_Ice_Eyes"
+		"dynn_Ice_Stone"
+		"dynn_Iron_Hand"
+		"dynn_Iron_Holm"
+		"dynn_Iron_Rune"
+		"dynn_Lion_Blood"
+		"dynn_Lion_Heart"
+		"dynn_Long_Sword"
+		"dynn_Mead_Bear"
+		"dynn_Mead_Goat"
+		"dynn_Mead_Owl"
+		"dynn_Moon_Axe"
+		"dynn_Moon_Bear"
+		"dynn_Moon_Beard"
+		"dynn_Moon_Blood"
+		"dynn_Moon_Crow"
+		"dynn_Moon_Deer"
+		"dynn_Moon_Dog"
+		"dynn_Moon_Dragon"
+		"dynn_Moon_Eagle"
+		"dynn_Moon_Elk"
+		"dynn_Moon_Eyed"
+		"dynn_Moon_Falcon"
+		"dynn_Moon_Fang"
+		"dynn_Moon_Fennec"
+		"dynn_Moon_Fire"
+		"dynn_Moon_Fish"
+		"dynn_Moon_Forest"
+		"dynn_Moon_Hammer"
+		"dynn_Moon_Hart"
+		"dynn_Moon_Hawk"
+		"dynn_Moon_Hill"
+		"dynn_Moon_Hold"
+		"dynn_Moon_Lion"
+		"dynn_Moon_Mace"
+		"dynn_Moon_Maul"
+		"dynn_Moon_Mead"
+		"dynn_Moon_Owl"
+		"dynn_Moon_Paw"
+		"dynn_Moon_Peak"
+		"dynn_Moon_Raven"
+		"dynn_Moon_Reach"
+		"dynn_Moon_Rune"
+		"dynn_Moon_Sheep"
+		"dynn_Moon_Shield"
+		"dynn_Moon_Sky"
+		"dynn_Moon_Spear"
+		"dynn_Moon_Spirit"
+		"dynn_Moon_Stone"
+		"dynn_Moon_Sword"
+		"dynn_Moon_Talon"
+		"dynn_Moon_Tree"
+		"dynn_Moon_Wind"
+		"dynn_Moon_Wing"
+		"dynn_Moon_Wolf"
+		"dynn_New_Reach"
+		"dynn_New_Hold"
+		"dynn_New_Holm"
+		"dynn_New_Home"
+		"dynn_New_Heart"
+		"dynn_New_Sun"
+		"dynn_New_Moon"
+		"dynn_New_Storm"
+		"dynn_New_Mountain"
+		"dynn_New_Stream"
+		"dynn_New_Spirit"
+		"dynn_New_Peak"
+		"dynn_New_Sky"
+		"dynn_New_Wood"
+		"dynn_New_Lake"
+		"dynn_New_Fire"
+		"dynn_New_Forest"
+		"dynn_New_Axe"
+		"dynn_New_Sword"
+		"dynn_New_Shield"
+		"dynn_New_Spear"
+		"dynn_New_Mace"
+		"dynn_New_Maul"
+		"dynn_New_Hammer"
+		"dynn_New_Hill"
+		"dynn_New_Cave"
+		"dynn_New_Day"
+		"dynn_New_Light"
+		"dynn_New_Tooth"
+		"dynn_New_Blood"
+		"dynn_New_Frost"
+		"dynn_New_Oak"
+		"dynn_New_Pine"
+		"dynn_New_Spruce"
+		"dynn_New_Birch"
+		"dynn_New_Beech"
+		"dynn_New_Tree"
+		"dynn_New_Snow"
+		"dynn_New_Wind"
+		"dynn_New_Talon"
+		"dynn_New_Star"
+		"dynn_Oak_Beard"
+		"dynn_Oak_Fang"
+		"dynn_Oak_Heart"
+		"dynn_Oak_Sun"
+		"dynn_Owl_Sky"
+		"dynn_Owl_Talon"
+		"dynn_Owl_Wing"
+		"dynn_Poison_Fang"
+		"dynn_Ram_Blood"
+		"dynn_Ram_Shield"
+		"dynn_Raven_Blood"
+		"dynn_Raven_Eye"
+		"dynn_Raven_Eyed"
+		"dynn_Raven_Eyes"
+		"dynn_Raven_Hill"
+		"dynn_Raven_Rune"
+		"dynn_Raven_Sky"
+		"dynn_Raven_Song"
+		"dynn_Raven_Tree"
+		"dynn_Raven_Wind"
+		"dynn_Raven_Wing"
+		"dynn_Raven_Wolf"
+		"dynn_Red_Hawk"
+		"dynn_Red_Wing"
+		"dynn_Rune_Axe"
+		"dynn_Rune_Bear"
+		"dynn_Rune_Blood"
+		"dynn_Rune_Dog"
+		"dynn_Rune_Dragon"
+		"dynn_Rune_Eagle"
+		"dynn_Rune_Eye"
+		"dynn_Rune_Fang"
+		"dynn_Rune_Fish"
+		"dynn_Rune_Hammer"
+		"dynn_Rune_Heart"
+		"dynn_Rune_Hill"
+		"dynn_Rune_Lion"
+		"dynn_Rune_Owl"
+		"dynn_Rune_Sky"
+		"dynn_Rune_Sun"
+		"dynn_Rune_Sword"
+		"dynn_Rune_Talon"
+		"dynn_Rune_Wind"
+		"dynn_Shadow_Fire"
+		"dynn_Shadow_Fox"
+		"dynn_Shadow_Raven"
+		"dynn_Shadow_Sky"
+		"dynn_Shield_Rune"
+		"dynn_Skull_Tree"
+		"dynn_Sky_Axe"
+		"dynn_Sky_Beak"
+		"dynn_Sky_Bear"
+		"dynn_Sky_Beard"
+		"dynn_Sky_Blood"
+		"dynn_Sky_Claw"
+		"dynn_Sky_Deer"
+		"dynn_Sky_Dog"
+		"dynn_Sky_Dragon"
+		"dynn_Sky_Elk"
+		"dynn_Sky_Eye"
+		"dynn_Sky_Eyed"
+		"dynn_Sky_Eyes"
+		"dynn_Sky_Fang"
+		"dynn_Sky_Fennec"
+		"dynn_Sky_Fire"
+		"dynn_Sky_Fish"
+		"dynn_Sky_Fist"
+		"dynn_Sky_Forest"
+		"dynn_Sky_Fox"
+		"dynn_Sky_Goat"
+		"dynn_Sky_Hammer"
+		"dynn_Sky_Hand"
+		"dynn_Sky_Hart"
+		"dynn_Sky_Heart"
+		"dynn_Sky_Hill"
+		"dynn_Sky_Holm"
+		"dynn_Sky_Home"
+		"dynn_Sky_Lion"
+		"dynn_Sky_Mace"
+		"dynn_Sky_Maul"
+		"dynn_Sky_Mead"
+		"dynn_Sky_Paw"
+		"dynn_Sky_Peak"
+		"dynn_Sky_Ram"
+		"dynn_Sky_Reach"
+		"dynn_Sky_Reindeer"
+		"dynn_Sky_Rune"
+		"dynn_Sky_Sheep"
+		"dynn_Sky_Shield"
+		"dynn_Sky_Song"
+		"dynn_Sky_Spear"
+		"dynn_Sky_Spirit"
+		"dynn_Sky_Stone"
+		"dynn_Sky_Sword"
+		"dynn_Sky_Talon"
+		"dynn_Sky_Tooth"
+		"dynn_Sky_Touched"
+		"dynn_Sky_Tree"
+		"dynn_Sky_Wind"
+		"dynn_Sky_Wolf"
+		"dynn_Sky_Wood"
+		"dynn_Snow_Shield"
+		"dynn_Snow_Sky"
+		"dynn_Song_Bear"
+		"dynn_Song_Owl"
+		"dynn_Song_Raven"
+		"dynn_Spirit_Bear"
+		"dynn_Spirit_Blood"
+		"dynn_Spirit_Dragon"
+		"dynn_Spirit_Eye"
+		"dynn_Spirit_Eyes"
+		"dynn_Spirit_Falcon"
+		"dynn_Spirit_Fang"
+		"dynn_Spirit_Fire"
+		"dynn_Spirit_Forest"
+		"dynn_Spirit_Hart"
+		"dynn_Spirit_Holm"
+		"dynn_Spirit_Mace"
+		"dynn_Spirit_Owl"
+		"dynn_Spirit_Rune"
+		"dynn_Spirit_Sheep"
+		"dynn_Spirit_Sky"
+		"dynn_Spirit_Song"
+		"dynn_Spirit_Spear"
+		"dynn_Spirit_Stone"
+		"dynn_Spirit_Sun"
+		"dynn_Spirit_Sword"
+		"dynn_Spirit_Tree"
+		"dynn_Spirit_Wind"
+		"dynn_Spirit_Wing"
+		"dynn_Spirit_Wood"
+		"dynn_Stone_Axe"
+		"dynn_Stone_Beak"
+		"dynn_Stone_Beard"
+		"dynn_Stone_Blood"
+		"dynn_Stone_Claw"
+		"dynn_Stone_Crow"
+		"dynn_Stone_Deer"
+		"dynn_Stone_Dragon"
+		"dynn_Stone_Elk"
+		"dynn_Stone_Eyed"
+		"dynn_Stone_Eyes"
+		"dynn_Stone_Falcon"
+		"dynn_Stone_Fang"
+		"dynn_Stone_Fennec"
+		"dynn_Stone_Fire"
+		"dynn_Stone_Fish"
+		"dynn_Stone_Fist"
+		"dynn_Stone_Goat"
+		"dynn_Stone_Hammer"
+		"dynn_Stone_Hand"
+		"dynn_Stone_Hart"
+		"dynn_Stone_Hawk"
+		"dynn_Stone_Heart"
+		"dynn_Stone_Hill"
+		"dynn_Stone_Hold"
+		"dynn_Stone_Home"
+		"dynn_Stone_Lion"
+		"dynn_Stone_Mace"
+		"dynn_Stone_Maul"
+		"dynn_Stone_Owl"
+		"dynn_Stone_Paw"
+		"dynn_Stone_Peak"
+		"dynn_Stone_Ram"
+		"dynn_Stone_Raven"
+		"dynn_Stone_Reach"
+		"dynn_Stone_Rune"
+		"dynn_Stone_Shield"
+		"dynn_Stone_Sky"
+		"dynn_Stone_Song"
+		"dynn_Stone_Spear"
+		"dynn_Stone_Spirit"
+		"dynn_Stone_Sun"
+		"dynn_Stone_Sword"
+		"dynn_Stone_Talon"
+		"dynn_Stone_Tooth"
+		"dynn_Stone_Tree"
+		"dynn_Stone_Wind"
+		"dynn_Stone_Wing"
+		"dynn_Stone_Wolf"
+		"dynn_Storm_Bear"
+		"dynn_Storm_Beard"
+		"dynn_Storm_Blood"
+		"dynn_Storm_Crow"
+		"dynn_Storm_Deer"
+		"dynn_Storm_Dragon"
+		"dynn_Storm_Eagle"
+		"dynn_Storm_Elk"
+		"dynn_Storm_Eye"
+		"dynn_Storm_Eyed"
+		"dynn_Storm_Eyes"
+		"dynn_Storm_Fang"
+		"dynn_Storm_Fire"
+		"dynn_Storm_Fist"
+		"dynn_Storm_Goat"
+		"dynn_Storm_Hart"
+		"dynn_Storm_Hawk"
+		"dynn_Storm_Heart"
+		"dynn_Storm_Hill"
+		"dynn_Storm_Lion"
+		"dynn_Storm_Mace"
+		"dynn_Storm_Mead"
+		"dynn_Storm_Owl"
+		"dynn_Storm_Peak"
+		"dynn_Storm_Ram"
+		"dynn_Storm_Rune"
+		"dynn_Storm_Sky"
+		"dynn_Storm_Spirit"
+		"dynn_Storm_Stone"
+		"dynn_Storm_Sword"
+		"dynn_Storm_Talon"
+		"dynn_Storm_Wind"
+		"dynn_Storm_Wing"
+		"dynn_Storm_Wolf"
+		"dynn_Sun_Axe"
+		"dynn_Sun_Beak"
+		"dynn_Sun_Bear"
+		"dynn_Sun_Beard"
+		"dynn_Sun_Blessed"
+		"dynn_Sun_Blood"
+		"dynn_Sun_Claw"
+		"dynn_Sun_Crow"
+		"dynn_Sun_Deer"
+		"dynn_Sun_Dog"
+		"dynn_Sun_Dragon"
+		"dynn_Sun_Eagle"
+		"dynn_Sun_Elk"
+		"dynn_Sun_Eye"
+		"dynn_Sun_Eyed"
+		"dynn_Sun_Eyes"
+		"dynn_Sun_Falcon"
+		"dynn_Sun_Fang"
+		"dynn_Sun_Fennec"
+		"dynn_Sun_Fire"
+		"dynn_Sun_Fish"
+		"dynn_Sun_Fist"
+		"dynn_Sun_Forest"
+		"dynn_Sun_Fox"
+		"dynn_Sun_Goat"
+		"dynn_Sun_Hammer"
+		"dynn_Sun_Hand"
+		"dynn_Sun_Hart"
+		"dynn_Sun_Hawk"
+		"dynn_Sun_Hawke"
+		"dynn_Sun_Heart"
+		"dynn_Sun_Hill"
+		"dynn_Sun_Hold"
+		"dynn_Sun_Holm"
+		"dynn_Sun_Home"
+		"dynn_Sun_Hound"
+		"dynn_Sun_Kissed"
+		"dynn_Sun_Lion"
+		"dynn_Sun_Mace"
+		"dynn_Sun_Maul"
+		"dynn_Sun_Mead"
+		"dynn_Sun_Owl"
+		"dynn_Sun_Paw"
+		"dynn_Sun_Peak"
+		"dynn_Sun_Ram"
+		"dynn_Sun_Reach"
+		"dynn_Sun_Reindeer"
+		"dynn_Sun_Rune"
+		"dynn_Sun_Sheep"
+		"dynn_Sun_Shield"
+		"dynn_Sun_Song"
+		"dynn_Sun_Spear"
+		"dynn_Sun_Spirit"
+		"dynn_Sun_Stone"
+		"dynn_Sun_Storm"
+		"dynn_Sun_Sword"
+		"dynn_Sun_Talon"
+		"dynn_Sun_Tooth"
+		"dynn_Sun_Touched"
+		"dynn_Sun_Tree"
+		"dynn_Sun_Wind"
+		"dynn_Sun_Wing"
+		"dynn_Sun_Wood"
+		"dynn_Sun_Rune"
+		"dynn_Sun_Eyed"
+		"dynn_Sun_Eyes"
+		"dynn_Sun_Talon"
+		"dynn_Sun_Song"
+		"dynn_Sun_Elk"
+		"dynn_Sun_Hart"	
+		"dynn_Sword_Fang"
+		"dynn_Sword_Hawk"
+		"dynn_Thunder_Axe"
+		"dynn_Thunder_Elk"
+		"dynn_Thunder_Fang"
+		"dynn_Thunder_Goat"
+		"dynn_Thunder_Hand"
+		"dynn_Thunder_Heart"
+		"dynn_Thunder_Hill"
+		"dynn_Thunder_Hold"
+		"dynn_Thunder_Holm"
+		"dynn_Thunder_Maul"
+		"dynn_Thunder_Ram"
+		"dynn_Thunder_Sky"
+		"dynn_Thunder_Spear"
+		"dynn_Thunder_Stone"
+		"dynn_Thunder_Sun"
+		"dynn_Thunder_Sword"
+		"dynn_Thunder_Wing"
+		"dynn_Thunder_Wolf"
+		"dynn_Wind_Hold"
+		"dynn_Wind_Holm"
+		"dynn_Wind_Peak"
+		"dynn_Wind_Reach"
+		"dynn_Wind_Rune"
+		"dynn_Wind_Spear"
+		"dynn_Wind_Spirit"
+		"dynn_Wise_Eyed"
+		"dynn_Wise_Eyes"
+		"dynn_Wise_Fang"
+		"dynn_Wise_Owl"
+		"dynn_Wise_Stone"
+		"dynn_Wolf_Blood"
+		"dynn_Wolf_Claw"
+		"dynn_Wolf_Eye"
+		"dynn_Wolf_Eyed"
+		"dynn_Wolf_Fang"
+		"dynn_Wolf_Fire"
+		"dynn_Wolf_Paw"
+		"dynn_Wolf_Rune"
+		"dynn_Wolf_Song"
+		"dynn_Wolf_Spirit"
+		"dynn_Wolf_Tooth"
+		"dynn_Wood_Crow"
+	}
+
+	male_names = {
+		5 = {  #Canon names
+			阿尔德农 阿姆温德 阿尔克伊利 阿尔内 阿尔尔克恩 阿尔夫伊德 阿兹乌尔
+			布阿尔阿克 布阿尔安 布厄尔特伊尔 比约恩 布奥斯阿
+			克阿尔德安 克奥尔布安
+			德耶特姆阿尔 德奥姆恩阿利 德乌布恩 
+			厄伊恩阿尔 埃尔伊克 厄尔奥尔恩 恩德阿尔 恩夫厄尔 厄夫尔伊翁 
+			弗厄尔德 弗因恩 弗伊什厄尔
+			格阿尔恩艾特 格乌尔德 格乌尔斯
+			赫阿尔夫奥尔 赫阿尔奥弗 赫阿斯 赫阿夫阿尔 赫厄格阿尔 赫厄尔斯德伊姆 赫厄斯 
+			伊姆赫阿尔 伊斯奥尔阿斯 伊夫阿尔 伊夫阿特 
+			吉厄尔伊克 吉奥夫 
+			克厄利 克伊夫耶尔 克奥尔格尔伊姆 克乌尔德 
+			尔伊尔 
+			姆阿弗厄尔阿斯 姆阿尔特安 姆奥夫尔安 姆伊尔
+			恩厄克赫特安 
+			奥尔阿弗 奥沃伊恩
+			普阿德艾格 普阿尔夫 
+			尔安恩 尔阿尼阿尔 尔厄克克阿斯 尔奥尔弗 尔瓦德安 
+			斯因德伊 斯伊斯伊格 斯伊克斯姆阿 
+			特奥尔 斯厄尔姆 特阿尔因
+			夫厄尔阿尔德 夫伊尔姆伊克  
+		}
+		1 = { #modcanon names
+			阿尼阿尔 阿尼阿尔 阿尔弗阿尔因 阿尔格奥特 阿恩乌恩德 阿尔恩赫伊尔德 阿尔恩弗因恩 阿斯德伊斯 阿斯格埃尔 阿斯厄尔 阿斯阿克 奥德温
+			布奥格 布厄伊恩伊尔 布厄尔格特赫奥尔 布吉阿尔克 布吉阿尔特尔 布吉奥尔 布吉奥尔夫阿尔 布安恩 布奥德夫阿尔 布阿姆 布厄德 布奥尔
+			克恩乌特
+			德安尔阿斯 德阿格 德伊尔伊
+			厄格伊尔 埃尔伊弗 厄尔德尔 恩德 恩尔伊 厄尔尔因 厄尔伊克 艾布安德 艾夫因德
+			弗厄尔阿格伊 弗因恩尔 弗奥克伊 弗奥尔克姆阿尔 弗艾尔 弗伊特吉奥弗 弗奥德
+			格奥特伊 格埃尔弗因恩 格埃尔 格厄利伊尔 格厄尔伊德 格厄斯 格奥尔姆 格伊姆阿尔 格伊姆奥尔恩 格因德 格乌德奥尔姆尔 格乌德伊克 格温恩阿尔 格温恩 格乌尔布尔安德 格伊尔伊德
+			赫阿尔弗德安 赫阿尔弗恩阿尔 赫阿尔厄克 赫阿夫阿尔 赫亚尔特伊 赫吉阿尔克伊尔 赫吉阿尔特伊 赫吉阿尔姆阿尔 赫吉奥尔特 赫奥斯夫伊尔 赫尔阿恩伊 赫尔安 赫尔奥德伊 赫温德伊
+			伊恩格厄姆阿尔
+			吉奥尔 吉奥赫安 吉奥克乌尔 吉奥姆阿尔
+			克阿德阿尔 克阿尔弗尔 克厄特伊尔 克奥尔 克奥尔尔 克奥尔姆阿克 克奥特赫姆奥尔恩
+			尔尤特 尔吉奥特 尔奥德因 尔奥德姆温德 尔奥格伊 尔奥普特
+			姆阿克 姆阿尔 姆阿尼伊 姆阿尼乌斯 姆奥尔德 姆温德伊 姆乌尔斯伊
+			恩阿尔夫 恩吉阿尔 恩吉奥尔德
+			奥德 奥德德尔 奥尔埃弗 奥尔夫伊尔 奥尔厄斯 奥尔姆尔 奥尔因
+			尔阿尼阿尔 尔阿尼奥克 尔厄格因 尔埃德阿尔 尔厄伊恩阿尔 尔安恩 尔奥尔德 尔奥尔 尔乌恩伊 尔乌恩阿尔
+			斯厄夫伊尔 斯厄德伊尔 斯厄格格夫阿尔 斯伊格厄姆阿尔 斯伊格厄尔伊克 斯伊格赫夫阿特 斯伊克特恩 斯厄格 斯克吉奥尔德 斯温德伊 斯乌尔特 斯乌尔特尔 斯阿尔伊 斯厄伊恩阿尔 斯伊格安德 斯乌尔尔阿 斯夫阿尔特尔伊恩格厄尔 斯夫恩 斯夫厄尔德 斯夫厄尔克 斯夫厄尔 斯安
+			斯奥尔德 特赫尔奥斯 特奥克 特奥克伊 特奥尔布恩 特奥尔 特奥尔格埃尔 特奥尔姆温德 特奥尔伊克 特奥尔斯特恩 特安德伊尔 特奥恩德 特伊格 特伊格夫 特伊尔尔因
+			乌尔斯特奥尔
+			夫阿尔伊 夫阿尔 夫阿尔克翁 夫厄格阿尔德尔 夫厄克厄尔 夫厄尔埃弗 夫厄斯特格埃尔 夫厄斯安 夫厄特尔 夫伊德阿尔 夫伊格伊尔 夫伊格奥特 夫奥格
+			沃阿尔格 沃厄恩格奥
+			伊姆伊尔 伊恩格夫阿尔 伊恩格夫阿尔 伊恩格夫伊
+		}
+	}
+
+	female_names = {
+		15 = { #Canon names
+			阿尼厄斯 阿恩阿什 安吉阿 阿斯伊德 安恩伊斯
+			布厄斯阿克
+			克阿斯阿尔
+			德阿格姆阿尔 德埃尔德 
+			厄特
+			弗伊德阿 弗乌尔尔恩阿 
+			格伊斯阿尔 格乌尔 格乌尔德阿 格伊德阿 
+			赫伊尔德 
+			吉阿恩厄 
+			克厄尔阿赫 克阿特特尔因
+			尔伊尔吉阿 尔因恩阿 尔奥沃厄恩恩阿 
+			姆奥尔伊格安恩安 姆韦尔 姆伊尔
+			恩因恩 
+			尔伊利阿 尔乌恩阿 
+			斯厄德德尔阿 斯厄恩阿斯 西格里德 斯夫阿尔阿赫 斯安恩阿克 
+			特阿姆阿尔 斯厄尔瓦 特伊尔德德阿 
+			伊伊尔德 
+		}
+		3 = { #Modcanon names
+			阿尔恩赫伊尔德 阿尔恩奥尔阿 阿斯阿 阿什伊尔德 阿斯奥格 阿斯伊德 阿斯伊 阿斯夫奥尔
+			布厄尔格温恩 布约利奥克 布奥利阿 布温赫伊尔德阿 布伊恩吉阿
+			德阿格温 德阿利阿 德伊弗阿
+			埃尔德伊斯 厄姆布尔阿 厄斯伊德 艾德伊斯 艾夫奥尔
+			弗伊格
+			格埃尔恩伊 格耶尔安德 格奥 格温恩阿 格乌德恩伊 格乌德温 格乌利阿 格温恩赫伊尔德 格伊尔伊德
+			赫阿尔尔德伊斯 赫埃斯 赫厄尔格阿 赫厄尔德伊斯 赫厄尔尔埃弗 赫伊尔德阿 赫伊尔德伊 赫伊尔德尔 赫尔厄弗恩阿 赫尔奥德恩伊
+			伊德温恩 伊恩格伊尔伊德 伊斯格厄尔德
+			吉奥德伊斯 吉奥尔埃德
+			克阿特 克阿特尔阿
+			尔乌特阿 尔乌夫弗伊恩阿
+			奥尔夫阿
+			尔阿尼阿 尔安夫埃格
+			斯阿尔德伊斯 斯伊布 斯伊格 斯伊格温 斯伊夫 斯乌尔德 斯奥尔 斯奥尔夫埃格 斯夫阿尔阿
+			斯奥尔温恩 斯乌尔伊德 特赫尔奥夫 斯伊尔 特奥尔阿 特奥恩阿 特奥尔温恩
+			温恩
+			夫伊格德伊斯
+			伊恩格夫伊尔德 伊尔伊 伊尔斯阿
+		}
+		1 = { #Unaccented and unhyphenated names from the vanilla Swedish namelist
+			阿尔厄特阿 阿尔弗赫伊尔德 阿尔弗尔伊德赫 安恩阿 阿斯阿  
+			布耶特阿 布伊尔格伊特阿 布奥斯伊尔德 
+			克厄克伊尔亚 
+			厄德尔阿 厄尔因 厄尔伊斯阿布厄特 
+			弗厄吉阿 
+			格温赫伊尔德 格伊尔阿 格乌尔尔伊 格伊斯阿 
+			赫阿弗伊德 赫厄尔厄恩阿 赫奥尔姆弗尔伊德 
+			伊尔亚恩阿 伊恩格阿 伊恩格厄布奥尔格 伊恩格厄格厄尔德 因弗伊德 因尔伊德 
+			克阿尔因 克阿特阿尔伊恩阿 克阿特 克伊斯伊恩阿 
+			尔因德阿 
+			姆厄尔 姆阿尔姆弗尔伊德 姆阿尔格阿尔厄特阿  
+			尔阿格恩弗尔伊德 尔阿格恩赫伊尔德 尔伊克伊斯阿 
+			斯阿格阿 斯阿尔阿 斯奥弗亚 斯夫安赫伊尔德 
+			斯奥尔德伊斯 
+			乌尔夫赫伊尔德 
+			伊尔夫阿 
+		}
+	}
+
+	patronym_suffix_male = "dynnpat_suf_sen"
+	patronym_suffix_female = "dynnpat_suf_sdotten"
+	always_use_patronym = yes
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 15
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 15
+
+	mercenary_names = {
+		{ name = "mercenary_company_gota_band" }
+
+	}
+}
+name_list_brecilian = {
+
+	cadet_dynasty_names = {
+		"dynn_Coilltearn"
+		"dynn_Foraire"
+		"dynn_Sealgairn"
+		"dynn_Smarabhrat"
+		"dynn_Molgean"
+		"dynn_Faolcairn"
+		"dynn_Seabhagairn"
+		"dynn_Caorcise"
+		"dynn_Nathairn"
+		"dynn_Biltheirn"
+		"dynn_Arundell"
+		"dynn_Killigrew"
+		"dynn_Boscawen"
+		"dynn_Rashleigh"
+		"dynn_Vyvyan"
+		"dynn_Trelawne"
+		"dynn_Cadell"
+		"dynn_Dinefwr"
+		"dynn_Rhodri"
+		"dynn_Llywarch"
+		"dynn_Tewdwr"
+		"dynn_Gruffydd"
+		"dynn_Pebidiog"
+		"dynn_Cemaes"
+		"dynn_Emlyn"
+		"dynn_Is_Aeron"
+		"dynn_Uwch_Aeron"
+		"dynn_Penweddig"
+		"dynn_Mawr"
+		"dynn_Dychan"
+		"dynn_Cydweli"
+		"dynn_Gwyr"
+		"dynn_Gwyn"
+		"dynn_Bre"
+		"dynn_Pren"
+		"dynn_Avon"
+		"dynn_Den_Bal"
+		"dynn_Descajor"
+		"dynn_Ruudoirn"
+		"dynn_Cuselgoirn"
+		"dynn_Smaratuag"
+		"dynn_Spirudansairn"
+		"dynn_Spiruneach"
+		"dynn_Tuagairn"
+		"dynn_Bogairn"
+		"dynn_Daircairn"
+		"dynn_Abguid"
+	}
+
+	dynasty_names = {
+		"dynn_Coilltearn"
+		"dynn_Foraire"
+		"dynn_Sealgairn"
+		"dynn_Smarabhrat"
+		"dynn_Molgean"
+		"dynn_Faolcairn"
+		"dynn_Seabhagairn"
+		"dynn_Caorcise"
+		"dynn_Nathairn"
+		"dynn_Biltheirn"
+		"dynn_Arundell"
+		"dynn_Killigrew"
+		"dynn_Boscawen"
+		"dynn_Rashleigh"
+		"dynn_Vyvyan"
+		"dynn_Trelawne"
+		"dynn_Cadell"
+		"dynn_Dinefwr"
+		"dynn_Rhodri"
+		"dynn_Llywarch"
+		"dynn_Tewdwr"
+		"dynn_Gruffydd"
+		"dynn_Pebidiog"
+		"dynn_Cemaes"
+		"dynn_Emlyn"
+		"dynn_Is_Aeron"
+		"dynn_Uwch_Aeron"
+		"dynn_Penweddig"
+		"dynn_Mawr"
+		"dynn_Dychan"
+		"dynn_Cydweli"
+		"dynn_Gwyr"
+		"dynn_Gwyn"
+		"dynn_Bre"
+		"dynn_Pren"
+		"dynn_Avon"
+		"dynn_Den_Bal"
+		"dynn_Descajor"
+		"dynn_Ruudoirn"
+		"dynn_Cuselgoirn"
+		"dynn_Smaratuag"
+		"dynn_Spirudansairn"
+		"dynn_Spiruneach"
+		"dynn_Tuagairn"
+		"dynn_Bogairn"
+		"dynn_Daircairn"
+		"dynn_Abguid"
+	}
+	
+	male_names = {
+		阿德奥伊尔 厄德安 阿尔阿恩奥尔乌斯 阿尔厄弗 阿尔乌尔厄德 阿恩阿奥克 阿恩伊乌德 阿尔格安特布尔伊 阿尔格安特姆奥厄特 奥斯奥尔 阿尔特赫乌尔 阿德恩 克阿恩乌阿克 克伊恩奥格 克厄德厄尔 克厄斯厄尔 德伊尔伊克 伊利伊克
+		恩德厄尔耶恩特 布厄尔伊 布厄德奥斯 布埃德克乌姆 布埃德尤德 布恩克伊 布厄奥克 布厄斯奥克 布伊斯厄尔 布乌德伊克 布乌德奥克 布乌德奥格 克阿德奥 克阿德奥克 克阿德奥格 克阿德奥尔 克阿德伊 克安特格乌厄伊斯恩
+		克阿尔安特奥克 克阿特格乌特伊克 克奥尔德奥利伊 克恩姆因 克伊恩格乌尔 克因赫奥厄德尔 克奥姆奥埃尔 克奥恩安 克奥恩德奥尔 克奥恩姆奥恩奥克 克奥恩奥姆奥尔 克奥恩尔厄德厄 克奥尔沃恩 克乌布伊 克乌尔姆因 克伊布伊 德厄尔奥什 德奥弗阿格安 德奥恩奥尔特
+		德奥恩耶尔特 德奥恩伊阿尔特赫 德温格阿尔特赫 德伊弗恩沃阿尔 厄尔伊德 厄尔伊德尤斯 厄尔韦德 厄恩奥德厄尔 厄尔布因 厄尔克 厄尔特赫 厄恩伊 弗厄尔埃克 弗厄尔弗厄尔德伊恩
+		弗阿克安 弗阿格安 弗约克 格厄尔安特 格厄斯 格阿德尔翁 格阿特克安特 格伊弗尤德 格乌德阿尔 格韦恩特阿恩厄特 格韦恩特伊格伊尔恩 格韦恩克乌姆 格韦特赫尔伊特 格乌尔布奥德乌 格乌尔克安特 格乌尔克恩克奥尔 格乌尔克伊 格乌尔克翁 格乌尔德伊尔伊克
+		格乌尔格瓦尔厄特 格乌尔格韦斯特尔 格乌尔厄特厄尔 格乌尔亚恩特 格乌尔尔奥乌厄恩 格乌尔特赫克伊德 格沃伊恩厄阿尔 格沃尔耶恩斯 格奥尔尔瓦 赫厄尔奥克 赫厄德伊恩 赫厄尔恩阿姆 赫厄尔伊格 赫因克奥姆赫阿尔 赫奥普克因 赫乌沃阿尔 亚尔恩格瓦利翁 伊尔克阿尔特赫翁 伊尔尤德
+		伊恩伊斯伊安 约恩阿 伊斯厄尔 尤德伊克厄尔 尤德恩厄尔特赫 吉阿克乌特 吉乌德伊克厄尔 吉乌德奥克 吉乌德阿尔 克 克耶 克恩安 克恩斯埃克 克伊布伊 尔厄克乌姆 尔伊德 尔奥伊 尔奥乌厄恩安 尔乌姆阿尔克赫 尔乌德 姆阿布安 姆阿德翁
+		姆阿德温 姆阿德伊恩 姆安克乌斯 姆阿尔克赫 姆阿尔克赫厄利 姆阿尔格赫 姆奥格安 姆埃格安特 姆阿特厄尔亚恩阿 姆阿特韦德 姆厄德奥德 姆厄格阿尔 姆厄尔奥尔
+		姆厄恩厄弗厄德阿 姆厄尔伊恩 姆阿尔乌安 姆厄尔亚德奥克 姆厄尔亚斯厄克 姆厄尔姆因 姆厄夫奥尔 姆伊尔克厄恩奥克 姆伊恩厄弗伊德阿 姆因夫厄尔 姆奥德翁 姆奥尔 姆奥尔克安特 姆奥尔德阿弗
+		姆奥德厄德 姆奥尔厄斯奥 姆伊布阿尔 姆伊尔奥尔 姆伊恩弗尔厄德阿 恩厄克特安 恩厄奥特 奥斯斯恩 奥斯阿尔尔特 普厄尔安 普厄特奥克 普伊尔安 普乌特厄尔 普伊尔安 尔厄斯恩 尔伊克阿特乌斯
+		尔因德乌尔安 尔约尔 尔约斯阿姆 尔伊沃阿尔 尔奥尔奥普 尔奥恩安 尔奥恩阿尔 尔乌姆安 尔伊德 斯阿尔恩恩 斯阿尔奥姆翁 斯阿尔沃伊斯 斯阿姆斯温 斯厄尔厄夫安 斯伊尔因 斯乌尔伊安 斯乌尔耶恩 特阿姆阿尔安克 特阿尔安
+		特厄格沃因 特厄尔恩特 特厄尔伊斯耶恩 特厄斯伊翁 特厄德阿尔 特厄德阿尔伊克 特厄沃德沃尔 特奥姆阿斯 斯厄特格奥 特乌德埃克 特乌德伊 特乌德伊恩乌斯 特乌德伊 特伊斯伊尔约 温格乌斯
+		乌恩伊 乌斯厄尔 夫厄弗伊恩 夫奥尔特厄格伊恩 沃恩赫厄德恩 沃恩斯恩特 沃因恩奥克 沃伊利奥 伊恩伊尔
+	}
+	female_names = {
+		
+		厄德奥克 阿恩阿格韦斯特尔 阿恩阿乌德阿特 阿恩阿乌普奥斯 阿尔格安特埃尔因 阿尔特阿克阿 布耶克阿 布耶格 布厄夫伊特阿 布伊夫伊斯 布乌德奥克 克阿特格韦斯特尔 克安格阿尔 克安格乌尔厄德 克安沃恩 克厄恩厄德伊翁 克伊弗伊沃 德厄恩格厄尔
+		德尤斯厄特 德韦赫翁 恩德厄尔耶恩特 恩德厄利耶恩特阿 恩德厄利伊翁 厄恩奥德奥什 厄斯伊尔尔特 厄斯阿 厄沃斯安恩埃克 弗瓦恩德尔埃克 格奥伊乌克恩 格奥伊乌姆厄德 格韦尔厄特 格韦恩布尔伊斯 格韦恩克恩
+		格韦恩克厄恩厄德尔 格韦恩克奥尔 格韦恩格韦尔特赫尔翁 格韦恩格乌伊乌 格韦恩姆翁 格韦恩厄尔厄特 赫阿尔布尤 亚 伊尔克乌姆 约弗阿 伊斯厄奥 伊斯厄尔特 伊斯奥德 伊斯奥尔德 伊斯奥特阿 伊斯乌德 伊斯阿
+		尤德赫恩特 尤德普尔奥斯 伊兹奥尔德阿 克阿尔因 克艾恩 尔乌赫厄尔伊克 尔温克恩 姆阿布伊恩 姆阿什厄斯 姆厄吉韦斯特尔 姆厄德韦尔 姆厄奥恩尔 姆伊尔伊安 姆奥尔韦斯 奥恩克厄恩厄德尔 奥恩克乌姆 奥恩格乌厄恩 奥尔德格乌伊德厄尔 乌尔克恩 乌尔德伊尔伊克 普厄尔厄姆 普奥斯恩
+		普奥斯格韦特厄尔 尔安恩奥厄乌 尔乌姆 尔乌姆温 斯厄恩阿尔阿 斯伊德厄利 斯乌尔克恩 斯乌利埃斯奥克 斯乌尔姆厄德 特阿恩格乌伊斯特尔 特厄克阿 特厄斯阿 夫伊普 夫厄普阿 沃厄恩厄德奥克 沃恩恩 沃恩恩阿
+		伊斯厄尔特 兹恩恩奥尔
+	}
+	
+	patronym_prefix_male = "dynnpat_pre_ab"
+	patronym_prefix_female = "dynnpat_pre_merch"
+	always_use_patronym = yes
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 80
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 50
+	mother_name_chance = 0
+	
+	
+
+	mercenary_names = {
+		{ name = mercenary_company_bodyguards_of_gwendolen }
+	}
+}
+name_list_chasind = {
+
+	cadet_dynasty_names = {
+		"dynn_Cynfyn" #<-- Beginning of the vanilla Welsh names
+		"dynn_Caereinion"
+		"dynn_Glastenning"
+		"dynn_Lleyn"
+		"dynn_Mostyn"
+		"dynn_Rhufoniog"
+		"dynn_Maelor"
+		"dynn_Penllyn"
+		"dynn_Tewdwr"
+		"dynn_Meilyr"
+		"dynn_Mochnant"
+		"dynn_Buellt"
+		"dynn_Llewellyn"
+		"dynn_Mechain"
+		"dynn_Cedewain"
+		"dynn_Penweddig"
+		"dynn_Amwythig"
+		"dynn_Caerloyw"
+		"dynn_Elara"
+		"dynn_Emlyn"
+		"dynn_Rhuddlan"
+		"dynn_Llwydiarth"
+		"dynn_Aberavon"
+		"dynn_Dunoding"
+		"dynn_Pebidiog"
+		"dynn_Deugleddyf"
+		"dynn_Deheuwynt"
+		"dynn_Eginog"
+		"dynn_Gorfynydd"
+		"dynn_Gwyr"
+		"dynn_Senghenydd"
+		"dynn_Crwthor"
+		"dynn_Arfon"
+		"dynn_Gwynn"
+		"dynn_Cadfeal"
+		"dynn_Cannevet"
+		"dynn_Llyn"
+		"dynn_Gwarthaf"
+		"dynn_Aeron"
+		"dynn_Emlyn"
+		"dynn_Cedweli"
+		"dynn_Gwrinydd"
+		"dynn_Talgarth"
+		"dynn_Pengwern"
+		"dynn_Penrhys"
+		"dynn_Lloyd"
+		"dynn_Llifon"
+		"dynn_Abermenai"
+		"dynn_Penfro"
+		"dynn_Gilmyn"
+		"dynn_Conwy"
+		"dynn_Clwyd"
+		"dynn_Isaled"
+		"dynn_Talhaiarn"
+		"dynn_Brynffenigl"
+		"dynn_Llechwedd"
+		"dynn_Cefeliog"
+		"dynn_Carmarthen"
+		"dynn_Caenogion"
+		"dynn_Maelienydd"
+		"dynn_Elfael"
+		"dynn_Mynydd"
+		"dynn_Bangor"
+		"dynn_Mynyw"
+		"dynn_Llandaff"
+		"dynn_Arllechwedd"
+		"dynn_Tegaingl"
+		"dynn_Anwyl"
+		"dynn_Cyfeiliog"
+		"dynn_Fane"
+		"dynn_Gruffydd"
+		"dynn_Tegaingl"
+		"dynn_Coel"
+		"dynn_Glywysing"
+		"dynn_Llywelin"
+		"dynn_Cynllibiwg"
+		"dynn_Evans"
+		"dynn_Maelienydd"
+		"dynn_Rhosyr"
+		"dynn_Cemais"
+		"dynn_Meirionydd"
+		"dynn_Aberdaron"
+		"dynn_Buellt"
+		"dynn_Llwydiarth"
+		"dynn_Caerloyw"
+		"dynn_Brogyntyn"
+	}
+
+	dynasty_names = {
+		"dynn_Cynfyn" #<-- Beginning of the vanilla Welsh names
+		"dynn_Caereinion"
+		"dynn_Glastenning"
+		"dynn_Lleyn"
+		"dynn_Mostyn"
+		"dynn_Rhufoniog"
+		"dynn_Maelor"
+		"dynn_Penllyn"
+		"dynn_Tewdwr"
+		"dynn_Meilyr"
+		"dynn_Mochnant"
+		"dynn_Buellt"
+		"dynn_Llewellyn"
+		"dynn_Mechain"
+		"dynn_Cedewain"
+		"dynn_Penweddig"
+		"dynn_Amwythig"
+		"dynn_Caerloyw"
+		"dynn_Elara"
+		"dynn_Emlyn"
+		"dynn_Rhuddlan"
+		"dynn_Llwydiarth"
+		"dynn_Aberavon"
+		"dynn_Dunoding"
+		"dynn_Pebidiog"
+		"dynn_Deugleddyf"
+		"dynn_Deheuwynt"
+		"dynn_Eginog"
+		"dynn_Gorfynydd"
+		"dynn_Gwyr"
+		"dynn_Senghenydd"
+		"dynn_Crwthor"
+		"dynn_Arfon"
+		"dynn_Gwynn"
+		"dynn_Cadfeal"
+		"dynn_Cannevet"
+		"dynn_Llyn"
+		"dynn_Gwarthaf"
+		"dynn_Aeron"
+		"dynn_Emlyn"
+		"dynn_Cedweli"
+		"dynn_Gwrinydd"
+		"dynn_Talgarth"
+		"dynn_Pengwern"
+		"dynn_Penrhys"
+		"dynn_Lloyd"
+		"dynn_Llifon"
+		"dynn_Abermenai"
+		"dynn_Penfro"
+		"dynn_Gilmyn"
+		"dynn_Conwy"
+		"dynn_Clwyd"
+		"dynn_Isaled"
+		"dynn_Talhaiarn"
+		"dynn_Brynffenigl"
+		"dynn_Llechwedd"
+		"dynn_Cefeliog"
+		"dynn_Carmarthen"
+		"dynn_Caenogion"
+		"dynn_Maelienydd"
+		"dynn_Elfael"
+		"dynn_Mynydd"
+		"dynn_Bangor"
+		"dynn_Mynyw"
+		"dynn_Llandaff"
+		"dynn_Arllechwedd"
+		"dynn_Tegaingl"
+		"dynn_Anwyl"
+		"dynn_Cyfeiliog"
+		"dynn_Fane"
+		"dynn_Gruffydd"
+		"dynn_Tegaingl"
+		"dynn_Coel"
+		"dynn_Glywysing"
+		"dynn_Llywelin"
+		"dynn_Cynllibiwg"
+		"dynn_Evans"
+		"dynn_Maelienydd"
+		"dynn_Rhosyr"
+		"dynn_Cemais"
+		"dynn_Meirionydd"
+		"dynn_Aberdaron"
+		"dynn_Buellt"
+		"dynn_Llwydiarth"
+		"dynn_Caerloyw"
+		"dynn_Brogyntyn"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			阿尔艾恩 
+			克阿赫伊尔 克厄恩阿伊恩 
+			德奥斯奥夫 德伊斯安 
+			格奥恩 
+			赫厄尔艾恩 
+			吉阿斯 
+			恩厄布乌恩阿尔 恩伊尔 
+			尔奥恩艾恩 
+			特伊格阿利 
+			沃阿尔格安 
+			夫厄尔克奥尔姆因斯
+		}
+		1 = { #Unaccented and unhyphenated names from the vanilla Welsh namelist
+			阿德阿 阿吉阿尔 阿德安 厄德安 阿尔安 阿尔德沃尔 阿尔格沃伊恩 阿尔伊斯安德厄尔 阿尔乌尔厄德 阿尔沃伊恩 阿恩阿尔奥德
+			安德耶斯 阿恩厄乌尔因 安尔阿弗 安利厄什 安恩沃恩 阿尔格阿德 阿尔奥德 阿尔特赫恩 阿尔特赫弗厄尔 阿尔特赫弗奥德德沃 阿尔特赫沃尔
+			阿尔特赫沃斯 阿尔特赫沃伊斯 阿斯阿 阿斯阿弗 奥斯 布阿恩格阿尔 布厄德伊尔 布厄尔伊 布厄尔特赫格沃伊恩 布厄尔特赫沃阿尔尔特 布厄德伊恩 布厄德伊格
+			布埃德乌德 布安沃阿尔阿德 布伊德 布约格 布奥克赫弗厄尔 布尔沃特 布尔沃伊恩 布伊什安 布阿_恩 克阿德厄利 克阿德艾尔恩
+			克阿德弗厄尔 克阿德弗安 克阿德奥格 克阿德 克阿德阿尔 克阿德阿尔阿德 克阿德阿利翁 克阿德阿尔厄德 克阿德沃格安 克阿德沃尔 克艾 克艾德 克安
+			克阿尔阿德奥格 克阿斯阿尔 克阿斯阿利翁 克奥德阿弗 克厄德伊格 克厄德伊恩 克厄恩厄乌 克厄尔厄德伊格 克伊德奥格 克奥厄尔 克奥尔恩特因 克乌赫厄尔伊恩
+			克乌斯恩恩因 克沃尔弗伊恩 克沃尔伊格 克伊德伊弗奥尔 克伊德伊什 克伊恩安 克伊恩德德厄尔沃 克伊恩德伊德安 克伊恩德德伊尔安 克伊恩德艾尔恩
+			克伊恩弗厄尔 克伊恩弗阿尔克赫 克伊恩弗奥尔 克伊恩弗厄德德沃 克伊恩弗厄尔伊恩 克伊恩弗尔安 克伊恩弗伊恩 克伊恩格阿尔 克伊恩格恩 克伊恩沃阿利翁 克伊恩沃阿尔厄德
+			克伊恩沃尔伊格 克伊恩沃伊德 克伊恩伊尔 克伊斯安特 德阿弗伊德 德厄赫厄沃安特 德厄伊恩伊奥尔 德厄沃伊 德奥格弗厄尔 德伊斯安 德乌姆恩阿格瓦尔 德伊弗安
+			德伊弗恩阿尔特赫 德伊弗恩沃阿尔 德伊弗恩沃阿利翁 德伊恩奥德 德伊沃厄尔 厄德厄尔恩 厄德恩伊弗厄德 厄德恩伊沃安 厄德伊德 厄德伊恩
+			厄德伊尔弗尔厄德 厄伊恩伊翁 厄尔弗因 厄尔伊德伊尔 厄尔伊斯 厄尔伊斯厄德 厄尔乌德 厄尔伊斯安 厄姆尔伊斯 恩弗伊德艾格 厄尔布 厄尔克尔沃弗
+			厄德阿弗 厄沃伊阿斯 弗厄尔恩弗厄尔 弗伊尔伊普 弗弗尔约格 弗弗沃德沃尔 弗阿格安 弗弗尔安斯伊斯 弗伊什安 弗伊尔斯伊尔 格阿姆翁 格阿尔姆翁
+			格厄尔安特 格厄尔阿尔尔特 格尔沃伊德耶恩 格伊沃伊斯 格奥德伊恩 格奥尔奥恩沃伊 格奥恩沃 格乌弗伊德 格伊格奥尔 格乌尔厄特 格沃阿尔克赫姆艾
+			格沃恩 格沃恩沃伊恩沃伊恩 格沃厄尔斯特安 格沃厄尔特赫厄弗伊尔 格沃厄尔特赫厄尔恩 格沃伊德奥尔 格沃伊德奥尔因 格沃伊恩 格沃伊德伊尔 格沃伊尔伊姆
+			格沃尔弗奥尔 格沃尔弗奥德德沃 格沃尔格安特 格沃尔格厄恩厄乌 格沃尔格伊 格沃尔亚德 赫阿尔伊 赫厄尔厄沃阿尔尔特 赫乌沃 赫伊沃厄尔
+			亚格奥 伊夫奥尔 伊德恩厄尔特赫 伊德阿尔 伊德阿利翁 耶斯伊恩 伊厄乌安 伊弗奥尔 约 约安 约尔奥 约尔沃厄尔特赫 伊斯厄尔
+			利厄斯 利厄沃 利伊尔 利伊沃阿尔克赫 利伊沃厄尔伊恩 姆阿克斯恩 姆阿德奥格 姆厄尔 姆厄尔克沃恩 姆厄尔格沃恩 姆厄恩伊尔克赫 姆阿尔克赫
+			姆阿尔厄德乌德 姆阿斯 姆奥格安 姆埃尔伊尔 姆埃尔克赫伊翁 姆埃尔亚德奥格 姆埃尔伊翁 姆厄尔弗伊恩 姆厄尔伊格
+			姆伊赫阿恩格厄尔 姆奥尔弗阿尔克赫 姆奥尔格安 姆奥尔耶恩 姆奥尔伊德 姆沃伊恩 米尔丁 恩奥弗厄德 恩埃斯翁 恩奥沃伊 恩伊恩亚沃 奥斯阿尔尔特
+			奥沃阿伊恩 乌克伊德 普阿德厄尔恩 普阿德伊格 普安德奥弗 普阿斯格恩 普阿德阿尔恩 普奥尔 普厄德 普厄尔厄德伊尔 普乌布伊格 普伊尔
+			尔厄伊恩阿尔尔特 尔伊克厄尔特 尔伊格厄恩厄乌 尔伊尔伊德 尔伊沃阿尔 尔伊沃阿利翁 尔奥布厄尔特 尔奥德伊 尔乌弗翁
+			尔温 尔伊德厄尔克赫 尔伊德奥格 尔伊斯 尔亚格厄德 尔伊克赫沃因 斯安德 斯阿沃伊尔 斯厄弗厄尔乌斯 斯埃斯伊利 斯厄尔伊弗
+			斯厄恩伊尔尔特 斯厄尔伊格伊 斯耶弗弗尔 斯伊翁 斯约尔 斯伊沃奥恩阿 斯厄弗恩 斯伊恩伊安 斯乌尔耶恩 特阿尔耶斯因 特厄格奥恩沃伊
+			特厄格沃伊德 特埃尔奥 特埃特赫弗阿尔克赫 特厄德厄布乌尔 特厄沃德奥斯 特厄沃德尔伊格 特厄沃德沃尔 特奥姆奥斯 特阿赫阿厄阿尔恩 特乌德乌尔 特乌德阿尔
+			特乌德阿利翁 特伊德伊 特伊弗奥厄德 特伊斯伊尔约 乌尔耶恩 乌斯伊尔 伊恩伊尔 伊斯厄尔
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			安克厄特 阿斯亚 
+			布安沃艾恩 
+			德厄恩奥尔 德恩德伊 
+			格厄恩奥尔 
+			吉奥克奥斯阿 
+			尔伊斯奥特阿 
+			姆厄尔伊尔德 莫瑞甘
+			斯奥伊阿恩克阿 
+			特伊尔耶尔 
+			夫阿恩奥尔阿 
+			伊伊斯艾 
+			兹奥尔伊阿 
+		}
+		3 = { #Modcanon names
+			昂赫阿尔阿
+			斯奥伊阿恩克阿
+		}
+		1 = { #Unaccented and unhyphenated names from the vanilla Welsh namelist
+			阿德耶恩阿 厄尔沃伊德 厄尔奥恩沃恩 厄尔奥恩沃伊 阿弗厄利阿 阿尔伊斯 昂赫阿尔阿德 安恩厄斯 安恩厄斯 安恩沃伊尔 阿恩奥沃厄德 阿尔德德伊恩 阿尔亚恩尔赫奥德
+			布奥德恩 布奥恩沃恩 克阿特因 克安德伊什 克厄尔伊德恩 克厄尔耶 克厄尔伊斯 克伊克厄尔伊 克阿尔伊斯安特 克埃尔沃伊 克伊斯因 德安赫阿德尔沃恩
+			德厄尔伊斯 德厄恩伊斯 德伊恩沃恩 德伊沃艾 德伊德德格乌 厄弗阿 厄弗弗尔奥斯 厄弗尔德德伊尔 厄弗伊尔德德伊尔 埃尔伊沃厄德 厄尔阿伊恩厄 厄尔恩 厄尔厄尔伊
+			厄尔伊恩伊翁 厄尔伊恩奥尔 厄利伊恩 厄恩伊德 厄斯伊尔尔特 厄尔奥恩沃伊 弗厄尔伊斯 弗伊翁 弗弗尔乌尔 弗弗尔艾德 格伊恩伊斯 格沃恩 格沃厄恩阿斯厄德 格沃恩弗厄沃伊 格沃恩赫沃伊弗阿什
+			格沃恩赫沃伊弗阿尔 格沃恩利伊安 格沃恩沃伊恩 格沃厄尔弗伊尔 格沃尔阿德伊斯 赫厄尔 赫阿沃伊斯 赫厄尔厄德 赫厄利阿沃厄斯 赫厄尔沃恩 赫乌恩伊德 赫伊沃厄尔阿 伊尔乌德 伊斯阿布厄尔
+			克阿尔因 尔因 利耶尔 利厄克伊 利埃格伊 利厄克阿 尔奥尔伊 姆阿布伊恩 姆阿什厄斯 姆阿德温 姆厄尔尔伊斯 姆艾尔 姆阿尔伊 姆阿尔尔特 姆阿尔阿尔厄德 姆阿尔克赫厄利 姆阿尔格尔厄德
+			姆阿尔沃恩恩阿 姆奥德 姆厄尔伊斯安特 姆奥尔格安恩阿 姆奥尔耶恩 姆伊弗安沃伊 恩厄斯 恩厄斯阿 恩厄沃尔伊恩阿 恩翁
+			奥尔沃恩 奥恩布尔奥斯 奥沃厄恩阿 普奥斯 尔阿尼厄利 尔伊阿伊恩德厄什 尔伊阿伊恩弗厄尔特 尔亚恩翁 尔奥恩沃恩 斯安恩安特 斯阿尔阿
+			斯厄恩厄恩阿 斯伊布伊尔 斯约恩厄德 斯伊沃安 斯亚_恩 斯乌斯安恩阿 特昂沃伊斯特尔 特厄格阿 伊斯布艾尔 伊斯阿德厄尔
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_lawgochs_followers" }
+		{ name = "mercenary_company_band_of_horned_chasind" }
+
+	}
+}
+name_list_clayne = {
+
+	cadet_dynasty_names = {
+		"dynn_Eremon"
+		"dynn_Tillers"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		"dynn_A__Mhaoirne"
+		"dynn_BairE_ad"
+		"dynn_Breitheamh"
+		"dynn_Caimbeul"
+		"dynn_Cataibh"
+		"dynn_Ceanadach"
+		"dynn_Ceitein"
+		"dynn_Cormaig"
+		"dynn_Donnchaid"
+		"dynn_Gallaibh"
+		"dynn_Glaschu"
+		"dynn_Grannd"
+		"dynn_Lachlainn"
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		"dynn_Machair"
+		"dynn_Madethyn"
+		"dynn_Muireadhach"
+		"dynn_Na_Rannaibh"
+		"dynn_Neacail"
+		"dynn_SdI_bard"
+		"dynn_Sgain"
+		"dynn_Siorrachd"
+		"dynn_Somhairle"
+		"dynn_Srath_Nid"
+		"dynn_Trustaen"
+		"dynn_Nityanila"
+		"dynn_Taerun"
+		{ "dynnp_mac" "dynn_Leahtish" }
+		"dynn_Aedguss"
+		"dynn_Beathasten"
+		"dynn_Cainwig"
+		"dynn_Cathfal"
+		"dynn_Wulff"
+	}
+
+	dynasty_names = {
+		"dynn_Eremon"
+		"dynn_Tillers"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		"dynn_A__Mhaoirne"
+		"dynn_BairE_ad"
+		"dynn_Breitheamh"
+		"dynn_Caimbeul"
+		"dynn_Cataibh"
+		"dynn_Ceanadach"
+		"dynn_Ceitein"
+		"dynn_Cormaig"
+		"dynn_Donnchaid"
+		"dynn_Gallaibh"
+		"dynn_Glaschu"
+		"dynn_Grannd"
+		"dynn_Lachlainn"
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		"dynn_Machair"
+		"dynn_Madethyn"
+		"dynn_Muireadhach"
+		"dynn_Na_Rannaibh"
+		"dynn_Neacail"
+		"dynn_SdI_bard"
+		"dynn_Sgain"
+		"dynn_Siorrachd"
+		"dynn_Somhairle"
+		"dynn_Srath_Nid"
+		"dynn_Trustaen"
+		"dynn_Nityanila"
+		"dynn_Taerun"
+		{ "dynnp_mac" "dynn_Leahtish" }
+		"dynn_Aedguss"
+		"dynn_Beathasten"
+		"dynn_Cainwig"
+		"dynn_Cathfal"
+		"dynn_Wulff"
+	}
+
+	male_names = {
+		20 = { #Canon names
+			安德阿尔 阿尔尔安德
+			布厄尔克赫安 布安德厄尔 布伊尔翁
+			克厄德姆翁 克阿尔恩赫阿德 凯兰 克奥恩奥布阿尔 克奥尔姆阿克 
+			德阿恩厄 德厄夫伊斯 
+			耶姆翁 厄尔德厄尔阿斯 厄尔亚斯 
+			弗奥尔安恩安
+			格阿利阿格厄尔 格阿恩奥特 格厄尔格厄恩伊格 
+			赫阿布恩 赫阿弗特厄尔
+			吉奥安
+			洛根 尔奥尔恩安 尔乌斯亚斯 
+			姆阿布厄恩厄 姆阿尔特厄尔厄尔 姆阿斯厄尔 姆阿斯韦恩 米尔丁 
+			恩亚利
+			奥德阿斯 奥斯恩
+			普阿德伊克 普厄克奥尔 
+			尔阿德温 里奥丹
+			斯阿尔伊姆 斯伊姆翁 
+			提根 特厄恩厄德奥尔 特伊尔安翁 特厄弗伊尔 特乌斯阿
+			夫阿恩厄德因 夫奥尔伊克
+			沃艾尔安 
+		}
+		5 = { #modcanon names
+			阿尔阿尔伊克 阿利斯泰尔
+			克奥恩尔厄斯 克奥恩尔艾 克奥恩奥尔 克韦尔因恩
+			德奥斯
+			弗厄尔格乌斯
+			格阿尔厄特 格阿尔厄斯 格厄尔阿尔德
+			赫阿尔伊斯
+			伊利亚姆 伊尔姆因尔伊克
+			克伊利伊安 克伊斯奥恩
+			尔耶尔伊
+			姆厄尔 姆阿恩乌斯 姆厄德奥特 姆伊赫厄尔
+			恩阿特 恩厄尔斯 恩厄夫安
+			尔伊安 尔瓦尔克
+			特埃格 斯奥姆 特伊利厄尔斯
+			乌尔德尔厄德 乌斯厄尔伊克
+			沃伊恩奥克 沃乌斯厄尔
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist
+			阿阿尔翁 阿布阿_恩 阿布恩厄尔 阿布_尔 阿德奥姆恩阿_恩 阿_厄德 阿_厄吉恩 阿_厄德乌克阿_恩 阿_厄德阿_恩 阿_厄恩格乌斯 阿弗亚斯 艾尔布 艾尔布尔恩德 艾尔布尔恩恩 艾尔克赫乌_ 艾尔德奥布乌尔 艾尔格厄尔 阿_伊尔格厄恩阿_恩 艾尔格乌斯
+			艾尔伊利 艾尔普伊_恩 安布克赫厄利阿什 阿_因德尔 安弗特厄什 安姆埃尔 艾尔厄克赫特阿什 艾尔弗赫因德阿_恩 艾尔弗赫因恩阿_恩 艾尔尔埃德 艾尔姆厄德阿什 阿姆阿尔格艾德 阿姆尔艾_布 安弗乌德阿_恩 安尔奥_恩 安姆克赫艾德 阿_恩尔奥斯阿_恩 阿尔德格阿尔
+			阿尔德格阿尔 阿尔特 阿尔特布尔安 阿尔特格阿尔 阿尔特格乌斯 阿尔特乌克阿_恩 阿尔特乌_尔 阿斯尤克 奥格艾尔 奥格乌斯伊_恩 奥尔特赫韦尔 布阿_厄特赫格阿尔阿什 布阿_厄斯伊_恩 布阿_厄特阿_恩 布_奥_厄德 布阿尔尔弗赫因德 布厄克阿_恩 布厄尔阿什 布赫阿_特艾尔
+			布阿特赫姆阿克 布安 布安德乌布 布阿恩格厄恩 布厄斯阿尔 布伊安 布伊克_恩 布伊克伊_恩 布奥克阿_恩 布瓦特乌尔 布韦德 布_恩安德 布_恩安恩 布奥_恩 布乌_艾德布_奥 克艾什厄尔 克艾尔厄什 克艾尔特 克艾尔布尔
+			克艾尔厄利 克艾斯_恩 克艾斯伊_恩 克艾斯伊_恩 克阿恩阿恩恩 克阿恩阿恩恩阿_恩 克阿尔尔乌斯 克阿斯阿尔 克阿斯阿尔阿_恩 克阿斯阿斯阿什 克阿特赫布阿德 克阿特赫姆阿_厄尔 克阿特赫姆阿_尔 克阿特赫恩约 克阿斯乌布 克奥斯安特伊_恩 克艾_尔特 克艾_恩克赫奥姆尔阿克
+			克艾_恩德厄尔布阿_恩 克埃斯厄尔恩阿什 克厄利阿什 克厄利阿什阿_恩 克恩恩_特伊格 克恩恩-弗阿_厄尔阿德 克恩恩尔阿什阿_恩 克厄尔布阿利 克厄尔恩阿什 克厄尔恩阿什阿_恩 克伊安 克亚尔阿_恩 克伊耶_恩 克伊利伊_恩 克伊恩阿_厄德 克厄姆恩斯 克奥布特赫阿什
+			克奥伊尔普尔 克奥尔克乌 克奥尔姆阿_恩 克奥尔乌姆 克奥姆格阿_恩 克奥恩安格 克奥恩阿利 克奥恩阿利阿_恩 克奥恩阿姆艾尔 克奥恩阿_恩 克奥恩克赫恩恩 克奥恩克赫奥布阿尔 克奥恩德尔阿 克奥恩格阿尔 克奥恩格阿尔阿什 克奥恩格乌斯 克奥恩尔昂 克奥恩姆阿克 克奥恩姆阿克 克艾尔安
+			克奥恩姆阿_厄尔 克奥恩姆阿_尔 克奥恩 克奥恩恩尔阿 克奥恩尔伊_ 克奥恩斯特安斯 克奥恩斯特安特伊_恩 克奥尔布布 克奥尔布阿_恩 克奥尔克克阿_恩 克奥尔克尔阿_恩 克奥尔姆阿克 克奥斯阿什 克奥伊_尔布奥斯 克伊姆特赫安恩 克伊_恩阿_恩 克温德姆阿_厄尔 克韦恩恩姆阿_厄尔
+			克伊_什阿_恩 克奥_恩阿_恩 克韦尔_恩 克韦恩德尔厄斯 克韦尔克特赫 克乌姆阿斯阿什 克阿_厄姆阿_恩 克奥_厄尔布阿德 克奥_厄尔乌布 克奥_厄姆阿_恩 克乌_-阿利艾德 克乌_-布厄特安 克乌_-克厄什 克乌_-克恩 克乌_-克恩-姆阿_斯艾尔 克乌_-克乌_阿尔阿_因 克乌_-格阿姆恩阿 克乌_-尔奥伊_ 克乌_阿恩乌 克乌_尔德乌布 克乌_阿_恩
+			克乌_阿_恩阿_恩 德阿布伊_德 德艾格 德阿尔布阿什 德阿利阿_恩 德阿恩伊厄_尔 德阿斯阿尔 德阿特赫格乌斯 德厄姆阿_恩 德伊斯安 德亚尔姆艾特 德奥厄吉乌斯 德奥姆阿恩格阿尔特 德奥姆恩阿利 德奥恩 德奥恩恩克赫阿德 德奥恩恩克乌安 德奥恩恩德乌布阿_恩 德奥恩恩格阿尔
+			德奥恩乌克阿_恩 德奥厄_尔格乌斯 德奥斯 德乌斯 德乌布-德阿_-尔厄斯 德乌布克恩恩 德乌布格恩恩 德乌布赫 德乌布赫格赫阿利 德乌布赫格尔艾斯 德乌布特赫阿什 德乌布阿_厄德 德乌布阿_恩 德韦布 德韦布厄斯 德韦布恩 德乌恩阿_厄德 德阿_尔阿什 德伊_克韦利 德伊_格阿什 德伊_姆厄
+			德伊_姆阿斯阿什 德伊_姆阿_恩 德伊_恩厄尔特阿什 德乌_恩阿克阿_恩 德乌_恩阿德阿什 德乌_恩克赫阿德 德乌_恩格阿尔 德乌_恩格阿尔阿什 德乌_恩尔昂 厄_阿姆奥恩 厄克赫姆阿尔克阿什 厄_克赫特格阿尔 厄_克赫特格乌斯 厄克赫特赫伊格厄尔恩 厄什韦德 厄_伊克恩厄什 厄_伊克恩厄什阿_恩 厄尔阿_伊尔 厄_恩阿 厄_恩尔伊 厄_奥什阿德
+			厄奥什艾德 厄奥什乌 厄奥什乌克阿_恩 厄_奥格安 厄尔克 厄尔克艾德 厄尔克阿_厄德 厄尔克阿_恩 厄_尔厄姆奥_恩 厄_尔恩恩阿什 厄尔恩阿_恩 厄特厄尔斯克_尔 厄奥_格安 厄奥_格阿恩阿_恩 弗阿克赫特恩阿 弗艾尔克赫厄利阿什 弗阿利阿姆安 弗阿尔安恩阿_恩 弗艾_尔布 弗耶尔格赫乌斯
+			弗厄克赫特恩阿什 弗厄德阿什 弗耶尔克赫阿尔 弗厄德厄尔姆伊德 弗埃尔格伊尔 弗厄尔伊克 弗厄尔-弗乌格艾利 弗厄尔阿德阿什 弗厄尔德奥姆恩阿什 弗厄尔格阿尔 弗亚克赫恩厄 弗亚恩克赫乌_ 弗因德布阿尔 弗伊恩格厄恩 弗伊恩格乌伊恩 弗因恩 弗因恩阿克阿_恩 弗因恩布阿尔 弗因布阿尔 弗因恩布阿尔 弗因布阿尔
+			弗因恩克赫乌_ 弗因恩尔阿格 弗因恩斯恩厄克赫特厄 弗因特安 弗艾特赫布厄尔特阿什 弗艾斯厄姆 弗艾斯厄姆阿_恩 弗艾特赫格乌斯 弗艾特赫尔伊_ 弗安恩 弗安恩阿克阿_恩 弗安恩克赫阿德 弗安恩阿_恩 弗奥格阿尔特阿什 弗奥尔阿克赫特阿什 弗奥尔安恩阿_恩 弗奥尔布阿斯阿什 弗奥斯阿德 弗奥斯乌德
+			弗瓦克阿尔特阿 弗乌布特赫阿德 弗韦尔厄克赫特阿什 弗乌尔斯乌 弗阿_厄尔克阿尔 弗阿_厄尔克赫阿德 弗阿_厄尔克赫乌_ 弗阿_厄尔德奥布乌尔 弗阿_厄尔格乌斯 弗阿_厄尔阿_恩 弗阿_厄尔布 弗伊_阿克赫恩厄 弗伊_阿德克赫乌_ 弗伊_恩格因 弗伊_恩斯恩厄克赫特阿 弗奥_克阿尔特阿 格阿布阿_恩 格阿尔阿尔特 格阿尔布伊斯 格伊利阿-伊_奥斯阿 格伊利阿-布伊_格特
+			格伊利阿-克奥尔韦姆 格伊利阿-克奥姆格阿_因 格伊利阿-克伊_斯 格伊利阿-恩阿-恩阿_厄姆 格伊利阿-普阿_特阿伊克 格伊利阿-尔瓦德 格艾斯尤克 格阿什乌 格乌_恩-伊阿伊尔恩 格奥弗艾德 格奥尔姆阿克阿_恩 格奥尔姆格乌斯 格奥尔姆阿_恩 格乌阿伊尔 格阿_厄斯阿_恩
+			格阿_厄斯伊_恩 格奥_斯阿克赫特 亚克奥布 亚尔尔艾斯 伊尔德乌尔布 伊姆克赫阿德 因德厄克赫特阿什 约斯厄弗 伊_奥姆赫阿尔 尔阿布艾德 尔阿克赫特恩厄 尔阿克赫特恩阿_恩 尔阿克赫特恩_恩 尔艾德克恩恩 尔艾吉恩恩 尔艾德伊_恩 尔艾斯尔_恩 尔恩恩阿_恩 尔厄特赫尔奥布乌尔 尔亚姆
+			尔伊布厄尔 尔奥克赫尔安恩 尔奥伊恩格斯厄什 尔奥恩阿_恩 尔奥尔克阿_恩 尔乌格 尔乌格艾德 尔乌格阿_厄德 尔阿_厄格艾尔 尔奥_什_恩 尔奥_什伊_恩 尔奥_厄格韦尔 姆阿克布厄斯阿德 姆韦尔格安 姆阿_厄尔斯恩厄克赫特艾 姆阿克-尔艾斯尔 姆安什伊_恩 姆阿伊恩厄 姆安什阿_恩 姆阿尔特安 姆乌尔厄斯阿什 姆阿特赫格阿姆安 姆阿特乌德阿_恩 姆因什阿_恩 姆奥-什奥恩阿 姆奥-尔瓦 姆奥_厄恩阿什
+			姆奥尔安德 姆奥尔安恩 姆乌格奥_恩 姆韦尔克赫厄尔特阿什 姆韦尔厄克阿_恩 姆韦尔厄德阿什 姆韦尔格尤斯 姆乌尔克赫阿德 姆乌尔克赫乌_ 姆阿_厄尔-安弗艾德 姆阿_厄尔-布厄斯艾尔 姆阿_厄尔-布伊_格特 姆阿_厄尔-克安 姆阿_厄尔-克亚恩阿_因 姆阿_厄尔-克亚尔阿_因 姆阿_厄尔-克奥尔韦姆 姆阿_厄尔-克奥尔格伊斯
+			姆阿_厄尔-德乌布赫 姆阿_厄尔-德乌_因 姆阿_厄尔-弗奥斯阿尔特艾格 姆阿_厄尔-弗阿_布艾利 姆阿_厄尔-伊_奥斯阿 姆阿_厄尔-姆阿_厄德奥_克 姆阿_厄尔-姆阿尔特安 姆阿_厄尔-姆奥_尔德阿 姆阿_厄尔-姆韦尔 姆阿_厄尔-姆伊_什伊_尔 姆阿_厄尔-普厄特艾尔 姆阿_厄尔-普阿_特阿伊克 姆阿_厄尔-尔瓦恩艾德 姆阿_厄尔-斯厄克赫恩艾利
+			姆阿_厄尔-特奥_尔艾 姆阿_厄尔阿_恩 姆阿_厄恩阿什 姆阿_斯艾尔 姆乌_阿德阿_恩 恩阿德阿尔克赫乌 恩安恩伊德 恩阿特弗尔厄什 恩阿特弗尔艾什 恩阿特斯尔乌阿伊格 恩厄克赫特安 恩亚尔尔格乌斯 恩亚利阿_恩 恩瓦德乌 奥德阿_恩 奥_厄恩格乌斯 奥_厄恩乌克阿_恩 奥伊斯_恩 奥伊斯伊_恩 奥尔克阿_恩 奥_尔克赫奥布阿尔
+			奥恩克赫乌_ 奥尔特赫阿恩阿什 奥斯阿尔 普阿_特阿伊克 普厄特艾尔 普伊尔伊布 普奥_尔 普奥伊恩斯亚斯 尔厄克赫特阿布阿 尔亚克阿_恩 尔亚格韦尔 尔奥布阿尔特阿什 尔奥格阿利阿什 尔奥格厄利阿什 尔瓦赫 尔乌阿伊德伊_ 尔瓦尔克克 尔乌姆安恩
+			尔阿_斯阿什 尔伊_格阿_恩 尔伊_阿_恩 尔奥_德阿_恩 尔奥_恩克赫乌_ 尔奥_恩阿_恩 尔乌_阿德阿克阿_恩 尔乌_阿德阿_恩 斯安德阿尔 斯安德尔阿_恩 斯厄利阿_恩 斯奥尔艾格 斯_阿格赫德赫阿 斯_阿弗阿 斯_阿姆阿斯 斯耶_恩 斯厄克赫恩阿斯阿什 斯厄尔布阿什 斯恩什阿_恩 斯厄奥阿_恩 斯伊恩阿什
+			斯约特赫尔乌_恩 斯_布伊_恩 斯厄吉乌斯 斯奥格安 斯奥姆赫艾尔尔 斯韦布恩 斯阿_厄尔布尔厄斯阿什 斯阿_尔阿_恩 斯_伊格伊_恩 斯_特恩阿 斯_特恩厄 特阿德赫格 特艾特赫尔厄什 特阿尔奥尔克 特阿尔奥尔克阿_恩 特厄姆恩_恩 特伊格厄尔恩阿什 特伊格厄尔恩阿_恩
+			特伊普艾特 特奥姆阿尔特阿什 特奥姆阿_斯 特奥尔克克阿_恩 特恩什阿德 特厄恩格乌斯 特厄斯阿什 特瓦斯阿尔阿_恩 特韦尔耶恩 特阿_尔阿_恩 特奥_尔阿 特乌_阿斯阿尔 瓦尔格阿尔格 瓦尔安 瓦尔特阿尔 乌_阿姆恩阿什阿_恩 瓦尔格阿尔 瓦尔格阿尔阿什 瓦尔格乌斯
+			韦利亚姆 乌尔特阿_恩
+			厄利约特
+		}
+		
+	}
+
+	female_names = {
+		20 = { #Canon names
+			阿尔弗斯特安恩阿 阿利伊 安德拉丝特 
+			克阿姆厄恩阿厄 德奥尔克阿斯
+			厄布伊斯 厄尔厄斯耶 耶尔伊斯艾
+			弗莱梅斯 
+			格伊尔伊夫赫安 
+			赫厄尔亚 赫阿利伊斯厄尔
+			伊兹奥特 
+			姆艾尔伊恩 姆奥伊尔阿
+			什艾恩阿
+			乌克阿姆 
+			夫伊夫亚尔 
+		}
+		5 = { #Modcanon names
+			阿尔阿恩阿 阿利伊斯阿 阿姆阿尔阿
+			德厄夫恩厄特
+			厄恩奥尔阿
+			格沃恩恩
+			姆阿尔伊
+			恩奥恩阿
+			尔奥沃阿 尔奥兹恩恩
+			斯阿奥伊尔斯 斯奥弗亚
+			夫阿尔厄恩阿 夫伊尔耶恩
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist
+			阿布阿什 阿_厄德阿姆艾尔 阿弗弗尔阿伊克 艾_布因恩 艾布伊尔伊_恩 艾尔耶恩 阿_伊恩厄 安尔艾斯 安尔厄特阿 阿尔奥_克 布阿尔尔德乌布 布恩-尔艾格恩 布恩-姆伊_德 布恩-姆乌姆安 布恩-乌尔阿德 布伊格伊特  布_-弗阿_伊尔 布_布因恩 克阿克赫特 克艾利厄什-弗赫因恩_因
+			克安恩厄什 克艾斯_恩 克艾特伊尔伊_恩 克艾_恩特伊格厄尔恩 克艾_尔厄什 克阿斯阿_恩 克阿特伊_奥恩阿 克厄利阿什 克亚尔 克恩厄斯 克奥布艾斯 克奥布弗尔艾斯 克奥恩克赫恩恩 克奥恩德阿_尔 克伊_恩奥_什 克伊_斯伊恩阿 克乌姆安
+			德埃尔德尔 德厄尔-布弗奥尔格艾利 德厄尔布阿_伊尔 德厄尔布奥尔格艾利 德厄尔-伊尔埃 德厄尔-尔乌格德阿什 德亚恩艾姆 德奥尔耶恩德 德乌布-德伊尔 德乌布-厄斯阿 德乌布-尔厄姆恩阿 德乌布克赫奥布艾格 德乌布格伊利阿 德乌_因斯厄什 德乌_恩尔艾斯 厄克赫尔阿德 厄_伊布赫尔耶恩
+			埃尔约恩奥尔阿 埃特赫恩 厄尔尔布尔伊_格 厄姆厄尔 厄_特艾_恩 厄_瓦 厄格伊恩伊阿 弗艾_尔恩恩 弗厄德厄尔姆 弗因恩耶克赫特 弗因恩格瓦尔阿 弗安恩 弗奥尔布弗尔艾斯 弗伊_恩 格阿尔布 格奥尔姆韦尔 格厄尔格_伊斯 格厄尔奥_克 尼阿特赫恩阿德 格奥尔姆弗尔艾斯
+			格奥尔姆尔艾斯 格阿_因恩 伊姆阿格 伊_特 克阿尔恩 克阿特 尔安恩 尔阿斯艾尔弗伊_奥恩阿 尔阿斯伊尔 尔厄尔布恩 尔厄尔特赫安 尔伊_格阿什 尔乌克亚 姆阿尔特赫阿 姆奥德阿 姆瓦德赫恩艾特 姆韦尔恩恩 姆韦尔格厄尔 姆韦尔恩 姆阿_厄尔-姆伊德
+			姆阿_厄尔-姆韦尔 姆阿_伊尔 姆阿_伊尔耶德 姆阿_伊尔格尔厄德 姆奥_尔 姆奥_尔-姆乌姆安 恩阿_尔布弗尔艾斯 恩瓦尔阿 奥_尔尔艾斯 奥_尔恩阿特 尔奥_伊斯 斯阿德布 斯阿姆特赫安恩 斯阿_斯阿什 斯_布德安恩 斯厄尔布尔艾斯 斯厄奥恩艾德 斯伊恩厄什 斯约布阿_恩
+			斯伊斯韦尔 斯阿_伊_恩 斯奥尔克赫阿 斯乌阿伊布斯厄什 斯阿_厄尔尔艾斯 斯_特阿什 斯伊_特赫姆艾斯 特艾尔厄弗赫尔艾斯 特艾尔尔特尤 特厄姆艾尔 特瓦特赫弗尔艾斯 特奥_姆恩阿特 瓦利阿什 瓦斯阿尔 乌_恩阿
+		}
+		
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 20
+	mat_grf_name_chance = 10
+	father_name_chance = 5
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 20
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_hengist_retinue" coat_of_arms = "mc_hengist_retinue" }
+		{ name = "mercenary_company_wakes_guard" coat_of_arms = "mc_wakes_guard" }
+		{ name = "mercenary_company_horsas_band" coat_of_arms = "mc_horsas_band" }
+	}
+}
+name_list_fereldan = {
+
+	cadet_dynasty_names = {
+		"dynn_Allenish"
+		"dynn_Aldebrant"
+		"dynn_Augold"
+		"dynn_ban_Aehwsin"
+		"dynn_Barris"
+		"dynn_Bensley"
+		"dynn_Berand"
+		"dynn_Blackblade"
+		"dynn_Blimey"
+		"dynn_Brack"
+		"dynn_Brown"
+		"dynn_Bryland"
+		"dynn_Cammer"
+		"dynn_Chase"
+		"dynn_Corthwaite"
+		"dynn_Couldry"
+		"dynn_Crankovich"
+		"dynn_Crestwood"
+		"dynn_Darby"
+		"dynn_Dedrick"
+		"dynn_Denolven"
+		"dynn_Densing"
+		"dynn_Devons"
+		"dynn_Dryden"
+		"dynn_Dyer"
+		"dynn_Eddelbrek"
+		"dynn_Eams"
+		"dynn_Emmald"
+		"dynn_Fennick"
+		"dynn_Ferrenly"
+		"dynn_Fincher"
+		"dynn_Foreshadow"
+		"dynn_Gainley"
+		"dynn_Gardner"
+		"dynn_Garrison"
+		"dynn_Gihn"
+		"dynn_Gilmore"
+		"dynn_Goodman"
+		"dynn_Grainne"
+		"dynn_Gritch"
+		"dynn_Grouseman"
+		"dynn_Hargrave"
+		"dynn_Harkwold"
+		"dynn_Harmond"
+		"dynn_Hawke"
+		"dynn_Hawkwind"
+		"dynn_Hawthorne"
+		"dynn_Highover"
+		"dynn_Janith"
+		"dynn_Jansen"
+		"dynn_Joam"
+		"dynn_Kendells"
+		"dynn_Kildarn"
+		"dynn_Landry"
+		"dynn_Lannon"
+		"dynn_Lyle"
+		"dynn_Machen"
+		"dynn_Mac_Tir"
+		"dynn_Maraigne"
+		"dynn_Marsh"
+		"dynn_Mavbrae"
+		"dynn_Melford"
+		"dynn_Merice"
+		"dynn_Osvald"
+		"dynn_Packton"
+		"dynn_Peaslee"
+		"dynn_Pellane"
+		"dynn_Perrin"
+		"dynn_Quigley"
+		"dynn_Raleigh"
+		"dynn_Renwold"
+		"dynn_Ruahn"
+		"dynn_Rullens"
+		"dynn_Rutherford"
+		"dynn_Sutherland"
+		"dynn_Tanner"
+		"dynn_Telmen"
+		"dynn_Theirin"
+		"dynn_Thorogood"
+		"dynn_Tilver"
+		"dynn_Traft"
+		"dynn_Trueroyal"
+		"dynn_Turnoble"
+		"dynn_Vallen"
+		"dynn_Vigard"
+		"dynn_Walker"
+		"dynn_Wesmith"
+		"dynn_Wilde"
+		"dynn_Worton"
+		"dynn_Wulff"
+	}
+
+	dynasty_names = {
+		"dynn_Allenish"
+		"dynn_Aldebrant"
+		"dynn_Augold"
+		"dynn_ban_Aehwsin"
+		"dynn_Barris"
+		"dynn_Bensley"
+		"dynn_Berand"
+		"dynn_Blackblade"
+		"dynn_Blimey"
+		"dynn_Brack"
+		"dynn_Brown"
+		"dynn_Bryland"
+		"dynn_Cammer"
+		"dynn_Chase"
+		"dynn_Corthwaite"
+		"dynn_Couldry"
+		"dynn_Crankovich"
+		"dynn_Crestwood"
+		"dynn_Darby"
+		"dynn_Dedrick"
+		"dynn_Denolven"
+		"dynn_Densing"
+		"dynn_Devons"
+		"dynn_Dryden"
+		"dynn_Dyer"
+		"dynn_Eddelbrek"
+		"dynn_Eams"
+		"dynn_Emmald"
+		"dynn_Fennick"
+		"dynn_Ferrenly"
+		"dynn_Fincher"
+		"dynn_Foreshadow"
+		"dynn_Gainley"
+		"dynn_Gardner"
+		"dynn_Garrison"
+		"dynn_Gihn"
+		"dynn_Gilmore"
+		"dynn_Goodman"
+		"dynn_Grainne"
+		"dynn_Gritch"
+		"dynn_Grouseman"
+		"dynn_Hargrave"
+		"dynn_Harkwold"
+		"dynn_Harmond"
+		"dynn_Hawke"
+		"dynn_Hawkwind"
+		"dynn_Hawthorne"
+		"dynn_Highover"
+		"dynn_Janith"
+		"dynn_Jansen"
+		"dynn_Joam"
+		"dynn_Kendells"
+		"dynn_Kildarn"
+		"dynn_Landry"
+		"dynn_Lannon"
+		"dynn_Lyle"
+		"dynn_Machen"
+		"dynn_Mac_Tir"
+		"dynn_Maraigne"
+		"dynn_Marsh"
+		"dynn_Mavbrae"
+		"dynn_Melford"
+		"dynn_Merice"
+		"dynn_Osvald"
+		"dynn_Packton"
+		"dynn_Peaslee"
+		"dynn_Pellane"
+		"dynn_Perrin"
+		"dynn_Quigley"
+		"dynn_Raleigh"
+		"dynn_Renwold"
+		"dynn_Ruahn"
+		"dynn_Rullens"
+		"dynn_Rutherford"
+		"dynn_Sutherland"
+		"dynn_Tanner"
+		"dynn_Telmen"
+		"dynn_Theirin"
+		"dynn_Thorogood"
+		"dynn_Tilver"
+		"dynn_Traft"
+		"dynn_Trueroyal"
+		"dynn_Turnoble"
+		"dynn_Vallen"
+		"dynn_Vigard"
+		"dynn_Walker"
+		"dynn_Wesmith"
+		"dynn_Wilde"
+		"dynn_Worton"
+		"dynn_Wulff"
+	}
+
+	male_names = { #Canon names
+		阿阿尔翁 阿德安 阿尔布厄尔特 阿尔埃克 阿利斯泰尔 安德阿尔 阿尔德恩 阿尔尔安德 阿尔尔恩 
+		布厄德伊恩厄 布厄尔克赫安 布伊弗 布阿德恩 布安德厄尔 布安斯翁 布伊安 布翁 布奥恩阿什 布伊阿恩特 布伊尔翁 
+		凯兰 克阿尔伊布安 克阿尔奥利 卡弗 科尔 克奥尔布厄尔特 克奥恩奥尔 库伦 
+		德安恩翁 德厄尔尔因 德厄恩阿姆 德恩恩厄特 德厄尔恩 德伊尔克 德奥恩阿尔 德奥恩阿利 德奥尔夫阿尔 
+		耶尔尔 厄吉阿尔 厄利约特
+		弗安克 弗厄尔德伊恩阿恩德
+		格阿利阿格厄尔 格阿恩奥特 格阿尔厄斯 格阿尔厄特 格伊尔厄斯 格伊尔尔奥伊 格阿夫因 格耶格奥伊尔 格厄格奥尔伊 格乌伊 
+		赫阿布恩 赫阿尔伊斯 赫阿尔伊特 赫阿尔沃恩 赫恩尔伊克 赫恩尔伊 赫奥尔阿克 赫乌布厄尔特 赫伊尔阿姆 
+		伊尔夫因 伊夫奥尔 
+		吉阿克奥布 吉阿斯翁 吉恩德伊克 吉厄夫尔因 吉伊姆伊 吉奥格布伊 吉翁 吉奥安
+		克埃尔 
+		尔艾斯翁 尔伊 尔厄沃伊斯 尔厄夫伊 尔亚姆 尔伊尔伊安 利奥伊德 洛根 
+		姆阿尔克奥尔姆 马里克 姆阿尔尔因 姆阿斯韦恩 姆伊赫厄尔 姆伊尔特翁 姆奥尔因 姆奥尔伊斯 姆奥斯艾 
+		纳撒尼尔 恩阿特 恩亚利 恩伊格厄尔 
+		奥德阿斯 奥特奥 奥沃厄恩 
+		普阿德伊克 普厄特厄尔 弗伊恩厄阿斯 普伊克 
+		尔恩德奥尔恩 尔伊格布伊 里奥丹 尔伊斯 尔奥布厄尔特 尔乌普厄尔特
+		斯阿尔 斯伊尔阿斯 斯安特翁 
+		特阿尔尔厄特翁 特阿夫伊什 提根 特厄尔恩克 斯阿姆厄斯 斯奥姆阿斯 特伊姆奥斯伊 特厄姆阿伊恩厄 
+		乌尔德尔厄德
+		夫阿恩厄德因 夫伊德乌尔阿斯 夫因克恩特 夫奥尔伊克
+		沃阿德 沃阿尔特厄尔 沃恩斯厄尔乌斯 沃厄斯艾 沃艾尔安 沃伊尔布乌尔 沃伊利亚姆 
+		伊奥尔因 
+	}
+
+	female_names = { #Canon names
+		阿德亚 艾尔伊斯 阿尔弗斯特安恩阿 阿利伊斯翁 
+		布厄利阿 贝瑟尼 布奥恩耶 布安沃恩 布奥恩阿什 
+		克厄尔亚 克阿尔阿
+		德阿赫尔亚 德厄尔伊尔阿赫 德厄夫翁 德奥尔阿 德奥尔克阿斯 
+		厄德耶 埃尔伊恩 厄尔亚恩 厄尔阿伊恩阿 厄尔厄姆厄恩阿 厄尔耶恩奥尔 厄利耶
+		弗安恩伊 弗伊奥讷 弗奥尔恩克
+		格阿克 
+		赫安恩阿赫 赫耶斯厄尔 赫厄尔恩 赫厄尔厄恩阿
+		伊尔尔恩阿 伊兹奥特
+		吉厄特阿 吉奥恩阿 吉乌德伊斯 吉乌斯伊恩厄 
+		克艾特尔伊恩 克阿尔奥尔伊恩 克恩德阿利 克阿尔恩 克阿特
+		尔伊尔伊 尔伊兹阿 尔乌克亚
+		姆阿格耶 姆阿尔伊安 姆阿特伊尔德阿 姆厄格阿恩阿 姆亚 姆伊尔亚姆 姆奥伊尔阿 姆奥利伊
+		普阿特伊克亚 普厄恩厄尔奥普 普厄特伊恩厄 
+		尔奥斯阿尔耶 尔奥斯阿尔伊恩 尔奥斯阿姆温德 罗万 尔奥兹 尔乌斯 尔伊尔奥克
+		斯阿尔阿 斯耶恩阿 斯因克艾尔 斯奥弗亚 斯奥弗耶 斯乌尔沃 
+		特阿尔阿尔伊恩厄 
+		夫阿尔厄恩阿 夫阿尔厄尔耶 夫厄尔阿 夫伊尔格伊恩伊阿 夫伊夫伊安 
+		沃伊恩 
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 20
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 20
+	mother_name_chance = 5
+
+	mercenary_names = {
+		{ name = "mercenary_company_ash_warriors" }
+		{ name = "mercenary_company_blackstone_irregulars" }
+	}
+}
+name_list_ostwicker = {
+
+	cadet_dynasty_names = {
+		"dynn_Bader"
+		"dynn_Bayart"
+		"dynn_Dorner"
+		"dynn_Drader"
+		"dynn_Lotharn"
+		"dynn_Aebbing"  #<-- Beginning of the add-on names
+		"dynn_Aelling"
+		"dynn_Aetheling"
+		"dynn_Bacon"
+		"dynn_Barton"
+		"dynn_Beorming"
+		"dynn_Berkeley"
+		"dynn_Bethell"
+		"dynn_Borthwick"
+		"dynn_Carew"
+		"dynn_Ciesla"
+		"dynn_Colvile"
+		"dynn_Clifford"
+		"dynn_Crawford"
+		"dynn_Dall"
+		"dynn_Darcy"
+		"dynn_de_Ros"
+		"dynn_Despencer"
+		"dynn_Dodington"
+		"dynn_Eorling"
+		"dynn_Fortescue"
+		"dynn_Fysche"
+		"dynn_Grey"
+		"dynn_Hastings"
+		"dynn_Hayles"
+		"dynn_Henry"
+		"dynn_Holter"
+		"dynn_Howard"
+		"dynn_Huntingdon"
+		"dynn_Kiil"
+		"dynn_Cornwallis"
+		"dynn_Lockhart"
+		"dynn_Maddock"
+		"dynn_Marshal"
+		"dynn_Maudit"
+		"dynn_Mel"
+		"dynn_Moore"
+		"dynn_Percy"
+		"dynn_Perry"
+		"dynn_Pudsey"
+		"dynn_Puttoc"
+		"dynn_Randolph"
+		"dynn_Reresby"
+		"dynn_Rose"
+		"dynn_Ross"
+		"dynn_Rowe"
+		"dynn_Slee"
+		"dynn_Stawell"
+		"dynn_Tynedale"
+		"dynn_Wintaling"
+		"dynn_Wuffing"
+	}
+
+	dynasty_names = {
+		"dynn_Bader"
+		"dynn_Bayart"
+		"dynn_Dorner"
+		"dynn_Drader"
+		"dynn_Lotharn"
+		"dynn_Aebbing"  #<-- Beginning of the add-on names
+		"dynn_Aelling"
+		"dynn_Aetheling"
+		"dynn_Bacon"
+		"dynn_Barton"
+		"dynn_Beorming"
+		"dynn_Berkeley"
+		"dynn_Bethell"
+		"dynn_Borthwick"
+		"dynn_Carew"
+		"dynn_Ciesla"
+		"dynn_Colvile"
+		"dynn_Clifford"
+		"dynn_Crawford"
+		"dynn_Dall"
+		"dynn_Darcy"
+		"dynn_de_Ros"
+		"dynn_Despencer"
+		"dynn_Dodington"
+		"dynn_Eorling"
+		"dynn_Fortescue"
+		"dynn_Fysche"
+		"dynn_Grey"
+		"dynn_Hastings"
+		"dynn_Hayles"
+		"dynn_Henry"
+		"dynn_Holter"
+		"dynn_Howard"
+		"dynn_Huntingdon"
+		"dynn_Kiil"
+		"dynn_Cornwallis"
+		"dynn_Lockhart"
+		"dynn_Maddock"
+		"dynn_Marshal"
+		"dynn_Maudit"
+		"dynn_Mel"
+		"dynn_Moore"
+		"dynn_Percy"
+		"dynn_Perry"
+		"dynn_Pudsey"
+		"dynn_Puttoc"
+		"dynn_Randolph"
+		"dynn_Reresby"
+		"dynn_Rose"
+		"dynn_Ross"
+		"dynn_Rowe"
+		"dynn_Slee"
+		"dynn_Stawell"
+		"dynn_Tynedale"
+		"dynn_Wintaling"
+		"dynn_Wuffing"
+	}
+
+	male_names = { #Filler names
+		5 = {
+			阿尔布尔厄克赫特 阿尔奥伊克伊奥乌斯 
+			布厄尔恩阿尔 
+			克奥尔姆 
+			格奥尔安 
+			姆阿克沃厄利 
+			弗伊利亚姆 
+		}
+		1 = {
+			阿德阿姆 阿尔安 阿尔厄克安德厄尔 阿尔弗尔厄德 安德阿尔 安德厄沃 安斯厄尔姆 阿尔恩奥尔德 阿尔特赫乌尔 奥布艾 
+			布阿尔德尔伊克 
+			克赫尔伊斯奥弗厄尔 
+			德阿夫伊德
+			厄德姆温德 厄德阿尔 厄利约特 厄尔伊克 厄斯阿克 
+			弗乌尔克 
+			格阿恩奥特 格厄奥弗弗尔艾 格厄奥尔格 格厄尔阿尔德 格伊尔布厄尔特 格奥德弗尔艾 格厄格奥尔伊 格乌伊 
+			赫阿尔奥尔德 赫恩尔伊 赫乌格 赫乌姆普赫尔艾 
+			吉奥克厄尔伊恩 吉奥赫恩 吉奥尔德安 
+			尔奥尔恩克 尔约恩厄尔 尔奥尔恩安
+			姆阿尔克 姆阿尔特因 姆阿特特赫厄沃 姆奥尔伊克 姆伊什厄尔 
+			恩伊什奥尔阿斯 
+			普奥尔 普厄特厄尔 
+			尔阿尔普赫 尔安德奥尔普赫 尔厄格伊恩阿尔德 尔伊什阿尔 尔奥布厄尔特 尔奥德厄尔伊克 尔奥格厄尔 
+			斯阿姆韦尔 斯伊姆翁 斯厄弗恩 
+			斯厄奥布阿尔德 斯奥姆阿斯 特伊尔安翁
+			夫奥尔伊克
+			沃阿尔厄尔安 沃阿尔特厄尔 
+		}
+	}
+
+	female_names = { #Filler names
+		阿德厄尔阿 阿德厄尔艾德 阿尔伊克 阿姆伊克 安恩 阿夫厄尔伊恩厄 
+		布耶特伊克 布安什 
+		克阿斯厄尔伊恩厄 克厄克伊尔亚 克奥恩斯特安克 
+		德奥尔克阿斯
+		厄德伊斯 厄尔阿 厄尔耶恩奥尔 厄尔伊兹阿布厄斯 厄姆阿 厄夫厄尔伊恩 
+		赫阿沃伊斯 
+		伊斯阿布厄尔 伊斯阿布厄利阿 伊斯乌尔德 
+		吉奥安 吉奥恩阿 吉乌尔亚恩阿 
+		克阿尔恩 克阿特 克阿特赫尔伊恩 克阿斯厄尔伊恩厄
+		尔乌克伊耶 
+		姆阿赫奥特 姆阿尔格阿尔厄特 姆阿尔伊 姆阿特伊尔德阿 姆奥德 
+		弗伊尔伊普阿 
+		奥什厄尔 
+		斯伊布伊利阿 
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_white_falcons" }
+	}
+}
+name_list_jaderian = {
+	cadet_dynasty_names = {
+		"dynn_Demore"
+		"dynn_Drouin"
+		"dynn_Gallienne"
+		"dynn_Harret"
+		"dynn_Jallane"
+		"dynn_Mallet"
+		"dynn_Mauger"
+		"dynn_Prudhomme"
+		"dynn_Tallant"
+		"dynn_Verdier"
+		"dynn_Montesan"
+		"dynn_Salmerac"
+		"dynn_Muhrin"
+		"dynn_Eveillemer"
+		"dynn_Louveric"
+		"dynn_Garderelle"
+		"dynn_Croissantine"
+		"dynn_Valmersten"
+		{ "dynnp_mac" "dynn_Murail" }
+		"dynn_Cousserin"
+		"dynn_Aigle"
+		"dynn_Aron"
+		"dynn_Argenlyon"
+		"dynn_Bartlet"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Brandault"
+		"dynn_Carrignole"
+		"dynn_Cambienne"
+		"dynn_Chapuis"
+		"dynn_Chayeau"
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Freyen" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		"dynn_DuPuis"
+		"dynn_Durand"
+		{ "dynnp_du" "dynn_Val" }
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_Gelinaux"
+		"dynn_Genelle"
+		"dynn_Eneas"
+		"dynn_Germaine"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		"dynn_Lafaille"
+		"dynn_Lagaspe"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Rouche"
+		"dynn_Lusseau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montclair"
+		"dynn_Morveau"
+		"dynn_Ourselon"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Pontival"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		"dynn_Sabreroy"
+		"dynn_Severin"
+		"dynn_Souris"
+		"dynn_Vascal"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Verchin"
+		"dynn_Verloi"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"	
+		"dynn_Tillers"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	dynasty_names = {
+		"dynn_Demore"
+		"dynn_Drouin"
+		"dynn_Gallienne"
+		"dynn_Harret"
+		"dynn_Jallane"
+		"dynn_Mallet"
+		"dynn_Mauger"
+		"dynn_Prudhomme"
+		"dynn_Tallant"
+		"dynn_Verdier"
+		"dynn_Montesan"
+		"dynn_Salmerac"
+		"dynn_Muhrin"
+		"dynn_Eveillemer"
+		"dynn_Louveric"
+		"dynn_Garderelle"
+		"dynn_Croissantine"
+		"dynn_Valmersten"
+		{ "dynnp_mac" "dynn_Murail" }
+		"dynn_Cousserin"
+		"dynn_Aigle"
+		"dynn_Aron"
+		"dynn_Argenlyon"
+		"dynn_Bartlet"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Brandault"
+		"dynn_Carrignole"
+		"dynn_Cambienne"
+		"dynn_Chapuis"
+		"dynn_Chayeau"
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Freyen" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		"dynn_DuPuis"
+		"dynn_Durand"
+		{ "dynnp_du" "dynn_Val" }
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_Gelinaux"
+		"dynn_Genelle"
+		"dynn_Eneas"		
+		"dynn_Germaine"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		"dynn_Lafaille"
+		"dynn_Lagaspe"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Rouche"
+		"dynn_Lusseau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montclair"
+		"dynn_Morveau"
+		"dynn_Ourselon"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Pontival"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		"dynn_Sabreroy"
+		"dynn_Severin"
+		"dynn_Souris"
+		"dynn_Vascal"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Verchin"
+		"dynn_Verloi"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"	
+		"dynn_Tillers"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	male_names = {
+		10 = { #Canon names (clayne
+			安德阿尔
+			布厄尔克赫安 布伊尔翁
+			克厄德姆翁 克阿尔恩赫阿德 凯兰 克奥恩奥布阿尔 克奥尔姆阿克 
+			德阿恩厄 德厄夫伊斯 
+			耶姆翁 厄尔德厄尔阿斯 厄尔亚斯 
+			弗奥尔安恩安
+			格阿利阿格厄尔 格阿恩奥特 格厄尔格厄恩伊格 
+			赫阿布恩 赫阿弗特厄尔
+			吉奥安
+			洛根 尔奥尔恩安 尔乌斯亚斯 
+			姆阿布厄恩厄 姆阿尔特厄尔厄尔 姆阿斯厄尔 姆阿斯韦恩 米尔丁 
+			恩亚利
+			奥德阿斯 奥斯恩
+			普阿德伊克 普厄克奥尔 
+			尔阿德温 里奥丹
+			斯阿尔伊姆 斯伊姆翁 
+			提根 特厄恩厄德奥尔 特伊尔安翁 特厄弗伊尔 特乌斯阿
+			夫奥尔伊克 
+			沃艾尔安 
+		}
+		2 = { #modcanon
+			阿尔阿尔伊克 阿利斯泰尔
+			克奥恩尔厄斯 克奥恩尔艾 克奥恩奥尔 克韦尔因恩
+			德奥斯
+			弗厄尔格乌斯
+			格阿尔厄特 格阿尔厄斯 格厄尔阿尔德
+			赫阿尔伊斯
+			伊利亚姆 伊尔姆因尔伊克
+			克伊利伊安 克伊斯奥恩
+			尔耶尔伊
+			姆厄尔 姆阿恩乌斯 姆厄德奥特 姆伊赫厄尔
+			恩阿特 恩厄尔斯 恩厄夫安
+			尔伊安 尔瓦尔克
+			特埃格 斯奥姆 特伊利厄尔斯
+			乌尔德尔厄德 乌斯厄尔伊克
+			沃伊恩奥克 沃乌斯厄尔
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist	
+			阿阿尔翁 阿布阿_恩 阿布恩厄尔 阿布_尔 阿德奥姆恩阿_恩 阿_厄德 阿_厄吉恩 阿_厄德乌克阿_恩 阿_厄德阿_恩 阿_厄恩格乌斯 阿弗亚斯 艾尔布 艾尔布尔恩德 艾尔布尔恩恩 艾尔克赫乌_ 艾尔德奥布乌尔 艾尔格厄尔 阿_伊尔格厄恩阿_恩 艾尔格乌斯
+			艾尔伊利 艾尔普伊_恩 安布克赫厄利阿什 阿_因德尔 安弗特厄什 安姆埃尔 艾尔厄克赫特阿什 艾尔弗赫因德阿_恩 艾尔弗赫因恩阿_恩 艾尔尔埃德 艾尔姆厄德阿什 阿姆阿尔格艾德 阿姆尔艾_布 安弗乌德阿_恩 安尔奥_恩 安姆克赫艾德 阿_恩尔奥斯阿_恩 阿尔德格阿尔
+			阿尔德格阿尔 阿尔特 阿尔特布尔安 阿尔特格阿尔 阿尔特格乌斯 阿尔特乌克阿_恩 阿尔特乌_尔 阿斯尤克 奥格艾尔 奥格乌斯伊_恩 奥尔特赫韦尔 布阿_厄特赫格阿尔阿什 布阿_厄斯伊_恩 布阿_厄特阿_恩 布_奥_厄德 布阿尔尔弗赫因德 布厄克阿_恩 布厄尔阿什 布赫阿_特艾尔
+			布阿特赫姆阿克 布安 布安德乌布 布阿恩格厄恩 布厄斯阿尔 布伊安 布伊克_恩 布伊克伊_恩 布奥克阿_恩 布瓦特乌尔 布韦德 布_恩安德 布_恩安恩 布奥_恩 布乌_艾德布_奥 克艾什厄尔 克艾尔厄什 克艾尔特 克艾尔布尔
+			克艾尔厄利 克艾斯_恩 克艾斯伊_恩 克艾斯伊_恩 克阿恩阿恩恩 克阿恩阿恩恩阿_恩 克阿尔尔乌斯 克阿斯阿尔 克阿斯阿尔阿_恩 克阿斯阿斯阿什 克阿特赫布阿德 克阿特赫姆阿_厄尔 克阿特赫姆阿_尔 克阿特赫恩约 克阿斯乌布 克奥斯安特伊_恩 克艾_尔特 克艾_恩克赫奥姆尔阿克
+			克艾_恩德厄尔布阿_恩 克埃斯厄尔恩阿什 克厄利阿什 克厄利阿什阿_恩 克恩恩_特伊格 克恩恩-弗阿_厄尔阿德 克恩恩尔阿什阿_恩 克厄尔布阿利 克厄尔恩阿什 克厄尔恩阿什阿_恩 克伊安 克亚尔阿_恩 克伊耶_恩 克伊利伊_恩 克伊恩阿_厄德 克厄姆恩斯 克奥布特赫阿什
+			克奥伊尔普尔 克奥尔克乌 克奥尔姆阿_恩 克奥尔乌姆 克奥姆格阿_恩 克奥恩安格 克奥恩阿利 克奥恩阿利阿_恩 克奥恩阿姆艾尔 克奥恩阿_恩 克奥恩克赫恩恩 克奥恩克赫奥布阿尔 克奥恩德尔阿 克奥恩格阿尔 克奥恩格阿尔阿什 克奥恩格乌斯 克奥恩尔昂 克奥恩姆阿克 克奥恩姆阿克 克艾尔安
+			克奥恩姆阿_厄尔 克奥恩姆阿_尔 克奥恩 克奥恩恩尔阿 克奥恩尔伊_ 克奥恩斯特安斯 克奥恩斯特安特伊_恩 克奥尔布布 克奥尔布阿_恩 克奥尔克克阿_恩 克奥尔克尔阿_恩 克奥尔姆阿克 克奥斯阿什 克奥伊_尔布奥斯 克伊姆特赫安恩 克伊_恩阿_恩 克温德姆阿_厄尔 克韦恩恩姆阿_厄尔
+			克伊_什阿_恩 克奥_恩阿_恩 克韦尔_恩 克韦恩德尔厄斯 克韦尔克特赫 克乌姆阿斯阿什 克阿_厄姆阿_恩 克奥_厄尔布阿德 克奥_厄尔乌布 克奥_厄姆阿_恩 克乌_-阿利艾德 克乌_-布厄特安 克乌_-克厄什 克乌_-克恩 克乌_-克恩-姆阿_斯艾尔 克乌_-克乌_阿尔阿_因 克乌_-格阿姆恩阿 克乌_-尔奥伊_ 克乌_阿恩乌 克乌_尔德乌布 克乌_阿_恩
+			克乌_阿_恩阿_恩 德阿布伊_德 德艾格 德阿尔布阿什 德阿利阿_恩 德阿恩伊厄_尔 德阿斯阿尔 德阿特赫格乌斯 德厄姆阿_恩 德伊斯安 德亚尔姆艾特 德奥厄吉乌斯 德奥姆阿恩格阿尔特 德奥姆恩阿利 德奥恩 德奥恩恩克赫阿德 德奥恩恩克乌安 德奥恩恩德乌布阿_恩 德奥恩恩格阿尔
+			德奥恩乌克阿_恩 德奥厄_尔格乌斯 德奥斯 德乌斯 德乌布-德阿_-尔厄斯 德乌布克恩恩 德乌布格恩恩 德乌布赫 德乌布赫格赫阿利 德乌布赫格尔艾斯 德乌布特赫阿什 德乌布阿_厄德 德乌布阿_恩 德韦布 德韦布厄斯 德韦布恩 德乌恩阿_厄德 德阿_尔阿什 德伊_克韦利 德伊_格阿什 德伊_姆厄
+			德伊_姆阿斯阿什 德伊_姆阿_恩 德伊_恩厄尔特阿什 德乌_恩阿克阿_恩 德乌_恩阿德阿什 德乌_恩克赫阿德 德乌_恩格阿尔 德乌_恩格阿尔阿什 德乌_恩尔昂 厄_阿姆奥恩 厄克赫姆阿尔克阿什 厄_克赫特格阿尔 厄_克赫特格乌斯 厄克赫特赫伊格厄尔恩 厄什韦德 厄_伊克恩厄什 厄_伊克恩厄什阿_恩 厄尔阿_伊尔 厄利约特 厄_恩阿 厄_恩尔伊 厄_奥什阿德
+			厄奥伊恩 厄奥什艾德 厄奥什乌 厄奥什乌克阿_恩 厄_奥格安 厄尔克 厄尔克艾德 厄尔克阿_厄德 厄尔克阿_恩 厄_尔厄姆奥_恩 厄_尔恩恩阿什 厄尔恩阿_恩 厄特厄尔斯克_尔 厄奥_格安 厄奥_格阿恩阿_恩 弗阿克赫特恩阿 弗艾尔克赫厄利阿什 弗阿利阿姆安 弗阿尔安恩阿_恩 弗艾_尔布 弗耶尔格赫乌斯
+			弗厄克赫特恩阿什 弗厄德阿什 弗耶尔克赫阿尔 弗厄德厄尔姆伊德 弗埃尔格伊尔 弗厄尔伊克 弗厄尔-弗乌格艾利 弗厄尔阿德阿什 弗厄尔德奥姆恩阿什 弗厄尔格阿尔 弗厄尔格乌斯 弗亚克赫恩厄 弗亚恩克赫乌_ 弗因德布阿尔 弗伊恩格厄恩 弗伊恩格乌伊恩 弗因恩 弗因恩阿克阿_恩 弗因恩布阿尔 弗因布阿尔 弗因恩布阿尔 弗因布阿尔
+			弗因恩克赫乌_ 弗因恩尔阿格 弗因恩斯恩厄克赫特厄 弗因特安 弗艾特赫布厄尔特阿什 弗艾斯厄姆 弗艾斯厄姆阿_恩 弗艾特赫格乌斯 弗艾特赫尔伊_ 弗安恩 弗安恩阿克阿_恩 弗安恩克赫阿德 弗安恩阿_恩 弗奥格阿尔特阿什 弗奥尔阿克赫特阿什 弗奥尔安恩阿_恩 弗奥尔布阿斯阿什 弗奥斯阿德 弗奥斯乌德
+			弗瓦克阿尔特阿 弗乌布特赫阿德 弗韦尔厄克赫特阿什 弗乌尔斯乌 弗阿_厄尔克阿尔 弗阿_厄尔克赫阿德 弗阿_厄尔克赫乌_ 弗阿_厄尔德奥布乌尔 弗阿_厄尔格乌斯 弗阿_厄尔阿_恩 弗阿_厄尔布 弗伊_阿克赫恩厄 弗伊_阿德克赫乌_ 弗伊_恩格因 弗伊_恩斯恩厄克赫特阿 弗奥_克阿尔特阿 格阿布阿_恩 格阿尔阿尔特 格阿尔布伊斯 格伊利阿-伊_奥斯阿 格伊利阿-布伊_格特
+			格伊利阿-克奥尔韦姆 格伊利阿-克奥姆格阿_因 格伊利阿-克伊_斯 格伊利阿-恩阿-恩阿_厄姆 格伊利阿-普阿_特阿伊克 格伊利阿-尔瓦德 格艾斯尤克 格阿什乌 格乌_恩-伊阿伊尔恩 格奥弗艾德 格奥尔姆阿克阿_恩 格奥尔姆格乌斯 格奥尔姆阿_恩 格乌阿伊尔 格阿_厄斯阿_恩
+			格阿_厄斯伊_恩 格奥_斯阿克赫特 亚克奥布 亚尔尔艾斯 伊尔德乌尔布 伊姆克赫阿德 因德厄克赫特阿什 约斯厄弗 伊_奥姆赫阿尔 尔阿布艾德 尔阿克赫特恩厄 尔阿克赫特恩阿_恩 尔阿克赫特恩_恩 尔艾德克恩恩 尔艾吉恩恩 尔艾德伊_恩 尔艾斯尔_恩 尔恩恩阿_恩 尔厄特赫尔奥布乌尔 尔亚姆
+			尔伊布厄尔 尔奥克赫尔安恩 尔奥伊恩格斯厄什 尔奥恩阿_恩 尔奥尔克阿_恩 尔乌格 尔乌格艾德 尔乌格阿_厄德 尔阿_厄格艾尔 尔奥_什_恩 尔奥_什伊_恩 尔奥_厄格韦尔 姆阿克布厄斯阿德 姆韦尔格安 姆阿_厄尔斯恩厄克赫特艾 姆阿克-尔艾斯尔 姆安什伊_恩 姆阿伊恩厄 姆安什阿_恩 姆阿尔特安 姆乌尔厄斯阿什 姆阿特赫格阿姆安 姆阿特乌德阿_恩 姆因什阿_恩 姆奥-什奥恩阿 姆奥-尔瓦 姆奥_厄恩阿什
+			姆奥尔安德 姆奥尔安恩 姆乌格奥_恩 姆韦尔克赫厄尔特阿什 姆韦尔厄克阿_恩 姆韦尔厄德阿什 姆韦尔格尤斯 姆乌尔克赫阿德 姆乌尔克赫乌_ 姆阿_厄尔-安弗艾德 姆阿_厄尔-布厄斯艾尔 姆阿_厄尔-布伊_格特 姆阿_厄尔-克安 姆阿_厄尔-克亚恩阿_因 姆阿_厄尔-克亚尔阿_因 姆阿_厄尔-克奥尔韦姆 姆阿_厄尔-克奥尔格伊斯
+			姆阿_厄尔-德乌布赫 姆阿_厄尔-德乌_因 姆阿_厄尔-弗奥斯阿尔特艾格 姆阿_厄尔-弗阿_布艾利 姆阿_厄尔-伊_奥斯阿 姆阿_厄尔-姆阿_厄德奥_克 姆阿_厄尔-姆阿尔特安 姆阿_厄尔-姆奥_尔德阿 姆阿_厄尔-姆韦尔 姆阿_厄尔-姆伊_什伊_尔 姆阿_厄尔-普厄特艾尔 姆阿_厄尔-普阿_特阿伊克 姆阿_厄尔-尔瓦恩艾德 姆阿_厄尔-斯厄克赫恩艾利
+			姆阿_厄尔-特奥_尔艾 姆阿_厄尔阿_恩 姆阿_厄恩阿什 姆阿_斯艾尔 姆乌_阿德阿_恩 恩阿德阿尔克赫乌 恩安恩伊德 恩阿特弗尔厄什 恩阿特弗尔艾什 恩阿特斯尔乌阿伊格 恩厄克赫特安 恩亚尔尔格乌斯 恩亚利阿_恩 恩瓦德乌 奥德阿_恩 奥_厄恩格乌斯 奥_厄恩乌克阿_恩 奥伊斯_恩 奥伊斯伊_恩 奥尔克阿_恩 奥_尔克赫奥布阿尔
+			奥恩克赫乌_ 奥尔特赫阿恩阿什 奥斯阿尔 普阿_特阿伊克 普厄特艾尔 普伊尔伊布 普奥_尔 普奥伊恩斯亚斯 尔厄克赫特阿布阿 尔亚克阿_恩 尔亚格韦尔 尔奥布阿尔特阿什 尔奥格阿利阿什 尔奥格厄利阿什 尔瓦赫 尔乌阿伊德伊_ 尔瓦尔克克 尔乌姆安恩
+			尔阿_斯阿什 尔伊_格阿_恩 尔伊_阿_恩 尔奥_德阿_恩 尔奥_恩克赫乌_ 尔奥_恩阿_恩 尔乌_阿德阿克阿_恩 尔乌_阿德阿_恩 斯安德阿尔 斯安德尔阿_恩 斯厄利阿_恩 斯奥尔艾格 斯_阿格赫德赫阿 斯_阿弗阿 斯_阿姆阿斯 斯耶_恩 斯厄克赫恩阿斯阿什 斯厄尔布阿什 斯恩什阿_恩 斯厄奥阿_恩 斯伊恩阿什
+			斯约特赫尔乌_恩 斯_布伊_恩 斯厄吉乌斯 斯奥格安 斯奥姆赫艾尔尔 斯韦布恩 斯阿_厄尔布尔厄斯阿什 斯阿_尔阿_恩 斯_伊格伊_恩 斯_特恩阿 斯_特恩厄 特阿德赫格 特艾特赫尔厄什 特阿尔奥尔克 特阿尔奥尔克阿_恩 特厄姆恩_恩 特伊格厄尔恩阿什 特伊格厄尔恩阿_恩
+			特伊普艾特 特奥姆阿尔特阿什 特奥姆阿_斯 特奥尔克克阿_恩 特恩什阿德 特厄恩格乌斯 特厄斯阿什 特瓦斯阿尔阿_恩 特韦尔耶恩 特阿_尔阿_恩 特奥_尔阿 特乌_阿斯阿尔 瓦尔格阿尔格 瓦尔安 瓦尔特阿尔 乌_阿姆恩阿什阿_恩 瓦尔格阿尔 瓦尔格阿尔阿什 瓦尔格乌斯
+			韦利亚姆 乌尔特阿_恩
+		}
+		3 = {	#orlesian
+			阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔弗奥恩斯 阿尔普赫奥恩斯 阿尔特 阿尔夫因 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 阿尔沃安德 奥格乌斯 阿夫厄尔伊 
+			布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布阿斯耶恩 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+			克厄德伊克 什安克厄尔 什安特阿尔 克奥尔恩特伊恩厄 克伊尔伊尔 
+			德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+			厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆伊尔 厄斯厄尔阿尔 厄特耶讷 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+			弗厄尔伊克 弗奥尔伊安 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗艾安 弗乌尔布厄尔特
+			格阿斯阿尔 加斯帕尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格厄尔姆安 格伊斯安 格伊尔布厄尔特 格伊尔乌 格阿特耶恩 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+			赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格 
+			伊尼阿克 伊斯伊德奥尔 
+			吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌德伊克厄尔 吉乌尔耶恩 吉乌斯耶恩
+			克阿尔奥尔伊斯 克伊恩安 克伊斯奥弗 
+			尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔恩特 尔奥尔耶恩 尔阿兹阿尔 尔耶恩德尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥普奥尔德 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+			姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+			恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+			普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 普奥斯厄尔 
+			尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆阿什 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔厄夫伊耶 尔艾恩奥德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌 尔乌德阿尔特 
+			斯厄夫厄尔因 斯厄弗安 斯厄弗安 
+			特安恩厄尔 特阿斯乌斯 斯厄奥德奥尔 特厄姆阿恩厄 特奥伊尔乌斯 
+			乌姆厄尔特 乌尔布安
+			夫阿尔埃尔 夫耶尔 夫因克恩特 
+			沃厄尔恩厄尔 沃伊尔尔夫安 
+			克阿夫耶 
+			伊阿尔伊斯 伊夫厄斯 伊夫翁	
+		}	
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿尔弗斯特安恩阿 阿利伊 安德拉丝特 
+			克阿姆厄恩阿厄 德奥尔克阿斯
+			厄布伊斯 厄尔厄斯耶 耶尔伊斯艾
+			弗莱梅斯 
+			格伊尔伊夫赫安 
+			赫厄尔亚 赫阿利伊斯厄尔
+			伊兹奥特 
+			姆艾尔伊恩 
+			什艾恩阿
+			乌克阿姆 
+			夫伊夫亚尔 
+		}
+		2 = { #modcanon
+			阿利伊斯阿 阿姆阿尔阿
+			德厄夫恩厄特
+			恩奥恩阿
+			尔奥沃阿
+			斯阿奥伊尔斯 斯奥弗亚
+			夫阿尔厄恩阿 夫伊尔耶恩	
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist
+			阿布阿什 阿_厄德阿姆艾尔 阿弗弗尔阿伊克 艾_布因恩 艾布伊尔伊_恩 艾尔耶恩 阿_伊恩厄 安尔艾斯 安尔厄特阿 阿尔奥_克 布阿尔尔德乌布 布恩-尔艾格恩 布恩-姆伊_德 布恩-姆乌姆安 布恩-乌尔阿德 布伊格伊特  布_-弗阿_伊尔 布_布因恩 克阿克赫特 克艾利厄什-弗赫因恩_因
+			克安恩厄什 克艾斯_恩 克艾特伊尔伊_恩 克艾_恩特伊格厄尔恩 克艾_尔厄什 克阿斯阿_恩 克阿特伊_奥恩阿 克厄利阿什 克亚尔 克恩厄斯 克奥布艾斯 克奥布弗尔艾斯 克奥恩克赫恩恩 克奥恩德阿_尔 克伊_恩奥_什 克伊_斯伊恩阿 克乌姆安
+			德埃尔德尔 德厄尔-布弗奥尔格艾利 德厄尔布阿_伊尔 德厄尔布奥尔格艾利 德厄尔-伊尔埃 德厄尔-尔乌格德阿什 德亚恩艾姆 德奥尔耶恩德 德乌布-德伊尔 德乌布-厄斯阿 德乌布-尔厄姆恩阿 德乌布克赫奥布艾格 德乌布格伊利阿 德乌_因斯厄什 德乌_恩尔艾斯 厄克赫尔阿德 厄_伊布赫尔耶恩
+			埃尔约恩奥尔阿 埃特赫恩 厄尔尔布尔伊_格 厄姆厄尔 厄_特艾_恩 厄_瓦 厄格伊恩伊阿 弗艾_尔恩恩 弗厄德厄尔姆 弗因恩耶克赫特 弗因恩格瓦尔阿 弗安恩 弗奥尔布弗尔艾斯 弗伊_恩 格阿尔布 格奥尔姆韦尔 格厄尔格_伊斯 格厄尔奥_克 尼阿特赫恩阿德 格奥尔姆弗尔艾斯
+			格奥尔姆尔艾斯 格阿_因恩 伊姆阿格 伊_特 尔安恩 尔阿斯艾尔弗伊_奥恩阿 尔阿斯伊尔 尔厄尔布恩 尔厄尔特赫安 尔伊_格阿什 尔乌克亚 姆阿尔特赫阿 姆奥德阿 姆瓦德赫恩艾特 姆韦尔恩恩 姆韦尔格厄尔 姆韦尔恩 姆阿_厄尔-姆伊德
+			姆阿_厄尔-姆韦尔 姆阿_伊尔 姆阿_伊尔耶德 姆阿_伊尔格尔厄德 姆奥_尔 姆奥_尔-姆乌姆安 恩阿_尔布弗尔艾斯 恩瓦尔阿 奥_尔尔艾斯 奥_尔恩阿特 尔奥_伊斯 斯阿德布 斯阿姆特赫安恩 斯阿_斯阿什 斯_布德安恩 斯厄尔布尔艾斯 斯厄奥恩艾德 斯伊恩厄什 斯约布阿_恩
+			斯伊斯韦尔 斯阿_伊_恩 斯奥尔克赫阿 斯乌阿伊布斯厄什 斯阿_厄尔尔艾斯 斯_特阿什 斯伊_特赫姆艾斯 特艾尔厄弗赫尔艾斯 特艾尔尔特尤 特厄姆艾尔 特瓦特赫弗尔艾斯 特奥_姆恩阿特 瓦利阿什 瓦斯阿尔 乌_恩阿
+		}
+		3 = { #orlesian
+			阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+			阿夫厄尔伊恩厄 
+			布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+			克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+			克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥斯因恩 克奥斯奥 克乌特奥 
+			德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+			厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+			弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+			格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格韦恩厄夫埃尔 
+			赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+			伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+			吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+			克阿尔恩 克阿特 克阿斯厄尔伊恩厄 克阿特赫尔伊恩
+			尔阿姆阿尔 尔奥德伊恩厄 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+			姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+			姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+			恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+			奥德埃特 奥尔厄斯阿 
+			普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+			尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+			斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+			斯厄尔厄斯 
+			夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫约尔埃特 夫乌格耶恩 
+			沃伊尔赫厄尔姆伊恩阿 
+			伊夫埃特 伊夫奥讷 	
+		}	
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 20
+	mat_grf_name_chance = 5
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 5
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = "mercenary_company_fishers_bleeders" }
+		{ name = "mercenary_company_company_of_the_lion" }
+	}
+}
+name_list_wake = {
+
+	cadet_dynasty_names = {
+		"dynn_Eremon"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	dynasty_names = {
+		"dynn_Eremon"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	male_names = {
+		10 = { #Canon names (clayne
+			安德阿尔
+			布厄尔克赫安
+			克厄德姆翁 克阿尔恩赫阿德 凯兰 克奥恩奥布阿尔 克奥尔姆阿克 
+			德阿恩厄 德厄夫伊斯 
+			耶姆翁 厄尔德厄尔阿斯 厄尔亚斯 
+			弗奥尔安恩安
+			格阿利阿格厄尔 格阿恩奥特 格厄尔格厄恩伊格 
+			赫阿布恩 赫阿弗特厄尔
+			吉奥安
+			洛根 尔奥尔恩安 尔乌斯亚斯 
+			姆阿布厄恩厄 姆阿尔特厄尔厄尔 姆阿斯厄尔 姆阿斯韦恩 米尔丁 
+			恩亚利
+			奥德阿斯 奥斯恩
+			普阿德伊克 普厄克奥尔 
+			尔阿德温 里奥丹
+			斯阿尔伊姆 斯伊姆翁 
+			提根 特厄恩厄德奥尔 特伊尔安翁 特厄弗伊尔 特乌斯阿
+			夫奥尔伊克 
+			沃艾尔安 
+		}
+		2 = { #modcanon
+			阿尔阿尔伊克 阿利斯泰尔
+			克奥恩尔厄斯 克奥恩尔艾 克奥恩奥尔 克韦尔因恩
+			德奥斯
+			弗厄尔格乌斯
+			格阿尔厄特 格阿尔厄斯 格厄尔阿尔德
+			赫阿尔伊斯
+			伊利亚姆 伊尔姆因尔伊克
+			克伊利伊安 克伊斯奥恩
+			尔耶尔伊
+			姆厄尔 姆阿恩乌斯 姆厄德奥特 姆伊赫厄尔
+			恩阿特 恩厄尔斯 恩厄夫安
+			尔伊安 尔瓦尔克
+			特埃格 斯奥姆 特伊利厄尔斯
+			乌尔德尔厄德 乌斯厄尔伊克
+			沃伊恩奥克 沃乌斯厄尔
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist	
+			阿阿尔翁 阿布阿_恩 阿布恩厄尔 阿布_尔 阿德奥姆恩阿_恩 阿_厄德 阿_厄吉恩 阿_厄德乌克阿_恩 阿_厄德阿_恩 阿_厄恩格乌斯 阿弗亚斯 艾尔布 艾尔布尔恩德 艾尔布尔恩恩 艾尔克赫乌_ 艾尔德奥布乌尔 艾尔格厄尔 阿_伊尔格厄恩阿_恩 艾尔格乌斯
+			艾尔伊利 艾尔普伊_恩 安布克赫厄利阿什 阿_因德尔 安弗特厄什 安姆埃尔 艾尔厄克赫特阿什 艾尔弗赫因德阿_恩 艾尔弗赫因恩阿_恩 艾尔尔埃德 艾尔姆厄德阿什 阿姆阿尔格艾德 阿姆尔艾_布 安弗乌德阿_恩 安尔奥_恩 安姆克赫艾德 阿_恩尔奥斯阿_恩 阿尔德格阿尔
+			阿尔德格阿尔 阿尔特 阿尔特布尔安 阿尔特格阿尔 阿尔特格乌斯 阿尔特乌克阿_恩 阿尔特乌_尔 阿斯尤克 奥格艾尔 奥格乌斯伊_恩 奥尔特赫韦尔 布阿_厄特赫格阿尔阿什 布阿_厄斯伊_恩 布阿_厄特阿_恩 布_奥_厄德 布阿尔尔弗赫因德 布厄克阿_恩 布厄尔阿什 布赫阿_特艾尔
+			布阿特赫姆阿克 布安 布安德乌布 布阿恩格厄恩 布厄斯阿尔 布伊安 布伊克_恩 布伊克伊_恩 布奥克阿_恩 布瓦特乌尔 布韦德 布_恩安德 布_恩安恩 布奥_恩 布乌_艾德布_奥 克艾什厄尔 克艾尔厄什 克艾尔特 克艾尔布尔
+			克艾尔厄利 克艾斯_恩 克艾斯伊_恩 克艾斯伊_恩 克阿恩阿恩恩 克阿恩阿恩恩阿_恩 克阿尔尔乌斯 克阿斯阿尔 克阿斯阿尔阿_恩 克阿斯阿斯阿什 克阿特赫布阿德 克阿特赫姆阿_厄尔 克阿特赫姆阿_尔 克阿特赫恩约 克阿斯乌布 克奥斯安特伊_恩 克艾_尔特 克艾_恩克赫奥姆尔阿克
+			克艾_恩德厄尔布阿_恩 克埃斯厄尔恩阿什 克厄利阿什 克厄利阿什阿_恩 克恩恩_特伊格 克恩恩-弗阿_厄尔阿德 克恩恩尔阿什阿_恩 克厄尔布阿利 克厄尔恩阿什 克厄尔恩阿什阿_恩 克伊安 克亚尔阿_恩 克伊耶_恩 克伊利伊_恩 克伊恩阿_厄德 克厄姆恩斯 克奥布特赫阿什
+			克奥伊尔普尔 克奥尔克乌 克奥尔姆阿_恩 克奥尔乌姆 克奥姆格阿_恩 克奥恩安格 克奥恩阿利 克奥恩阿利阿_恩 克奥恩阿姆艾尔 克奥恩阿_恩 克奥恩克赫恩恩 克奥恩克赫奥布阿尔 克奥恩德尔阿 克奥恩格阿尔 克奥恩格阿尔阿什 克奥恩格乌斯 克奥恩尔昂 克奥恩姆阿克 克奥恩姆阿克 克艾尔安
+			克奥恩姆阿_厄尔 克奥恩姆阿_尔 克奥恩 克奥恩恩尔阿 克奥恩尔伊_ 克奥恩斯特安斯 克奥恩斯特安特伊_恩 克奥尔布布 克奥尔布阿_恩 克奥尔克克阿_恩 克奥尔克尔阿_恩 克奥尔姆阿克 克奥斯阿什 克奥伊_尔布奥斯 克伊姆特赫安恩 克伊_恩阿_恩 克温德姆阿_厄尔 克韦恩恩姆阿_厄尔
+			克伊_什阿_恩 克奥_恩阿_恩 克韦尔_恩 克韦恩德尔厄斯 克韦尔克特赫 克乌姆阿斯阿什 克阿_厄姆阿_恩 克奥_厄尔布阿德 克奥_厄尔乌布 克奥_厄姆阿_恩 克乌_-阿利艾德 克乌_-布厄特安 克乌_-克厄什 克乌_-克恩 克乌_-克恩-姆阿_斯艾尔 克乌_-克乌_阿尔阿_因 克乌_-格阿姆恩阿 克乌_-尔奥伊_ 克乌_阿恩乌 克乌_尔德乌布 克乌_阿_恩
+			克乌_阿_恩阿_恩 德阿布伊_德 德艾格 德阿尔布阿什 德阿利阿_恩 德阿恩伊厄_尔 德阿斯阿尔 德阿特赫格乌斯 德厄姆阿_恩 德伊斯安 德亚尔姆艾特 德奥厄吉乌斯 德奥姆阿恩格阿尔特 德奥姆恩阿利 德奥恩 德奥恩恩克赫阿德 德奥恩恩克乌安 德奥恩恩德乌布阿_恩 德奥恩恩格阿尔
+			德奥恩乌克阿_恩 德奥厄_尔格乌斯 德奥斯 德乌斯 德乌布-德阿_-尔厄斯 德乌布克恩恩 德乌布格恩恩 德乌布赫 德乌布赫格赫阿利 德乌布赫格尔艾斯 德乌布特赫阿什 德乌布阿_厄德 德乌布阿_恩 德韦布 德韦布厄斯 德韦布恩 德乌恩阿_厄德 德阿_尔阿什 德伊_克韦利 德伊_格阿什 德伊_姆厄
+			德伊_姆阿斯阿什 德伊_姆阿_恩 德伊_恩厄尔特阿什 德乌_恩阿克阿_恩 德乌_恩阿德阿什 德乌_恩克赫阿德 德乌_恩格阿尔 德乌_恩格阿尔阿什 德乌_恩尔昂 厄_阿姆奥恩 厄克赫姆阿尔克阿什 厄_克赫特格阿尔 厄_克赫特格乌斯 厄克赫特赫伊格厄尔恩 厄什韦德 厄_伊克恩厄什 厄_伊克恩厄什阿_恩 厄尔阿_伊尔 厄利约特 厄_恩阿 厄_恩尔伊 厄_奥什阿德
+			厄奥伊恩 厄奥什艾德 厄奥什乌 厄奥什乌克阿_恩 厄_奥格安 厄尔克 厄尔克艾德 厄尔克阿_厄德 厄尔克阿_恩 厄_尔厄姆奥_恩 厄_尔恩恩阿什 厄尔恩阿_恩 厄特厄尔斯克_尔 厄奥_格安 厄奥_格阿恩阿_恩 弗阿克赫特恩阿 弗艾尔克赫厄利阿什 弗阿利阿姆安 弗阿尔安恩阿_恩 弗艾_尔布 弗耶尔格赫乌斯
+			弗厄克赫特恩阿什 弗厄德阿什 弗耶尔克赫阿尔 弗厄德厄尔姆伊德 弗埃尔格伊尔 弗厄尔伊克 弗厄尔-弗乌格艾利 弗厄尔阿德阿什 弗厄尔德奥姆恩阿什 弗厄尔格阿尔 弗厄尔格乌斯 弗亚克赫恩厄 弗亚恩克赫乌_ 弗因德布阿尔 弗伊恩格厄恩 弗伊恩格乌伊恩 弗因恩 弗因恩阿克阿_恩 弗因恩布阿尔 弗因布阿尔 弗因恩布阿尔 弗因布阿尔
+			弗因恩克赫乌_ 弗因恩尔阿格 弗因恩斯恩厄克赫特厄 弗因特安 弗艾特赫布厄尔特阿什 弗艾斯厄姆 弗艾斯厄姆阿_恩 弗艾特赫格乌斯 弗艾特赫尔伊_ 弗安恩 弗安恩阿克阿_恩 弗安恩克赫阿德 弗安恩阿_恩 弗奥格阿尔特阿什 弗奥尔阿克赫特阿什 弗奥尔安恩阿_恩 弗奥尔布阿斯阿什 弗奥斯阿德 弗奥斯乌德
+			弗瓦克阿尔特阿 弗乌布特赫阿德 弗韦尔厄克赫特阿什 弗乌尔斯乌 弗阿_厄尔克阿尔 弗阿_厄尔克赫阿德 弗阿_厄尔克赫乌_ 弗阿_厄尔德奥布乌尔 弗阿_厄尔格乌斯 弗阿_厄尔阿_恩 弗阿_厄尔布 弗伊_阿克赫恩厄 弗伊_阿德克赫乌_ 弗伊_恩格因 弗伊_恩斯恩厄克赫特阿 弗奥_克阿尔特阿 格阿布阿_恩 格阿尔阿尔特 格阿尔布伊斯 格伊利阿-伊_奥斯阿 格伊利阿-布伊_格特
+			格伊利阿-克奥尔韦姆 格伊利阿-克奥姆格阿_因 格伊利阿-克伊_斯 格伊利阿-恩阿-恩阿_厄姆 格伊利阿-普阿_特阿伊克 格伊利阿-尔瓦德 格艾斯尤克 格阿什乌 格乌_恩-伊阿伊尔恩 格奥弗艾德 格奥尔姆阿克阿_恩 格奥尔姆格乌斯 格奥尔姆阿_恩 格乌阿伊尔 格阿_厄斯阿_恩
+			格阿_厄斯伊_恩 格奥_斯阿克赫特 亚克奥布 亚尔尔艾斯 伊尔德乌尔布 伊姆克赫阿德 因德厄克赫特阿什 约斯厄弗 伊_奥姆赫阿尔 尔阿布艾德 尔阿克赫特恩厄 尔阿克赫特恩阿_恩 尔阿克赫特恩_恩 尔艾德克恩恩 尔艾吉恩恩 尔艾德伊_恩 尔艾斯尔_恩 尔恩恩阿_恩 尔厄特赫尔奥布乌尔 尔亚姆
+			尔伊布厄尔 尔奥克赫尔安恩 尔奥伊恩格斯厄什 尔奥恩阿_恩 尔奥尔克阿_恩 尔乌格 尔乌格艾德 尔乌格阿_厄德 尔阿_厄格艾尔 尔奥_什_恩 尔奥_什伊_恩 尔奥_厄格韦尔 姆阿克布厄斯阿德 姆韦尔格安 姆阿_厄尔斯恩厄克赫特艾 姆阿克-尔艾斯尔 姆安什伊_恩 姆阿伊恩厄 姆安什阿_恩 姆阿尔特安 姆乌尔厄斯阿什 姆阿特赫格阿姆安 姆阿特乌德阿_恩 姆因什阿_恩 姆奥-什奥恩阿 姆奥-尔瓦 姆奥_厄恩阿什
+			姆奥尔安德 姆奥尔安恩 姆乌格奥_恩 姆韦尔克赫厄尔特阿什 姆韦尔厄克阿_恩 姆韦尔厄德阿什 姆韦尔格尤斯 姆乌尔克赫阿德 姆乌尔克赫乌_ 姆阿_厄尔-安弗艾德 姆阿_厄尔-布厄斯艾尔 姆阿_厄尔-布伊_格特 姆阿_厄尔-克安 姆阿_厄尔-克亚恩阿_因 姆阿_厄尔-克亚尔阿_因 姆阿_厄尔-克奥尔韦姆 姆阿_厄尔-克奥尔格伊斯
+			姆阿_厄尔-德乌布赫 姆阿_厄尔-德乌_因 姆阿_厄尔-弗奥斯阿尔特艾格 姆阿_厄尔-弗阿_布艾利 姆阿_厄尔-伊_奥斯阿 姆阿_厄尔-姆阿_厄德奥_克 姆阿_厄尔-姆阿尔特安 姆阿_厄尔-姆奥_尔德阿 姆阿_厄尔-姆韦尔 姆阿_厄尔-姆伊_什伊_尔 姆阿_厄尔-普厄特艾尔 姆阿_厄尔-普阿_特阿伊克 姆阿_厄尔-尔瓦恩艾德 姆阿_厄尔-斯厄克赫恩艾利
+			姆阿_厄尔-特奥_尔艾 姆阿_厄尔阿_恩 姆阿_厄恩阿什 姆阿_斯艾尔 姆乌_阿德阿_恩 恩阿德阿尔克赫乌 恩安恩伊德 恩阿特弗尔厄什 恩阿特弗尔艾什 恩阿特斯尔乌阿伊格 恩厄克赫特安 恩亚尔尔格乌斯 恩亚利阿_恩 恩瓦德乌 奥德阿_恩 奥_厄恩格乌斯 奥_厄恩乌克阿_恩 奥伊斯_恩 奥伊斯伊_恩 奥尔克阿_恩 奥_尔克赫奥布阿尔
+			奥恩克赫乌_ 奥尔特赫阿恩阿什 奥斯阿尔 普阿_特阿伊克 普厄特艾尔 普伊尔伊布 普奥_尔 普奥伊恩斯亚斯 尔厄克赫特阿布阿 尔亚克阿_恩 尔亚格韦尔 尔奥布阿尔特阿什 尔奥格阿利阿什 尔奥格厄利阿什 尔瓦赫 尔乌阿伊德伊_ 尔瓦尔克克 尔乌姆安恩
+			尔阿_斯阿什 尔伊_格阿_恩 尔伊_阿_恩 尔奥_德阿_恩 尔奥_恩克赫乌_ 尔奥_恩阿_恩 尔乌_阿德阿克阿_恩 尔乌_阿德阿_恩 斯安德阿尔 斯安德尔阿_恩 斯厄利阿_恩 斯奥尔艾格 斯_阿格赫德赫阿 斯_阿弗阿 斯_阿姆阿斯 斯耶_恩 斯厄克赫恩阿斯阿什 斯厄尔布阿什 斯恩什阿_恩 斯厄奥阿_恩 斯伊恩阿什
+			斯约特赫尔乌_恩 斯_布伊_恩 斯厄吉乌斯 斯奥格安 斯奥姆赫艾尔尔 斯韦布恩 斯阿_厄尔布尔厄斯阿什 斯阿_尔阿_恩 斯_伊格伊_恩 斯_特恩阿 斯_特恩厄 特阿德赫格 特艾特赫尔厄什 特阿尔奥尔克 特阿尔奥尔克阿_恩 特厄姆恩_恩 特伊格厄尔恩阿什 特伊格厄尔恩阿_恩
+			特伊普艾特 特奥姆阿尔特阿什 特奥姆阿_斯 特奥尔克克阿_恩 特恩什阿德 特厄恩格乌斯 特厄斯阿什 特瓦斯阿尔阿_恩 特韦尔耶恩 特阿_尔阿_恩 特奥_尔阿 特乌_阿斯阿尔 瓦尔格阿尔格 瓦尔安 瓦尔特阿尔 乌_阿姆恩阿什阿_恩 瓦尔格阿尔 瓦尔格阿尔阿什 瓦尔格乌斯
+			韦利亚姆 乌尔特阿_恩
+		}
+		3 = {	#orlesian
+			阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔弗奥恩斯 阿尔普赫奥恩斯 阿尔特 阿尔夫因 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 阿尔沃安德 奥格乌斯 阿夫厄尔伊 
+			布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布阿斯耶恩 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+			克厄德伊克 什安克厄尔 什安特阿尔 克奥尔恩特伊恩厄 克伊尔伊尔 
+			德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+			厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆伊尔 厄斯厄尔阿尔 厄特耶讷 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+			弗厄尔伊克 弗奥尔伊安 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗艾安 弗乌尔布厄尔特
+			格阿斯阿尔 加斯帕尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格厄尔姆安 格伊斯安 格伊尔布厄尔特 格伊尔乌 格阿特耶恩 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+			赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格 
+			伊尼阿克 伊斯伊德奥尔 
+			吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌德伊克厄尔 吉乌尔耶恩 吉乌斯耶恩
+			克阿尔奥尔伊斯 克伊恩安 克伊斯奥弗 
+			尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔恩特 尔奥尔耶恩 尔阿兹阿尔 尔耶恩德尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥普奥尔德 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+			姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+			恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+			普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 普奥斯厄尔 
+			尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆阿什 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔厄夫伊耶 尔艾恩奥德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌 尔乌德阿尔特 
+			斯厄夫厄尔因 斯厄弗安 斯厄弗安 
+			特安恩厄尔 特阿斯乌斯 斯厄奥德奥尔 特厄姆阿恩厄 特奥伊尔乌斯 
+			乌姆厄尔特 乌尔布安
+			夫阿尔埃尔 夫耶尔 夫因克恩特 
+			沃厄尔恩厄尔 沃伊尔尔夫安 
+			克阿夫耶 
+			伊阿尔伊斯 伊夫厄斯 伊夫翁	
+		}	
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿尔弗斯特安恩阿 阿利伊 安德拉丝特 
+			布伊尔翁
+			克阿姆厄恩阿厄 
+			德奥尔克阿斯
+			厄布伊斯 厄尔厄斯耶 耶尔伊斯艾
+			弗莱梅斯 
+			格伊尔伊夫赫安 
+			赫厄尔亚 赫阿利伊斯厄尔
+			伊兹奥特 
+			姆艾尔伊恩 
+			什艾恩阿
+			乌克阿姆 
+			夫伊夫亚尔 
+		}
+		2 = { #modcanon
+			阿利伊斯阿 阿姆阿尔阿
+			德厄夫恩厄特
+			恩奥恩阿
+			尔奥沃阿
+			斯阿奥伊尔斯 斯奥弗亚
+			夫阿尔厄恩阿 夫伊尔耶恩	
+		}
+		1 = { #Filler names from the vanilla Gaelic namelist
+			阿布阿什 阿_厄德阿姆艾尔 阿弗弗尔阿伊克 艾_布因恩 艾布伊尔伊_恩 艾尔耶恩 阿_伊恩厄 安尔艾斯 安尔厄特阿 阿尔奥_克 布阿尔尔德乌布 布恩-尔艾格恩 布恩-姆伊_德 布恩-姆乌姆安 布恩-乌尔阿德 布伊格伊特  布_-弗阿_伊尔 布_布因恩 克阿克赫特 克艾利厄什-弗赫因恩_因
+			克安恩厄什 克艾斯_恩 克艾特伊尔伊_恩 克艾_恩特伊格厄尔恩 克艾_尔厄什 克阿斯阿_恩 克阿特伊_奥恩阿 克厄利阿什 克亚尔 克恩厄斯 克奥布艾斯 克奥布弗尔艾斯 克奥恩克赫恩恩 克奥恩德阿_尔 克伊_恩奥_什 克伊_斯伊恩阿 克乌姆安
+			德埃尔德尔 德厄尔-布弗奥尔格艾利 德厄尔布阿_伊尔 德厄尔布奥尔格艾利 德厄尔-伊尔埃 德厄尔-尔乌格德阿什 德亚恩艾姆 德奥尔耶恩德 德乌布-德伊尔 德乌布-厄斯阿 德乌布-尔厄姆恩阿 德乌布克赫奥布艾格 德乌布格伊利阿 德乌_因斯厄什 德乌_恩尔艾斯 厄克赫尔阿德 厄_伊布赫尔耶恩
+			埃尔约恩奥尔阿 埃特赫恩 厄尔尔布尔伊_格 厄姆厄尔 厄_特艾_恩 厄_瓦 厄格伊恩伊阿 弗艾_尔恩恩 弗厄德厄尔姆 弗因恩耶克赫特 弗因恩格瓦尔阿 弗安恩 弗奥尔布弗尔艾斯 弗伊_恩 格阿尔布 格奥尔姆韦尔 格厄尔格_伊斯 格厄尔奥_克 尼阿特赫恩阿德 格奥尔姆弗尔艾斯
+			格奥尔姆尔艾斯 格阿_因恩 伊姆阿格 伊_特 尔安恩 尔阿斯艾尔弗伊_奥恩阿 尔阿斯伊尔 尔厄尔布恩 尔厄尔特赫安 尔伊_格阿什 尔乌克亚 姆阿尔特赫阿 姆奥德阿 姆瓦德赫恩艾特 姆韦尔恩恩 姆韦尔格厄尔 姆韦尔恩 姆阿_厄尔-姆伊德
+			姆阿_厄尔-姆韦尔 姆阿_伊尔 姆阿_伊尔耶德 姆阿_伊尔格尔厄德 姆奥_尔 姆奥_尔-姆乌姆安 恩阿_尔布弗尔艾斯 恩瓦尔阿 奥_尔尔艾斯 奥_尔恩阿特 尔奥_伊斯 斯阿德布 斯阿姆特赫安恩 斯阿_斯阿什 斯_布德安恩 斯厄尔布尔艾斯 斯厄奥恩艾德 斯伊恩厄什 斯约布阿_恩
+			斯伊斯韦尔 斯阿_伊_恩 斯奥尔克赫阿 斯乌阿伊布斯厄什 斯阿_厄尔尔艾斯 斯_特阿什 斯伊_特赫姆艾斯 特艾尔厄弗赫尔艾斯 特艾尔尔特尤 特厄姆艾尔 特瓦特赫弗尔艾斯 特奥_姆恩阿特 瓦利阿什 瓦斯阿尔 乌_恩阿
+		}
+		3 = { #orlesian
+			阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+			阿夫厄尔伊恩厄 
+			布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+			克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+			克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥斯因恩 克奥斯奥 克乌特奥 
+			德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+			厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+			弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+			格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格韦恩厄夫埃尔 
+			赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+			伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+			吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+			克阿尔恩 克阿特 克阿斯厄尔伊恩厄 克阿特赫尔伊恩
+			尔阿姆阿尔 尔奥德伊恩厄 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+			姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+			姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+			恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+			奥德埃特 奥尔厄斯阿 
+			普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+			尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+			斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+			斯厄尔厄斯 
+			夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫约尔埃特 夫乌格耶恩 
+			沃伊尔赫厄尔姆伊恩阿 
+			伊夫埃特 伊夫奥讷 	
+		}	
+		
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_hengist_retinue" coat_of_arms = "mc_hengist_retinue" }
+		{ name = "mercenary_company_wakes_guard" coat_of_arms = "mc_wakes_guard" }
+		{ name = "mercenary_company_horsas_band" coat_of_arms = "mc_horsas_band" }
+	}
+}
+name_list_alamarri = {
+
+	cadet_dynasty_names = {
+		"dynn_Ealdorwudu"
+		"dynn_Wuduwyrhta"
+		"dynn_Lacuealdor"
+		"dynn_Firginealdor"
+		"dynn_Gatfiring"
+		"dynn_Dweorgfrend"
+		"dynn_Cumborman"
+		"dynn_Acsealdor"
+		"dynn_Isenmanna"
+		"dynn_Mearhdor"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	dynasty_names = {
+		"dynn_Ealdorwudu"
+		"dynn_Wuduwyrhta"
+		"dynn_Lacuealdor"
+		"dynn_Firginealdor"
+		"dynn_Gatfiring"
+		"dynn_Dweorgfrend"
+		"dynn_Cumborman"
+		"dynn_Acsealdor"
+		"dynn_Isenmanna"
+		"dynn_Mearhdor"
+		{ "dynnp_a_" "dynn_Phearsain" } #<-- Beginning of the vanilla Gaelic names
+		{ "dynnp_a" "dynn_Baidenaich" }
+		{ "dynnp_a" "dynn_Cairge" }
+		{ "dynnp_a" "dynn_DU_in_Chaillden" }
+		{ "dynnp_a" "dynn_GabrA_in" }
+		{ "dynnp_a" "dynn_hE_rinn" }
+		{ "dynnp_a" "dynn_hInberuraid" }
+		{ "dynnp_a" "dynn_Lemnain" }
+		{ "dynnp_a" "dynn_ScO_ine" }
+		{ "dynnp_a" "dynn_Sratha_Balgaid" }
+		{ "dynnp_an" "dynn_Dorsair" }
+		{ "dynnp_mac" "dynn_Aillein" }
+		{ "dynnp_na" "dynn_Ceardadh" }
+		dynn_A__Mhaoirne
+		dynn_BairE_ad
+		dynn_Breitheamh
+		dynn_Caimbeul
+		dynn_Cataibh
+		dynn_Ceanadach
+		dynn_Ceitein
+		dynn_Cormaig
+		dynn_Donnchaid
+		dynn_Gallaibh
+		dynn_Glaschu
+		dynn_Grannd
+		dynn_Lachlainn
+		{ "dynnp_mac" "dynn_a__Chruiteir" }
+		{ "dynnp_mac" "dynn_a__Phearsain" }
+		{ "dynnp_mac" "dynn_A_egusa" }
+		{ "dynnp_mac" "dynn_Alaxandair" }
+		{ "dynnp_mac" "dynn_Amhlaigh" }
+		{ "dynnp_mac" "dynn_Amlaigh" }
+		{ "dynnp_mac" "dynn_Arailt" }
+		{ "dynnp_mac" "dynn_Bethain" }
+		{ "dynnp_mac" "dynn_Bryland" }
+		{ "dynnp_mac" "dynn_Cainnig" }
+		{ "dynnp_mac" "dynn_CennE_tig" }
+		{ "dynnp_mac" "dynn_Coistela" }
+		{ "dynnp_mac" "dynn_Domnaill" }
+		{ "dynnp_mac" "dynn_Donnchada" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_Dubgaill" }
+		{ "dynnp_mac" "dynn_DubSithe" }
+		{ "dynnp_mac" "dynn_EO_gain" }
+		{ "dynnp_mac" "dynn_EO_in_Duib" }
+		{ "dynnp_mac" "dynn_Franderel" }
+		{ "dynnp_mac" "dynn_Fergusa" }
+		{ "dynnp_mac" "dynn_FindlA_ich" }
+		{ "dynnp_mac" "dynn_FinnagA_in" }
+		{ "dynnp_mac" "dynn_Gillebrath" }
+		{ "dynnp_mac" "dynn_Gillepatraig" }
+		{ "dynnp_mac" "dynn_Ilwham" }
+		{ "dynnp_mac" "dynn_in_Baird" }
+		{ "dynnp_mac" "dynn_in_Rothaich" }
+		{ "dynnp_mac" "dynn_in_Toisich" }
+		{ "dynnp_mac" "dynn_in_tSagairt" }
+		{ "dynnp_mac" "dynn_LE_oit" }
+		{ "dynnp_mac" "dynn_NE_ill" }
+		{ "dynnp_mac" "dynn_Ragnaill" }
+		{ "dynnp_mac" "dynn_Ruaidri" }
+		{ "dynnp_mac" "dynn_Torfinn" }
+		{ "dynnp_mac" "dynn_Uchtraigh" }
+		{ "dynnp_mac" "dynn_Uilleim" }
+		dynn_Machair
+		dynn_Madethyn
+		dynn_Muireadhach
+		dynn_Na_Rannaibh
+		dynn_Neacail
+		dynn_SdI_bard
+		dynn_Sgain
+		dynn_Siorrachd
+		dynn_Somhairle
+		dynn_Srath_Nid
+	}
+
+	male_names = {
+		7 = { #Canon names
+			安德阿尔
+			布伊尔翁
+			克厄德姆翁 克阿尔恩赫阿德 凯兰 克奥恩奥布阿尔 克奥尔姆阿克 
+			德阿恩厄 德厄夫伊斯 
+			厄尔德厄尔阿斯 厄尔亚斯 
+			弗奥尔安恩安
+			格阿恩奥特 格厄尔格厄恩伊格 
+			赫阿布恩 赫阿弗特厄尔 
+			尔奥尔恩安 尔乌斯亚斯 
+			姆阿布厄恩厄 姆阿尔特厄尔厄尔 姆阿斯厄尔 米尔丁 
+			恩亚利
+			奥斯恩
+			普阿德伊克 普厄克奥尔 
+			尔阿德温 里奥丹
+			斯阿尔伊姆 斯伊姆翁 
+			特厄恩厄德奥尔 特厄弗伊尔 特伊尔安翁 特乌斯阿 
+			夫奥尔伊克
+			沃艾尔安 
+		}
+		3 = {#modcanon
+			特伊利厄尔斯 阿利斯泰尔
+		}
+		2 = { #Filler names from the vanilla Gaelic namelist
+			阿阿尔翁 阿布阿_恩 阿布恩厄尔 阿布_尔 阿德奥姆恩阿_恩 阿_厄德 阿_厄吉恩 阿_厄德乌克阿_恩 阿_厄德阿_恩 阿_厄恩格乌斯 阿弗亚斯 艾尔布 艾尔布尔恩德 艾尔布尔恩恩 艾尔克赫乌_ 艾尔德奥布乌尔 艾尔格厄尔 阿_伊尔格厄恩阿_恩 艾尔格乌斯
+			艾尔伊利 艾尔普伊_恩 安布克赫厄利阿什 阿_因德尔 安弗特厄什 安姆埃尔 艾尔厄克赫特阿什 艾尔弗赫因德阿_恩 艾尔弗赫因恩阿_恩 艾尔尔埃德 艾尔姆厄德阿什 阿姆阿尔格艾德 阿姆尔艾_布 安弗乌德阿_恩 安尔奥_恩 安姆克赫艾德 阿_恩尔奥斯阿_恩 阿尔德格阿尔
+			阿尔德格阿尔 阿尔特 阿尔特布尔安 阿尔特格阿尔 阿尔特格乌斯 阿尔特乌克阿_恩 阿尔特乌_尔 阿斯尤克 奥格艾尔 奥格乌斯伊_恩 奥尔特赫韦尔 布阿_厄特赫格阿尔阿什 布阿_厄斯伊_恩 布阿_厄特阿_恩 布_奥_厄德 布阿尔尔弗赫因德 布厄克阿_恩 布厄尔阿什 布赫阿_特艾尔
+			布阿特赫姆阿克 布安 布安德乌布 布阿恩格厄恩 布厄斯阿尔 布伊安 布伊克_恩 布伊克伊_恩 布奥克阿_恩 布瓦特乌尔 布韦德 布_恩安德 布_恩安恩 布奥_恩 布乌_艾德布_奥 克艾什厄尔 克艾尔厄什 克艾尔特 克艾尔布尔
+			克艾尔厄利 克艾斯_恩 克艾斯伊_恩 克艾斯伊_恩 克阿恩阿恩恩 克阿恩阿恩恩阿_恩 克阿尔尔乌斯 克阿斯阿尔 克阿斯阿尔阿_恩 克阿斯阿斯阿什 克阿特赫布阿德 克阿特赫姆阿_厄尔 克阿特赫姆阿_尔 克阿特赫恩约 克阿斯乌布 克奥斯安特伊_恩 克艾_尔特 克艾_恩克赫奥姆尔阿克
+			克艾_恩德厄尔布阿_恩 克埃斯厄尔恩阿什 克厄利阿什 克厄利阿什阿_恩 克恩恩_特伊格 克恩恩-弗阿_厄尔阿德 克恩恩尔阿什阿_恩 克厄尔布阿利 克厄尔恩阿什 克厄尔恩阿什阿_恩 克伊安 克亚尔阿_恩 克伊耶_恩 克伊利伊_恩 克伊恩阿_厄德 克厄姆恩斯 克奥布特赫阿什
+			克奥伊尔普尔 克奥尔克乌 克奥尔姆阿_恩 克奥尔乌姆 克奥姆格阿_恩 克奥恩安格 克奥恩阿利 克奥恩阿利阿_恩 克奥恩阿姆艾尔 克奥恩阿_恩 克奥恩克赫恩恩 克奥恩克赫奥布阿尔 克奥恩德尔阿 克奥恩格阿尔 克奥恩格阿尔阿什 克奥恩格乌斯 克奥恩尔昂 克奥恩姆阿克 克奥恩姆阿克 克艾尔安
+			克奥恩姆阿_厄尔 克奥恩姆阿_尔 克奥恩 克奥恩恩尔阿 克奥恩尔伊_ 克奥恩斯特安斯 克奥恩斯特安特伊_恩 克奥尔布布 克奥尔布阿_恩 克奥尔克克阿_恩 克奥尔克尔阿_恩 克奥尔姆阿克 克奥斯阿什 克奥伊_尔布奥斯 克伊姆特赫安恩 克伊_恩阿_恩 克温德姆阿_厄尔 克韦恩恩姆阿_厄尔
+			克伊_什阿_恩 克奥_恩阿_恩 克韦尔_恩 克韦恩德尔厄斯 克韦尔克特赫 克乌姆阿斯阿什 克阿_厄姆阿_恩 克奥_厄尔布阿德 克奥_厄尔乌布 克奥_厄姆阿_恩 克乌_-阿利艾德 克乌_-布厄特安 克乌_-克厄什 克乌_-克恩 克乌_-克恩-姆阿_斯艾尔 克乌_-克乌_阿尔阿_因 克乌_-格阿姆恩阿 克乌_-尔奥伊_ 克乌_阿恩乌 克乌_尔德乌布 克乌_阿_恩
+			克乌_阿_恩阿_恩 德阿布伊_德 德艾格 德阿尔布阿什 德阿利阿_恩 德阿恩伊厄_尔 德阿斯阿尔 德阿特赫格乌斯 德厄姆阿_恩 德伊斯安 德亚尔姆艾特 德奥厄吉乌斯 德奥姆阿恩格阿尔特 德奥姆恩阿利 德奥恩 德奥恩恩克赫阿德 德奥恩恩克乌安 德奥恩恩德乌布阿_恩 德奥恩恩格阿尔
+			德奥恩乌克阿_恩 德奥厄_尔格乌斯 德奥斯 德乌斯 德乌布-德阿_-尔厄斯 德乌布克恩恩 德乌布格恩恩 德乌布赫 德乌布赫格赫阿利 德乌布赫格尔艾斯 德乌布特赫阿什 德乌布阿_厄德 德乌布阿_恩 德韦布 德韦布厄斯 德韦布恩 德乌恩阿_厄德 德阿_尔阿什 德伊_克韦利 德伊_格阿什 德伊_姆厄
+			德伊_姆阿斯阿什 德伊_姆阿_恩 德伊_恩厄尔特阿什 德乌_恩阿克阿_恩 德乌_恩阿德阿什 德乌_恩克赫阿德 德乌_恩格阿尔 德乌_恩格阿尔阿什 德乌_恩尔昂 厄_阿姆奥恩 厄克赫姆阿尔克阿什 厄_克赫特格阿尔 厄_克赫特格乌斯 厄克赫特赫伊格厄尔恩 厄什韦德 厄_伊克恩厄什 厄_伊克恩厄什阿_恩 厄尔阿_伊尔 厄_恩阿 厄_恩尔伊 厄_奥什阿德
+			厄奥什艾德 厄奥什乌 厄奥什乌克阿_恩 厄_奥格安 厄尔克 厄尔克艾德 厄尔克阿_厄德 厄尔克阿_恩 厄_尔厄姆奥_恩 厄_尔恩恩阿什 厄尔恩阿_恩 厄特厄尔斯克_尔 厄奥_格安 厄奥_格阿恩阿_恩 弗阿克赫特恩阿 弗艾尔克赫厄利阿什 弗阿利阿姆安 弗阿尔安恩阿_恩 弗艾_尔布 弗耶尔格赫乌斯
+			弗厄克赫特恩阿什 弗厄德阿什 弗耶尔克赫阿尔 弗厄德厄尔姆伊德 弗埃尔格伊尔 弗厄尔伊克 弗厄尔-弗乌格艾利 弗厄尔阿德阿什 弗厄尔德奥姆恩阿什 弗厄尔格阿尔 弗厄尔格乌斯 弗亚克赫恩厄 弗亚恩克赫乌_ 弗因德布阿尔 弗伊恩格厄恩 弗伊恩格乌伊恩 弗因恩 弗因恩阿克阿_恩 弗因恩布阿尔 弗因布阿尔 弗因恩布阿尔 弗因布阿尔
+			弗因恩克赫乌_ 弗因恩尔阿格 弗因恩斯恩厄克赫特厄 弗因特安 弗艾特赫布厄尔特阿什 弗艾斯厄姆 弗艾斯厄姆阿_恩 弗艾特赫格乌斯 弗艾特赫尔伊_ 弗安恩 弗安恩阿克阿_恩 弗安恩克赫阿德 弗安恩阿_恩 弗奥格阿尔特阿什 弗奥尔阿克赫特阿什 弗奥尔安恩阿_恩 弗奥尔布阿斯阿什 弗奥斯阿德 弗奥斯乌德
+			弗瓦克阿尔特阿 弗乌布特赫阿德 弗韦尔厄克赫特阿什 弗乌尔斯乌 弗阿_厄尔克阿尔 弗阿_厄尔克赫阿德 弗阿_厄尔克赫乌_ 弗阿_厄尔德奥布乌尔 弗阿_厄尔格乌斯 弗阿_厄尔阿_恩 弗阿_厄尔布 弗伊_阿克赫恩厄 弗伊_阿德克赫乌_ 弗伊_恩格因 弗伊_恩斯恩厄克赫特阿 弗奥_克阿尔特阿 格阿布阿_恩 格阿尔阿尔特 格阿尔布伊斯 格伊利阿-伊_奥斯阿 格伊利阿-布伊_格特
+			格伊利阿-克奥尔韦姆 格伊利阿-克奥姆格阿_因 格伊利阿-克伊_斯 格伊利阿-恩阿-恩阿_厄姆 格伊利阿-普阿_特阿伊克 格伊利阿-尔瓦德 格艾斯尤克 格阿什乌 格乌_恩-伊阿伊尔恩 格奥弗艾德 格奥尔姆阿克阿_恩 格奥尔姆格乌斯 格奥尔姆阿_恩 格乌阿伊尔 格阿_厄斯阿_恩
+			格阿_厄斯伊_恩 格奥_斯阿克赫特 亚克奥布 亚尔尔艾斯 伊尔德乌尔布 伊姆克赫阿德 因德厄克赫特阿什 约斯厄弗 伊_奥姆赫阿尔 尔阿布艾德 尔阿克赫特恩厄 尔阿克赫特恩阿_恩 尔阿克赫特恩_恩 尔艾德克恩恩 尔艾吉恩恩 尔艾德伊_恩 尔艾斯尔_恩 尔恩恩阿_恩 尔厄特赫尔奥布乌尔 尔亚姆
+			尔伊布厄尔 尔奥克赫尔安恩 尔奥伊恩格斯厄什 尔奥恩阿_恩 尔奥尔克阿_恩 尔乌格 尔乌格艾德 尔乌格阿_厄德 尔阿_厄格艾尔 尔奥_什_恩 尔奥_什伊_恩 尔奥_厄格韦尔 姆阿克布厄斯阿德 姆韦尔格安 姆阿_厄尔斯恩厄克赫特艾 姆阿克-尔艾斯尔 姆安什伊_恩 姆阿伊恩厄 姆安什阿_恩 姆阿尔特安 姆乌尔厄斯阿什 姆阿特赫格阿姆安 姆阿特乌德阿_恩 姆因什阿_恩 姆奥-什奥恩阿 姆奥-尔瓦 姆奥_厄恩阿什
+			姆奥尔安德 姆奥尔安恩 姆乌格奥_恩 姆韦尔克赫厄尔特阿什 姆韦尔厄克阿_恩 姆韦尔厄德阿什 姆韦尔格尤斯 姆乌尔克赫阿德 姆乌尔克赫乌_ 姆阿_厄尔-安弗艾德 姆阿_厄尔-布厄斯艾尔 姆阿_厄尔-布伊_格特 姆阿_厄尔-克安 姆阿_厄尔-克亚恩阿_因 姆阿_厄尔-克亚尔阿_因 姆阿_厄尔-克奥尔韦姆 姆阿_厄尔-克奥尔格伊斯
+			姆阿_厄尔-德乌布赫 姆阿_厄尔-德乌_因 姆阿_厄尔-弗奥斯阿尔特艾格 姆阿_厄尔-弗阿_布艾利 姆阿_厄尔-伊_奥斯阿 姆阿_厄尔-姆阿_厄德奥_克 姆阿_厄尔-姆阿尔特安 姆阿_厄尔-姆奥_尔德阿 姆阿_厄尔-姆韦尔 姆阿_厄尔-姆伊_什伊_尔 姆阿_厄尔-普厄特艾尔 姆阿_厄尔-普阿_特阿伊克 姆阿_厄尔-尔瓦恩艾德 姆阿_厄尔-斯厄克赫恩艾利
+			姆阿_厄尔-特奥_尔艾 姆阿_厄尔阿_恩 姆阿_厄恩阿什 姆阿_斯艾尔 姆乌_阿德阿_恩 恩阿德阿尔克赫乌 恩安恩伊德 恩阿特弗尔厄什 恩阿特弗尔艾什 恩阿特斯尔乌阿伊格 恩厄克赫特安 恩亚尔尔格乌斯 恩亚利阿_恩 恩瓦德乌 奥德阿_恩 奥_厄恩格乌斯 奥_厄恩乌克阿_恩 奥伊斯_恩 奥伊斯伊_恩 奥尔克阿_恩 奥_尔克赫奥布阿尔
+			奥恩克赫乌_ 奥尔特赫阿恩阿什 奥斯阿尔 普阿_特阿伊克 普厄特艾尔 普伊尔伊布 普奥_尔 普奥伊恩斯亚斯 尔厄克赫特阿布阿 尔亚克阿_恩 尔亚格韦尔 尔奥布阿尔特阿什 尔奥格阿利阿什 尔奥格厄利阿什 尔瓦赫 尔乌阿伊德伊_ 尔瓦尔克克 尔乌姆安恩
+			尔阿_斯阿什 尔伊_格阿_恩 尔伊_阿_恩 尔奥_德阿_恩 尔奥_恩克赫乌_ 尔奥_恩阿_恩 尔乌_阿德阿克阿_恩 尔乌_阿德阿_恩 斯安德阿尔 斯安德尔阿_恩 斯厄利阿_恩 斯奥尔艾格 斯_阿格赫德赫阿 斯_阿弗阿 斯_阿姆阿斯 斯耶_恩 斯厄克赫恩阿斯阿什 斯厄尔布阿什 斯恩什阿_恩 斯厄奥阿_恩 斯伊恩阿什
+			斯约特赫尔乌_恩 斯_布伊_恩 斯厄吉乌斯 斯奥格安 斯奥姆赫艾尔尔 斯韦布恩 斯阿_厄尔布尔厄斯阿什 斯阿_尔阿_恩 斯_伊格伊_恩 斯_特恩阿 斯_特恩厄 特阿德赫格 特艾特赫尔厄什 特阿尔奥尔克 特阿尔奥尔克阿_恩 特厄姆恩_恩 特伊格厄尔恩阿什 特伊格厄尔恩阿_恩
+			特伊普艾特 特奥姆阿尔特阿什 特奥姆阿_斯 特奥尔克克阿_恩 特恩什阿德 特厄恩格乌斯 特厄斯阿什 特瓦斯阿尔阿_恩 特韦尔耶恩 特阿_尔阿_恩 特奥_尔阿 特乌_阿斯阿尔 瓦尔格阿尔格 瓦尔安 瓦尔特阿尔 乌_阿姆恩阿什阿_恩 瓦尔格阿尔 瓦尔格阿尔阿什 瓦尔格乌斯
+			韦利亚姆 乌尔特阿_恩
+			厄利约特
+		}
+		
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿利伊 安德拉丝特 
+			克阿姆厄恩阿厄 
+			德奥尔克阿斯
+			厄布伊斯 厄尔厄斯耶 耶尔伊斯艾
+			弗莱梅斯 
+			格伊尔伊夫赫安 
+			赫厄尔亚 赫阿利伊斯厄尔 
+			姆艾尔伊恩 
+			什艾恩阿
+			乌克阿姆 
+			夫伊夫亚尔 
+		}
+		2 = { #Filler names from the vanilla Gaelic namelist
+			阿布阿什 阿_厄德阿姆艾尔 阿弗弗尔阿伊克 艾_布因恩 艾布伊尔伊_恩 艾尔耶恩 阿_伊恩厄 安尔艾斯 安尔厄特阿 阿尔奥_克 布阿尔尔德乌布 布恩-尔艾格恩 布恩-姆伊_德 布恩-姆乌姆安 布恩-乌尔阿德 布伊格伊特  布_-弗阿_伊尔 布_布因恩 克阿克赫特 克艾利厄什-弗赫因恩_因
+			克安恩厄什 克艾斯_恩 克艾特伊尔伊_恩 克艾_恩特伊格厄尔恩 克艾_尔厄什 克阿斯阿_恩 克阿特伊_奥恩阿 克厄利阿什 克亚尔 克恩厄斯 克奥布艾斯 克奥布弗尔艾斯 克奥恩克赫恩恩 克奥恩德阿_尔 克伊_恩奥_什 克伊_斯伊恩阿 克乌姆安
+			德埃尔德尔 德厄尔-布弗奥尔格艾利 德厄尔布阿_伊尔 德厄尔布奥尔格艾利 德厄尔-伊尔埃 德厄尔-尔乌格德阿什 德亚恩艾姆 德奥尔耶恩德 德乌布-德伊尔 德乌布-厄斯阿 德乌布-尔厄姆恩阿 德乌布克赫奥布艾格 德乌布格伊利阿 德乌_因斯厄什 德乌_恩尔艾斯 厄克赫尔阿德 厄_伊布赫尔耶恩
+			埃尔约恩奥尔阿 埃特赫恩 厄尔尔布尔伊_格 厄姆厄尔 厄_特艾_恩 厄_瓦 厄格伊恩伊阿 弗艾_尔恩恩 弗厄德厄尔姆 弗因恩耶克赫特 弗因恩格瓦尔阿 弗安恩 弗奥尔布弗尔艾斯 弗伊_恩 格阿尔布 格奥尔姆韦尔 格厄尔格_伊斯 格厄尔奥_克 尼阿特赫恩阿德 格奥尔姆弗尔艾斯
+			格奥尔姆尔艾斯 格阿_因恩 伊姆阿格 伊_特 克阿尔恩 克阿特 尔安恩 尔阿斯艾尔弗伊_奥恩阿 尔阿斯伊尔 尔厄尔布恩 尔厄尔特赫安 尔伊_格阿什 尔乌克亚 姆阿尔特赫阿 姆奥德阿 姆瓦德赫恩艾特 姆韦尔恩恩 姆韦尔格厄尔 姆韦尔恩 姆阿_厄尔-姆伊德
+			姆阿_厄尔-姆韦尔 姆阿_伊尔 姆阿_伊尔耶德 姆阿_伊尔格尔厄德 姆奥_尔 姆奥_尔-姆乌姆安 恩阿_尔布弗尔艾斯 恩瓦尔阿 奥_尔尔艾斯 奥_尔恩阿特 尔奥_伊斯 斯阿德布 斯阿姆特赫安恩 斯阿_斯阿什 斯_布德安恩 斯厄尔布尔艾斯 斯厄奥恩艾德 斯伊恩厄什 斯约布阿_恩
+			斯伊斯韦尔 斯阿_伊_恩 斯奥尔克赫阿 斯乌阿伊布斯厄什 斯阿_厄尔尔艾斯 斯_特阿什 斯伊_特赫姆艾斯 特艾尔厄弗赫尔艾斯 特艾尔尔特尤 特厄姆艾尔 特瓦特赫弗尔艾斯 特奥_姆恩阿特 瓦利阿什 瓦斯阿尔 乌_恩阿
+		}
+		
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_hengist_retinue" coat_of_arms = "mc_hengist_retinue" }
+		{ name = "mercenary_company_wakes_guard" coat_of_arms = "mc_wakes_guard" }
+		{ name = "mercenary_company_horsas_band" coat_of_arms = "mc_horsas_band" }
+	}
+}

@@ -1,0 +1,10 @@
+﻿l_simp_chinese:
+ avvar_history_loc:0 "于远古 -1815 年自[CULTURE.GetName]分出，定居霜背山脉。"
+ clayne_history_loc:0 "源于定居费罗登低地的[CULTURE.GetName]部落。"
+ edgehaller_history_loc:0 "由盘踞埃奇霍尔据点的[CULTURE.GetName]与[GetGlobalVariable('clayne_culture_var').Culture.GetName]混融而生。"
+ chasind_history_loc:0 "于远古 -1415 年自[CULTURE.GetName]分出，定居科卡里荒野。"
+ brecilian_history_loc:0 "于远古 -1385 年逃入布雷西利安森林的[CULTURE.GetName]后裔。"
+ alamarri_history_loc:0 "最早的人类部落之一，也是首批定居于塞达斯东南部的人类。"
+ dalish_settled_history_loc:0 "曾与[andraste|E]并肩作战的[elves|E]；于远古 -165 年获赐达尔之地定居。"
+ jaderian_history_loc:0 "远古 -3 年受[GetGlobalVariable('orlesian_culture_var').Culture.GetName]影响的[CULTURE.GetName]后裔。"
+ wake_history_loc:0 "汇聚四方[GetGeographicalRegion('sea_waking_sea').GetName]自由冒险者的熔炉。"

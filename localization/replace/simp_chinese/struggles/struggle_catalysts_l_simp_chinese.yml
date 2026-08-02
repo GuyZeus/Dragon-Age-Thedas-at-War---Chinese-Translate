@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ catalyst_usurp_title_fp2_desc:1 "篡夺 [title|E]，其为 $e_ferelden$ 之 [de_jure|E] 的一部分"
+ catalyst_gain_claim_on_title_fp2_desc:1 "在 $e_ferelden$ 的 [de_jure|E] 之下，于 [title|E] 取得 [claim|E]"

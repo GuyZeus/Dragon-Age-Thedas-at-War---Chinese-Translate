@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ magic_lifestyle_xp_gain_add:0 "魔法[lifestyle|E]经验获取"
+ magic_lifestyle_xp_gain_mult:0 "$magic_lifestyle_xp_gain_add$"
+ monthly_magic_lifestyle_xp_gain_add:0 "$monthly_magic_lifestyle_xp_gain_mult$"
+ monthly_magic_lifestyle_xp_gain_mult:0 "每月[dataw_magic|E] [lifestyle|E]经验"

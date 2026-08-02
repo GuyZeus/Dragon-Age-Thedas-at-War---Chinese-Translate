@@ -1,0 +1,2430 @@
+### CIRIANE ###
+name_list_ciriane = {
+
+	cadet_dynasty_names = {
+		"dynn_Lexosarn"
+		"dynn_Eneas"		
+		"dynn_Ogrosarno"
+		"dynn_Matsego"
+		"dynn_Viduros"
+		"dynn_Bronu"
+		"dynn_Corugwich"
+		"dynn_Anedhwich"
+		"dynn_Cethiroth"
+		"dynn_Cladhbrath"
+		"dynn_Animclech"
+		"dynn_Suaduvine"
+		"dynn_Atikovine"
+		"dynn_Orgetessa"
+		"dynn_Dubnos"
+		"dynn_Adiantuvine"
+		"dynn_Gallitanos"
+		"dynn_Toutonas"
+		"dynn_Lunovitas"
+		"dynn_Tenovine"
+		"dynn_Maraissos"
+		"dynn_Aculessia"
+		"dynn_Bugiotis"
+		"dynn_Argyossa"
+		"dynn_Akrossa"
+		"dynn_Bennavine"
+		"dynn_Betuavine"
+		"dynn_Latossa"
+		"dynn_Boudivine"
+		"dynn_Camuloix"
+		"dynn_Carmonos"
+		"dynn_Lubivine"
+		"dynn_Maroluros"
+		"dynn_Catodamos"
+		"dynn_Caratavecos"
+		"dynn_Brogivine"
+		"dynn_Bilionos"
+		"dynn_Blandaua"
+		"dynn_Belloseverix"
+		"dynn_Ariovine"
+		"dynn_Yanturix"
+		"dynn_Leuconacos"
+		"dynn_Lenogenos"
+		"dynn_Maguteccia"
+		"dynn_Samotanos"
+		"dynn_Tenotocca"
+		"dynn_Uindevic"
+		"dynn_Urosovac"
+		"dynn_Segorix"
+		"dynn_Oclonessa"
+		"dynn_Manuvine"
+		"dynn_Salaric"
+		"dynn_Acubona"
+		"dynn_Lenogaisos"
+		"dynn_Atebenna"
+		"dynn_Cerdovine"
+		"dynn_Dagorix"
+		"dynn_Damossa"
+		"dynn_Garomaros"
+		"dynn_Lenorix"
+		"dynn_Lukotorix"
+        "dynn_Ardan"
+		"dynn_Credne"
+		"dynn_Etain"
+		"dynn_Fintan"
+		"dynn_Pwyll"
+		"dynn_Sirona"
+		"dynn_Taliesin"
+		"dynn_Valarien"
+		"dynn_Vedius"
+		"dynn_Yseult"
+		"dynn_Vignes"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Varghestions"
+	}
+
+	dynasty_names = {
+		"dynn_Lexosarn"
+		"dynn_Ogrosarno"
+		"dynn_Matsego"
+		"dynn_Viduros"
+		"dynn_Eneas"		
+		"dynn_Bronu"
+		"dynn_Corugwich"
+		"dynn_Anedhwich"
+		"dynn_Cethiroth"
+		"dynn_Cladhbrath"
+		"dynn_Animclech"
+		"dynn_Suaduvine"
+		"dynn_Atikovine"
+		"dynn_Orgetessa"
+		"dynn_Dubnos"
+		"dynn_Adiantuvine"
+		"dynn_Gallitanos"
+		"dynn_Toutonas"
+		"dynn_Lunovitas"
+		"dynn_Tenovine"
+		"dynn_Maraissos"
+		"dynn_Aculessia"
+		"dynn_Bugiotis"
+		"dynn_Argyossa"
+		"dynn_Akrossa"
+		"dynn_Bennavine"
+		"dynn_Betuavine"
+		"dynn_Latossa"
+		"dynn_Boudivine"
+		"dynn_Camuloix"
+		"dynn_Carmonos"
+		"dynn_Lubivine"
+		"dynn_Maroluros"
+		"dynn_Catodamos"
+		"dynn_Caratavecos"
+		"dynn_Brogivine"
+		"dynn_Bilionos"
+		"dynn_Blandaua"
+		"dynn_Belloseverix"
+		"dynn_Ariovine"
+		"dynn_Yanturix"
+		"dynn_Leuconacos"
+		"dynn_Lenogenos"
+		"dynn_Maguteccia"
+		"dynn_Samotanos"
+		"dynn_Tenotocca"
+		"dynn_Uindevic"
+		"dynn_Urosovac"
+		"dynn_Segorix"
+		"dynn_Oclonessa"
+		"dynn_Manuvine"
+		"dynn_Salaric"
+		"dynn_Acubona"
+		"dynn_Lenogaisos"
+		"dynn_Atebenna"
+		"dynn_Cerdovine"
+		"dynn_Dagorix"
+		"dynn_Damossa"
+		"dynn_Garomaros"
+		"dynn_Lenorix"
+		"dynn_Lukotorix"
+		"dynn_Ardan"
+		"dynn_Credne"
+		"dynn_Etain"
+		"dynn_Fintan"
+		"dynn_Pwyll"
+		"dynn_Sirona"
+		"dynn_Taliesin"
+		"dynn_Valarien"
+		"dynn_Vedius"
+		"dynn_Yseult"
+        "dynn_Vignes"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Varghestions"
+	}
+
+	male_names = {
+		3 = { #Canon names
+			布厄尔恩阿尔 布厄尔特尔阿姆 布厄尔特尔安德 克阿尔尔 姆阿尔特因 尔奥布厄尔特 尔奥尔安德 尔乌 沃伊尔布厄尔特
+		}
+		1 = { #Non Canon names (frankish)
+			阿布阿赫伊尔 阿布阿姆 阿德阿尔布阿尔德 阿德阿尔布厄尔特 阿德阿尔格阿尔伊 阿德阿尔格尔伊姆 厄格伊德尤斯 阿格厄尔伊克 阿格伊尔布厄尔特 阿格尤尔弗 艾尔布厄尔特 阿尔布尔伊克 阿尔德厄德阿姆恩
+			安德伊克阿 安斯奥夫阿尔德 阿尔克阿姆阿尔德 阿尔厄格伊斯厄尔 阿尔恩厄格伊斯厄尔 阿尔恩乌尔弗 阿斯阿尔伊克 阿斯厄尔伊克 奥德奥夫阿尔德 奥斯厄格伊斯厄尔 奥特布厄尔特 奥特格阿尔伊 奥特格厄尔伊
+			阿夫尔厄姆阿尔 布阿德厄格伊斯厄尔 布阿尔德韦恩 布阿尔恩阿尔 布厄尔阿尔德 布厄尔恩阿尔 布厄尔恩厄尔伊 布厄尔奥 布厄尔奥尔德 布厄尔特赫厄弗耶德 布厄尔特尔因 布厄尔特尔阿姆
+			布厄尔特尔安德 布乌尔克赫阿尔 克阿尔尔奥姆安 克厄斯因 什阿尔阿尔伊克 什阿尔伊布厄尔特 什伊尔德厄布厄尔特 什伊尔德厄尔伊克 什伊尔普厄尔伊克
+			克赫尔奥德奥姆厄尔 克赫尔奥斯阿尔 克赫尔阿姆恩厄斯因德 克奥德约 克奥德伊翁 克奥夫伊斯 克耶特 德阿格阿尔伊克 德阿格奥布厄尔特 德奥格奥 厄布厄尔乌尔弗 厄布厄格伊斯厄尔 厄恩格伊尔布厄尔特
+			厄尔伊克 厄夫厄尔阿尔 弗阿尔奥阿尔 弗阿尔奥伊恩 弗厄尔厄姆温德 弗厄尔奥阿尔 弗奥尔奥厄恩 弗奥布厄尔特 弗奥特阿尔伊 弗奥斯阿尔 弗奥斯阿尔伊 弗奥特尔阿伊克 弗乌尔克阿尔伊 弗乌尔克尔阿德
+			格阿尔特厄尔伊 格阿尔阿尔伊克 格阿尔伊夫阿尔德 格奥克厄尔姆 格奥德乌尔弗 格奥吉奥伊恩 格奥斯布厄尔特 格奥斯布奥尔德 格奥特姆阿尔 格奥兹布厄尔特 格厄德阿尔布厄尔特 格厄德阿尔克阿 格厄恩奥布奥德 格厄尔布厄尔特
+			格厄尔阿尔 格厄尔奥尔德 格伊斯阿尔伊 格伊斯厄夫厄尔特 格奥克厄尔姆 格奥德阿尔布厄尔特 格奥德奥姆阿尔 格奥兹赫厄尔姆 格伊姆阿尔德 格瓦德乌尔弗 格瓦尔特阿尔伊 格瓦尔特厄尔 格韦恩奥尔 格韦利阿布厄尔特 格韦特阿尔 格温德奥布阿德
+			格温斯阿尔 格温特阿姆 赫阿尔德厄姆阿尔 赫阿尔特姆乌特 赫伊尔德厄布阿尔德 赫伊尔德厄布奥尔德 赫伊尔德厄格奥德 赫伊尔德厄夫奥尔德 赫伊尔德奥伊恩 赫乌克布厄尔特 赫乌格布厄尔特 伊姆恩阿什阿尔 伊恩格阿尔布厄尔特
+			伊恩格奥姆厄尔 克阿尔尔 尔阿姆厄尔特 尔安特布厄尔特 尔厄德阿斯 尔奥斯阿尔 姆阿尼阿什阿尔 姆阿尼厄尔伊克 姆安阿尔 姆阿利奥布奥德厄斯 姆阿尔阿什阿尔 姆阿尔克奥姆厄尔
+			姆阿尔厄利 姆阿尔特因 姆奥尔伊弗伊 姆厄格因赫阿尔 姆厄尔奥格艾斯 姆厄尔奥夫厄什 姆温德厄尔伊克 恩耶布厄尔温格 奥布厄尔伊克 奥德厄尔尔伊克 奥德奥尔尔伊克 奥特布厄尔特 奥特格厄尔伊 奥特克厄尔 普厄普因 弗阿尔阿姆奥恩德
+			普伊普因 尔阿德乌尔弗 尔阿格阿姆阿尔德 尔阿格厄恩阿 尔阿格恩阿尔 尔阿格伊恩阿尔伊 尔阿尼阿什阿尔 尔阿尼阿尔德 尔阿尼奥 尔艾姆奥尔德 尔阿伊恩阿尔德 尔阿姆恩乌尔弗 尔阿斯阿尔
+			尔艾恩奥尔德 尔厄格伊恩阿尔伊 尔伊克克赫阿尔 尔伊尼奥姆厄尔 尔奥尔安德 尔奥布厄尔特 尔奥特布厄尔特 斯厄格奥伊恩 斯厄格韦恩 斯伊克布阿尔德 斯伊什阿尔 斯伊克安德 斯伊克阿尔 斯伊克厄夫奥尔德
+			斯伊格厄布阿尔德 斯伊格厄布厄尔特 斯伊格厄尔伊克 斯伊格伊斯温德 斯伊格奥布厄尔特 斯伊恩奥普 斯温恩厄格伊斯伊尔 斯温恩奥 特安克阿德 特安克厄德 特阿斯伊尔奥 特厄奥特布厄尔特 特厄特布厄尔特 特厄特布阿尔德 特厄特布厄尔特
+			斯厄奥德厄尔伊克 斯厄奥尔伊克 斯厄德厄布阿尔德 斯厄德厄姆厄尔厄斯 斯厄德厄尔伊克 斯厄德奥尔德 斯厄特布阿尔德 特乌特格奥德 夫韦特阿尔 夫乌尔弗阿尔伊 夫乌尔弗尔阿姆恩 夫乌尔夫阿尔伊
+			沃阿尔特格奥德 沃厄尔因布厄尔特 沃伊尔布厄尔特 沃伊利伊什阿尔 沃奥尔弗阿尔伊
+		}
+	}
+
+	female_names = {
+		3 = { #Canon names
+			阿尔耶 布奥恩阿 克阿斯阿恩阿 吉厄什阿夫伊斯 奥尔厄斯阿 
+		}
+		1 = { #Non Canon names (frankish)
+			阿德阿尔格阿尔德伊斯 阿德阿利因德阿 阿德阿尔特尔乌德 阿德阿尔韦尔德伊斯 阿德厄尔艾德伊斯 艾尔斯恩德阿 阿尔布奥弗厄德阿 阿尔布尔阿德阿 阿尔德阿 阿尔德厄格奥恩德 阿尔伊布厄尔特阿 阿尔伊特乌德伊斯 安斯厄格乌德伊斯 安斯厄格温德伊斯
+			安斯乌德 阿尔斯因德伊斯 奥德奥弗厄德阿 奥德奥夫厄尔阿 奥斯厄布厄尔特阿 奥斯厄什伊尔德 布阿尔特赫伊尔德 布厄格阿 布厄尔厄特乌德 布厄尔恩厄格伊尔德伊斯 布厄尔特厄恩伊尔德伊斯 布厄尔特赫厄弗厄德 布厄尔特赫厄弗耶德
+			布厄尔特赫厄格温德 布厄尔特赫伊尔德伊斯 布厄尔特伊利阿 布厄尔特尔阿德阿 布阿德奥夫伊尔德伊斯 布温赫伊尔德 布乌尔格温德奥弗阿尔阿 克厄尔斯阿 克厄尔斯奥夫伊尔德伊斯 克厄斯阿尔亚 克赫尔奥德奥斯因德 克赫尔奥特赫斯因德阿 克奥特伊尔德 克耶德阿
+			德阿格厄恩阿 厄尔德厄斯恩德伊斯 厄尔姆厄恩格阿尔德伊斯 厄尔姆厄恩格伊尔德伊斯 厄尔姆恩斯因德伊斯 厄斯阿德约尔阿 弗艾尔厄布阿 弗阿尔厄格伊尔德伊斯 弗阿斯阿德阿 弗阿姆厄尔特阿 弗厄德厄格温德 弗奥尔艾克阿 弗奥特布厄尔格阿
+			弗奥特尔伊尔德伊斯 弗奥特尔伊恩阿 格阿尔斯沃因斯 格奥德伊尔德伊斯 格奥特尔因德伊斯 格厄恩奥夫厄弗阿 格厄尔斯夫因德阿 格厄尔特尔乌德 格伊斯厄尔阿 格奥德厄斯因德 格奥伊斯因斯 格奥特布厄尔格阿 格温德阿德阿 赫阿尔德厄尔乌德伊斯
+			赫阿尔伊尔德伊斯 赫伊尔德厄格阿尔德 赫伊尔德厄格阿尔德伊斯 赫伊尔德厄斯恩德伊斯 赫伊尔特尔乌德 伊利厄格阿尔德伊斯 伊恩格伊特乌德 伊恩格奥赫伊尔德伊斯 伊恩格乌恩德 伊特阿 尔安德伊恩阿 尔安斯厄什伊尔德 尔安茨伊德阿 尔厄布阿斯 尔厄布奥夫厄尔阿
+			尔厄特布厄尔格阿 尔厄特格阿尔德伊斯 尔尤特格阿尔德 姆阿德厄尔格阿尔德 姆阿尼阿特乌德 姆阿尔克阿特乌德 姆阿尔克奥夫厄弗阿 姆阿尔特伊恩格阿 姆奥恩厄格温德 姆奥尔布厄尔格阿 尔阿德厄格温德 尔伊克特尔乌德 尔伊格温斯
+			尔奥斯阿姆温德 尔奥斯艾德 尔奥特乌德 尔沃斯伊尔德 尔乌斯伊克乌尔阿 斯阿德阿尔布厄尔格阿 斯伊克厄赫伊尔德伊斯 斯伊格阿尔斯伊斯 斯厄奥德厄尔因德阿 斯厄奥德厄尔阿德阿 乌尔特尔奥格奥斯阿 夫乌尔德尔厄特阿德阿 沃阿尔特尔乌德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+}
+name_list_nevenais = {
+
+	cadet_dynasty_names = {
+		"dynn_Achab"
+		"dynn_Baleinelle"
+		"dynn_Eneas"		
+		"dynn_Blanrorqual"
+		"dynn_BorElan"
+		{ "dynnp_du" "dynn_BEluga" }
+		"dynn_Graissbarque"
+		"dynn_Granfanon"
+		"dynn_Lancedunette"
+		"dynn_Montpasseurs"
+		"dynn_Morainiers"
+        "dynn_Vignes"
+		"dynn_Maysonet"
+		"dynn_Rigondeau"
+		"dynn_Salvat"
+		"dynn_Viray"
+		"dynn_Vendrell"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	dynasty_names = {
+		"dynn_Achab"
+		"dynn_Eneas"		
+		"dynn_Baleinelle"
+		"dynn_Blanrorqual"
+		"dynn_BorElan"
+		{ "dynnp_du" "dynn_BEluga" }
+		"dynn_Graissbarque"
+		"dynn_Granfanon"
+		"dynn_Lancedunette"
+		"dynn_Montpasseurs"
+		"dynn_Morainiers"
+		"dynn_Vignes"
+		"dynn_Maysonet"
+		"dynn_Rigondeau"
+		"dynn_Salvat"
+		"dynn_Viray"
+		"dynn_Vendrell"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	male_names = {
+		3 = { #Canon names
+			布厄尔恩阿尔 布厄尔特尔阿姆 布厄尔特尔安德 克阿尔尔 姆阿尔特因 尔奥布厄尔特 尔奥尔安德 尔乌 沃伊尔布厄尔特
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿布阿赫伊尔 阿布阿姆 阿德阿尔布阿尔德 阿德阿尔布厄尔特 阿德阿尔格阿尔伊 阿德阿尔格尔伊姆 厄格伊德尤斯 阿格厄尔伊克 阿格伊尔布厄尔特 阿格尤尔弗 艾尔布厄尔特 阿尔布尔伊克 阿尔德厄德阿姆恩
+			安德伊克阿 安斯奥夫阿尔德 阿尔克阿姆阿尔德 阿尔厄格伊斯厄尔 阿尔恩厄格伊斯厄尔 阿尔恩乌尔弗 阿斯阿尔伊克 奥德奥夫阿尔德 奥斯厄格伊斯厄尔 奥特布厄尔特 奥特格阿尔伊 奥特格厄尔伊
+			阿夫尔厄姆阿尔 布阿德厄格伊斯厄尔 布阿尔德韦恩 布阿尔恩阿尔 布厄尔阿尔德 布厄尔恩阿尔 布厄尔恩厄尔伊 布厄尔奥 布厄尔奥尔德 布厄尔特赫厄弗耶德 布厄尔特尔因 布厄尔特尔阿姆
+			布厄尔特尔安德 布乌尔克赫阿尔 克阿尔尔奥姆安 克厄斯因 什阿尔阿尔伊克 什阿尔伊布厄尔特 什伊尔德厄布厄尔特 什伊尔德厄尔伊克 什伊尔普厄尔伊克
+			克赫尔奥德奥姆厄尔 克赫尔奥斯阿尔 克赫尔阿姆恩厄斯因德 克奥德约 克奥德伊翁 克奥夫伊斯 克耶特 德阿格阿尔伊克 德阿格奥布厄尔特 德奥格奥 厄布厄尔乌尔弗 厄布厄格伊斯厄尔 厄恩格伊尔布厄尔特
+			厄尔伊克 厄夫厄尔阿尔 弗阿尔奥阿尔 弗阿尔奥伊恩 弗厄尔厄姆温德 弗厄尔奥阿尔 弗奥尔奥厄恩 弗奥布厄尔特 弗奥特阿尔伊 弗奥斯阿尔 弗奥斯阿尔伊 弗奥特尔阿伊克 弗乌尔克阿尔伊 弗乌尔克尔阿德
+			格阿尔特厄尔伊 格阿尔阿尔伊克 格阿尔伊夫阿尔德 格奥克厄尔姆 格奥德乌尔弗 格奥吉奥伊恩 格奥斯布厄尔特 格奥斯布奥尔德 格奥特姆阿尔 格奥兹布厄尔特 格厄德阿尔布厄尔特 格厄德阿尔克阿 格厄恩奥布奥德 格厄尔布厄尔特
+			格厄尔阿尔 格厄尔奥尔德 格伊斯阿尔伊 格伊斯厄夫厄尔特 格奥克厄尔姆 格奥德阿尔布厄尔特 格奥德奥姆阿尔 格奥兹赫厄尔姆 格伊姆阿尔德 格瓦德乌尔弗 格瓦尔特阿尔伊 格瓦尔特厄尔 格韦恩奥尔 格韦利阿布厄尔特 格韦特阿尔 格温德奥布阿德
+			格温斯阿尔 格温特阿姆 赫阿尔德厄姆阿尔 赫阿尔特姆乌特 赫伊尔德厄布阿尔德 赫伊尔德厄布奥尔德 赫伊尔德厄格奥德 赫伊尔德厄夫奥尔德 赫伊尔德奥伊恩 赫乌克布厄尔特 赫乌格布厄尔特 伊姆恩阿什阿尔 伊恩格阿尔布厄尔特
+			伊恩格奥姆厄尔 克阿尔尔 尔阿姆厄尔特 尔安特布厄尔特 尔厄德阿斯 尔奥斯阿尔 姆阿尼阿什阿尔 姆阿尼厄尔伊克 姆安阿尔 姆阿利奥布奥德厄斯 姆阿尔阿什阿尔 姆阿尔克奥姆厄尔
+			姆阿尔厄利 姆阿尔特因 姆奥尔伊弗伊 姆厄格因赫阿尔 姆厄尔奥格艾斯 姆厄尔奥夫厄什 姆温德厄尔伊克 恩耶布厄尔温格 奥德厄尔尔伊克 奥德奥尔尔伊克 奥特布厄尔特 奥特格厄尔伊 奥特克厄尔 普厄普因 弗阿尔阿姆奥恩德
+			普伊普因 尔阿德乌尔弗 尔阿格阿姆阿尔德 尔阿格厄恩阿 尔阿格恩阿尔 尔阿格伊恩阿尔伊 尔阿尼阿什阿尔 尔阿尼阿尔德 尔阿尼奥 尔艾姆奥尔德 尔阿伊恩阿尔德 尔阿姆恩乌尔弗 尔阿斯阿尔
+			尔艾恩奥尔德 尔厄格伊恩阿尔伊 尔伊克克赫阿尔 尔伊尼奥姆厄尔 尔奥尔安德 尔奥布厄尔特 尔奥特布厄尔特 斯厄格奥伊恩 斯厄格韦恩 斯伊克布阿尔德 斯伊什阿尔 斯伊克安德 斯伊克阿尔 斯伊克厄夫奥尔德
+			斯伊格厄布阿尔德 斯伊格厄布厄尔特 斯伊格厄尔伊克 斯伊格伊斯温德 斯伊格奥布厄尔特 斯伊恩奥普 斯温恩厄格伊斯伊尔 斯温恩奥 特安克阿德 特安克厄德 特阿斯伊尔奥 特厄奥特布厄尔特 特厄特布厄尔特 特厄特布阿尔德 特厄特布厄尔特
+			斯厄奥德厄尔伊克 斯厄奥尔伊克 斯厄德厄布阿尔德 斯厄德厄姆厄尔厄斯 斯厄德厄尔伊克 斯厄德奥尔德 斯厄特布阿尔德 特乌特格奥德 夫韦特阿尔 夫乌尔弗阿尔伊 夫乌尔弗尔阿姆恩 夫乌尔夫阿尔伊
+			沃阿尔特格奥德 沃厄尔因布厄尔特 沃伊尔布厄尔特 沃伊利伊什阿尔 沃奥尔弗阿尔伊
+		}
+	}
+
+	female_names = {
+		3 = { #Canon names
+			阿尔耶 布奥恩阿 克阿斯阿恩阿 吉厄什阿夫伊斯 奥尔厄斯阿 
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿德阿尔格阿尔德伊斯 阿德阿利因德阿 阿德阿尔特尔乌德 阿德阿尔韦尔德伊斯 阿德厄尔艾德伊斯 艾尔斯恩德阿 阿尔布奥弗厄德阿 阿尔布尔阿德阿 阿尔德阿 阿尔德厄格奥恩德 阿尔伊布厄尔特阿 阿尔伊特乌德伊斯 安斯厄格乌德伊斯 安斯厄格温德伊斯
+			安斯乌德 阿尔斯因德伊斯 奥德奥弗厄德阿 奥德奥夫厄尔阿 奥斯厄布厄尔特阿 奥斯厄什伊尔德 布阿尔特赫伊尔德 布厄格阿 布厄尔厄特乌德 布厄尔恩厄格伊尔德伊斯 布厄尔特厄恩伊尔德伊斯 布厄尔特赫厄弗厄德 布厄尔特赫厄弗耶德
+			布厄尔特赫厄格温德 布厄尔特赫伊尔德伊斯 布厄尔特伊利阿 布厄尔特尔阿德阿 布阿德奥夫伊尔德伊斯 布温赫伊尔德 布乌尔格温德奥弗阿尔阿 克厄尔斯阿 克厄尔斯奥夫伊尔德伊斯 克厄斯阿尔亚 克赫尔奥德奥斯因德 克赫尔奥特赫斯因德阿 克奥特伊尔德 克耶德阿
+			德阿格厄恩阿 厄尔德厄斯恩德伊斯 厄尔姆厄恩格阿尔德伊斯 厄尔姆厄恩格伊尔德伊斯 厄尔姆恩斯因德伊斯 厄斯阿德约尔阿 弗艾尔厄布阿 弗阿尔厄格伊尔德伊斯 弗阿斯阿德阿 弗阿姆厄尔特阿 弗厄德厄格温德 弗奥尔艾克阿 弗奥特布厄尔格阿
+			弗奥特尔伊尔德伊斯 弗奥特尔伊恩阿 格阿尔斯沃因斯 格奥德伊尔德伊斯 格奥特尔因德伊斯 格厄恩奥夫厄弗阿 格厄尔斯夫因德阿 格厄尔特尔乌德 格伊斯厄尔阿 格奥德厄斯因德 格奥伊斯因斯 格奥特布厄尔格阿 格温德阿德阿 赫阿尔德厄尔乌德伊斯
+			赫阿尔伊尔德伊斯 赫伊尔德厄格阿尔德 赫伊尔德厄格阿尔德伊斯 赫伊尔德厄斯恩德伊斯 赫伊尔特尔乌德 伊利厄格阿尔德伊斯 伊恩格伊特乌德 伊恩格奥赫伊尔德伊斯 伊恩格乌恩德 伊特阿 尔安德伊恩阿 尔安斯厄什伊尔德 尔安茨伊德阿 尔厄布阿斯 尔厄布奥夫厄尔阿
+			尔厄特布厄尔格阿 尔厄特格阿尔德伊斯 尔尤特格阿尔德 姆阿德厄尔格阿尔德 姆阿尼阿特乌德 姆阿尔克阿特乌德 姆阿尔克奥夫厄弗阿 姆阿尔特伊恩格阿 姆奥恩厄格温德 姆奥尔布厄尔格阿 尔阿德厄格温德 尔伊克特尔乌德 尔伊格温斯
+			尔奥斯阿姆温德 尔奥斯艾德 尔奥特乌德 尔沃斯伊尔德 尔乌斯伊克乌尔阿 斯阿德阿尔布厄尔格阿 斯伊克厄赫伊尔德伊斯 斯伊格阿尔斯伊斯 斯厄奥德厄尔因德阿 斯厄奥德厄尔阿德阿 乌尔特尔奥格奥斯阿 夫乌尔德尔厄特阿德阿 沃阿尔特尔乌德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+}
+name_list_mareschois = {
+
+	cadet_dynasty_names = {
+		"dynn_AlcEdine"
+		"dynn_Bellemare"
+		"dynn_Bleufagne"
+		"dynn_Dauvernois"
+		"dynn_Dumilpertuis"
+		"dynn_Eneas"		
+		"dynn_Herbelais"
+		"dynn_Lamusaraigne"
+		"dynn_LegElinotte"
+		"dynn_Marrois"
+		"dynn_Vieillefoy"
+		"dynn_Follorou"
+		"dynn_Gourant"
+		{ "dynnp_le" "dynn_Corre" }
+		{ "dynnp_le" "dynn_Guennec" }
+		"dynn_MEheut"
+		"dynn_Vignes"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	dynasty_names = {
+		"dynn_AlcEdine"
+		"dynn_Bellemare"
+		"dynn_Bleufagne"
+		"dynn_Dauvernois"
+		"dynn_Eneas"		
+		"dynn_Dumilpertuis"
+		"dynn_Herbelais"
+		"dynn_Lamusaraigne"
+		"dynn_LegElinotte"
+		"dynn_Marrois"
+		"dynn_Vieillefoy"
+		"dynn_Follorou"
+		"dynn_Gourant"
+		{ "dynnp_le" "dynn_Corre" }
+		{ "dynnp_le" "dynn_Guennec" }
+		"dynn_MEheut"
+		"dynn_Vignes"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	male_names = {
+		3 = { #Canon names
+			布厄尔恩阿尔 布厄尔特尔阿姆 布厄尔特尔安德 克阿尔尔 姆阿尔特因 尔奥布厄尔特 尔奥尔安德 尔乌 沃伊尔布厄尔特
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿布阿赫伊尔 阿布阿姆 阿德阿尔布阿尔德 阿德阿尔布厄尔特 阿德阿尔格阿尔伊 阿德阿尔格尔伊姆 厄格伊德尤斯 阿格厄尔伊克 阿格伊尔布厄尔特 阿格尤尔弗 艾尔布厄尔特 阿尔布尔伊克 阿尔德厄德阿姆恩
+			安德伊克阿 安斯奥夫阿尔德 阿尔克阿姆阿尔德 阿尔厄格伊斯厄尔 阿尔恩厄格伊斯厄尔 阿尔恩乌尔弗 阿斯阿尔伊克 奥德奥夫阿尔德 奥斯厄格伊斯厄尔 奥特布厄尔特 奥特格阿尔伊 奥特格厄尔伊
+			阿夫尔厄姆阿尔 布阿德厄格伊斯厄尔 布阿尔德韦恩 布阿尔恩阿尔 布厄尔阿尔德 布厄尔恩阿尔 布厄尔恩厄尔伊 布厄尔奥 布厄尔奥尔德 布厄尔特赫厄弗耶德 布厄尔特尔因 布厄尔特尔阿姆
+			布厄尔特尔安德 布乌尔克赫阿尔 克阿尔尔奥姆安 克厄斯因 什阿尔阿尔伊克 什阿尔伊布厄尔特 什伊尔德厄布厄尔特 什伊尔德厄尔伊克 什伊尔普厄尔伊克
+			克赫尔奥德奥姆厄尔 克赫尔奥斯阿尔 克赫尔阿姆恩厄斯因德 克奥德约 克奥德伊翁 克奥夫伊斯 克耶特 德阿格阿尔伊克 德阿格奥布厄尔特 德奥格奥 厄布厄尔乌尔弗 厄布厄格伊斯厄尔 厄恩格伊尔布厄尔特
+			厄尔伊克 厄夫厄尔阿尔 弗阿尔奥阿尔 弗阿尔奥伊恩 弗厄尔厄姆温德 弗厄尔奥阿尔 弗奥尔奥厄恩 弗奥布厄尔特 弗奥特阿尔伊 弗奥斯阿尔 弗奥斯阿尔伊 弗奥特尔阿伊克 弗乌尔克阿尔伊 弗乌尔克尔阿德
+			格阿尔特厄尔伊 格阿尔阿尔伊克 格阿尔伊夫阿尔德 格奥克厄尔姆 格奥德乌尔弗 格奥吉奥伊恩 格奥斯布厄尔特 格奥斯布奥尔德 格奥特姆阿尔 格奥兹布厄尔特 格厄德阿尔布厄尔特 格厄德阿尔克阿 格厄恩奥布奥德 格厄尔布厄尔特
+			格厄尔阿尔 格厄尔奥尔德 格伊斯阿尔伊 格伊斯厄夫厄尔特 格奥克厄尔姆 格奥德阿尔布厄尔特 格奥德奥姆阿尔 格奥兹赫厄尔姆 格伊姆阿尔德 格瓦德乌尔弗 格瓦尔特阿尔伊 格瓦尔特厄尔 格韦恩奥尔 格韦利阿布厄尔特 格韦特阿尔 格温德奥布阿德
+			格温斯阿尔 格温特阿姆 赫阿尔德厄姆阿尔 赫阿尔特姆乌特 赫伊尔德厄布阿尔德 赫伊尔德厄布奥尔德 赫伊尔德厄格奥德 赫伊尔德厄夫奥尔德 赫伊尔德奥伊恩 赫乌克布厄尔特 赫乌格布厄尔特 伊姆恩阿什阿尔 伊恩格阿尔布厄尔特
+			伊恩格奥姆厄尔 克阿尔尔 尔阿姆厄尔特 尔安特布厄尔特 尔厄德阿斯 尔奥斯阿尔 姆阿尼阿什阿尔 姆阿尼厄尔伊克 姆安阿尔 姆阿利奥布奥德厄斯 姆阿尔阿什阿尔 姆阿尔克奥姆厄尔
+			姆阿尔厄利 姆阿尔特因 姆奥尔伊弗伊 姆厄格因赫阿尔 姆厄尔奥格艾斯 姆厄尔奥夫厄什 姆温德厄尔伊克 恩耶布厄尔温格 奥德厄尔尔伊克 奥德奥尔尔伊克 奥特布厄尔特 奥特格厄尔伊 奥特克厄尔 普厄普因 弗阿尔阿姆奥恩德
+			普伊普因 尔阿德乌尔弗 尔阿格阿姆阿尔德 尔阿格厄恩阿 尔阿格恩阿尔 尔阿格伊恩阿尔伊 尔阿尼阿什阿尔 尔阿尼阿尔德 尔阿尼奥 尔艾姆奥尔德 尔阿伊恩阿尔德 尔阿姆恩乌尔弗 尔阿斯阿尔
+			尔艾恩奥尔德 尔厄格伊恩阿尔伊 尔伊克克赫阿尔 尔伊尼奥姆厄尔 尔奥尔安德 尔奥布厄尔特 尔奥特布厄尔特 斯厄格奥伊恩 斯厄格韦恩 斯伊克布阿尔德 斯伊什阿尔 斯伊克安德 斯伊克阿尔 斯伊克厄夫奥尔德
+			斯伊格厄布阿尔德 斯伊格厄布厄尔特 斯伊格厄尔伊克 斯伊格伊斯温德 斯伊格奥布厄尔特 斯伊恩奥普 斯温恩厄格伊斯伊尔 斯温恩奥 特安克阿德 特安克厄德 特阿斯伊尔奥 特厄奥特布厄尔特 特厄特布厄尔特 特厄特布阿尔德 特厄特布厄尔特
+			斯厄奥德厄尔伊克 斯厄奥尔伊克 斯厄德厄布阿尔德 斯厄德厄姆厄尔厄斯 斯厄德厄尔伊克 斯厄德奥尔德 斯厄特布阿尔德 特乌特格奥德 夫韦特阿尔 夫乌尔弗阿尔伊 夫乌尔弗尔阿姆恩 夫乌尔夫阿尔伊
+			沃阿尔特格奥德 沃厄尔因布厄尔特 沃伊尔布厄尔特 沃伊利伊什阿尔 沃奥尔弗阿尔伊
+		}
+	}
+
+	female_names = {
+		3 = { #Canon names
+			阿尔耶 布奥恩阿 克阿斯阿恩阿 吉厄什阿夫伊斯 奥尔厄斯阿 
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿德阿尔格阿尔德伊斯 阿德阿利因德阿 阿德阿尔特尔乌德 阿德阿尔韦尔德伊斯 阿德厄尔艾德伊斯 艾尔斯恩德阿 阿尔布奥弗厄德阿 阿尔布尔阿德阿 阿尔德阿 阿尔德厄格奥恩德 阿尔伊布厄尔特阿 阿尔伊特乌德伊斯 安斯厄格乌德伊斯 安斯厄格温德伊斯
+			安斯乌德 阿尔斯因德伊斯 奥德奥弗厄德阿 奥德奥夫厄尔阿 奥斯厄布厄尔特阿 奥斯厄什伊尔德 布阿尔特赫伊尔德 布厄格阿 布厄尔厄特乌德 布厄尔恩厄格伊尔德伊斯 布厄尔特厄恩伊尔德伊斯 布厄尔特赫厄弗厄德 布厄尔特赫厄弗耶德
+			布厄尔特赫厄格温德 布厄尔特赫伊尔德伊斯 布厄尔特伊利阿 布厄尔特尔阿德阿 布阿德奥夫伊尔德伊斯 布温赫伊尔德 布乌尔格温德奥弗阿尔阿 克厄尔斯阿 克厄尔斯奥夫伊尔德伊斯 克厄斯阿尔亚 克赫尔奥德奥斯因德 克赫尔奥特赫斯因德阿 克奥特伊尔德 克耶德阿
+			德阿格厄恩阿 厄尔德厄斯恩德伊斯 厄尔姆厄恩格阿尔德伊斯 厄尔姆厄恩格伊尔德伊斯 厄尔姆恩斯因德伊斯 厄斯阿德约尔阿 弗艾尔厄布阿 弗阿尔厄格伊尔德伊斯 弗阿斯阿德阿 弗阿姆厄尔特阿 弗厄德厄格温德 弗奥尔艾克阿 弗奥特布厄尔格阿
+			弗奥特尔伊尔德伊斯 弗奥特尔伊恩阿 格阿尔斯沃因斯 格奥德伊尔德伊斯 格奥特尔因德伊斯 格厄恩奥夫厄弗阿 格厄尔斯夫因德阿 格厄尔特尔乌德 格伊斯厄尔阿 格奥德厄斯因德 格奥伊斯因斯 格奥特布厄尔格阿 格温德阿德阿 赫阿尔德厄尔乌德伊斯
+			赫阿尔伊尔德伊斯 赫伊尔德厄格阿尔德 赫伊尔德厄格阿尔德伊斯 赫伊尔德厄斯恩德伊斯 赫伊尔特尔乌德 伊利厄格阿尔德伊斯 伊恩格伊特乌德 伊恩格奥赫伊尔德伊斯 伊恩格乌恩德 伊特阿 尔安德伊恩阿 尔安斯厄什伊尔德 尔安茨伊德阿 尔厄布阿斯 尔厄布奥夫厄尔阿
+			尔厄特布厄尔格阿 尔厄特格阿尔德伊斯 尔尤特格阿尔德 姆阿德厄尔格阿尔德 姆阿尼阿特乌德 姆阿尔克阿特乌德 姆阿尔克奥夫厄弗阿 姆阿尔特伊恩格阿 姆奥恩厄格温德 姆奥尔布厄尔格阿 尔阿德厄格温德 尔伊克特尔乌德 尔伊格温斯
+			尔奥斯阿姆温德 尔奥斯艾德 尔奥特乌德 尔沃斯伊尔德 尔乌斯伊克乌尔阿 斯阿德阿尔布厄尔格阿 斯伊克厄赫伊尔德伊斯 斯伊格阿尔斯伊斯 斯厄奥德厄尔因德阿 斯厄奥德厄尔阿德阿 乌尔特尔奥格奥斯阿 夫乌尔德尔厄特阿德阿 沃阿尔特尔乌德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+}
+name_list_hauterin = {
+
+	cadet_dynasty_names = {
+		"dynn_TerCemon"
+		"dynn_Eneas"		
+		"dynn_Testerot"
+		"dynn_DuvalCel"
+		"dynn_Cumbignon"
+		"dynn_Valiyet"
+		"dynn_Muntague"
+		"dynn_Muntaigne"
+		"dynn_Reddurot"
+		"dynn_Bonismel"
+		"dynn_Redutre"
+		"dynn_Pinundou"
+		"dynn_Haltescien"
+		"dynn_Elecon"
+		"dynn_Elurmendot"
+		"dynn_Bilerot"
+		"dynn_Mendignon"
+		"dynn_Sneacheg"
+		"dynn_Summelier"
+		"dynn_Beinncon"
+		"dynn_Menezien"
+		"dynn_Traonedon"
+		"dynn_Barruon"
+		"dynn_Caradou"
+		"dynn_Colmarches"
+		"dynn_Madecon"
+		"dynn_Menydhon"
+		"dynn_Murdulyon"
+		"dynn_Belmontagnard"
+		"dynn_Terregogne"
+		"dynn_Duplateau"
+		"dynn_Karregou"
+		"dynn_Lacadeg"
+		"dynn_Loyalance"
+		"dynn_Louvaillant"
+		"dynn_Aigleton"
+		"dynn_Foroldat"
+		"dynn_ChEvrion"
+		"dynn_Vignes"
+		"dynn_Allain"
+		"dynn_Cadoret"
+		"dynn_Duin"
+		"dynn_Noirot"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+		"dynn_Monjilyet"
+		"dynn_Remoilliet"
+        "dynn_Roseval"
+		"dynn_Surelet"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	dynasty_names = {
+		"dynn_TerCemon"
+		"dynn_Testerot"
+		"dynn_DuvalCel"
+		"dynn_Cumbignon"
+		"dynn_Valiyet"
+		"dynn_Eneas"		
+		"dynn_Muntague"
+		"dynn_Muntaigne"
+		"dynn_Reddurot"
+		"dynn_Bonismel"
+		"dynn_Redutre"
+		"dynn_Pinundou"
+		"dynn_Haltescien"
+		"dynn_Elecon"
+		"dynn_Elurmendot"
+		"dynn_Bilerot"
+		"dynn_Mendignon"
+		"dynn_Sneacheg"
+		"dynn_Summelier"
+		"dynn_Beinncon"
+		"dynn_Menezien"
+		"dynn_Traonedon"
+		"dynn_Barruon"
+		"dynn_Caradou"
+		"dynn_Colmarches"
+		"dynn_Madecon"
+		"dynn_Menydhon"
+		"dynn_Murdulyon"
+		"dynn_Belmontagnard"
+		"dynn_Terregogne"
+		"dynn_Duplateau"
+		"dynn_Karregou"
+		"dynn_Lacadeg"
+		"dynn_Loyalance"
+		"dynn_Louvaillant"
+		"dynn_Aigleton"
+		"dynn_Foroldat"
+		"dynn_ChEvrion"
+        "dynn_Vignes"
+		"dynn_Allain"
+		"dynn_Cadoret"
+		"dynn_Duin"
+		"dynn_Noirot"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+		"dynn_Monjilyet"
+		"dynn_Remoilliet"
+        "dynn_Roseval"
+		"dynn_Surelet"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	male_names = {
+		3 = { #Canon names
+			布厄尔恩阿尔 布厄尔特尔阿姆 布厄尔特尔安德 克阿尔尔 姆阿尔特因 尔奥布厄尔特 尔奥尔安德 尔乌 沃伊尔布厄尔特
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿布阿赫伊尔 阿布阿姆 阿德阿尔布阿尔德 阿德阿尔布厄尔特 阿德阿尔格阿尔伊 阿德阿尔格尔伊姆 厄格伊德尤斯 阿格厄尔伊克 阿格伊尔布厄尔特 阿格尤尔弗 艾尔布厄尔特 阿尔布尔伊克 阿尔德厄德阿姆恩
+			安德伊克阿 安斯奥夫阿尔德 阿尔克阿姆阿尔德 阿尔厄格伊斯厄尔 阿尔恩厄格伊斯厄尔 阿尔恩乌尔弗 阿斯阿尔伊克 奥德奥夫阿尔德 奥斯厄格伊斯厄尔 奥特布厄尔特 奥特格阿尔伊 奥特格厄尔伊
+			阿夫尔厄姆阿尔 布阿德厄格伊斯厄尔 布阿尔德韦恩 布阿尔恩阿尔 布厄尔阿尔德 布厄尔恩阿尔 布厄尔恩厄尔伊 布厄尔奥 布厄尔奥尔德 布厄尔特赫厄弗耶德 布厄尔特尔因 布厄尔特尔阿姆
+			布厄尔特尔安德 布乌尔克赫阿尔 克阿尔尔奥姆安 克厄斯因 什阿尔阿尔伊克 什阿尔伊布厄尔特 什伊尔德厄布厄尔特 什伊尔德厄尔伊克 什伊尔普厄尔伊克
+			克赫尔奥德奥姆厄尔 克赫尔奥斯阿尔 克赫尔阿姆恩厄斯因德 克奥德约 克奥德伊翁 克奥夫伊斯 克耶特 德阿格阿尔伊克 德阿格奥布厄尔特 德奥格奥 厄布厄尔乌尔弗 厄布厄格伊斯厄尔 厄恩格伊尔布厄尔特
+			厄尔伊克 厄夫厄尔阿尔 弗阿尔奥阿尔 弗阿尔奥伊恩 弗厄尔厄姆温德 弗厄尔奥阿尔 弗奥尔奥厄恩 弗奥布厄尔特 弗奥特阿尔伊 弗奥斯阿尔 弗奥斯阿尔伊 弗奥特尔阿伊克 弗乌尔克阿尔伊 弗乌尔克尔阿德
+			格阿尔特厄尔伊 格阿尔阿尔伊克 格阿尔伊夫阿尔德 格奥克厄尔姆 格奥德乌尔弗 格奥吉奥伊恩 格奥斯布厄尔特 格奥斯布奥尔德 格奥特姆阿尔 格奥兹布厄尔特 格厄德阿尔布厄尔特 格厄德阿尔克阿 格厄恩奥布奥德 格厄尔布厄尔特
+			格厄尔阿尔 格厄尔奥尔德 格伊斯阿尔伊 格伊斯厄夫厄尔特 格奥克厄尔姆 格奥德阿尔布厄尔特 格奥德奥姆阿尔 格奥兹赫厄尔姆 格伊姆阿尔德 格瓦德乌尔弗 格瓦尔特阿尔伊 格瓦尔特厄尔 格韦恩奥尔 格韦利阿布厄尔特 格韦特阿尔 格温德奥布阿德
+			格温斯阿尔 格温特阿姆 赫阿尔德厄姆阿尔 赫阿尔特姆乌特 赫伊尔德厄布阿尔德 赫伊尔德厄布奥尔德 赫伊尔德厄格奥德 赫伊尔德厄夫奥尔德 赫伊尔德奥伊恩 赫乌克布厄尔特 赫乌格布厄尔特 伊姆恩阿什阿尔 伊恩格阿尔布厄尔特
+			伊恩格奥姆厄尔 克阿尔尔 尔阿姆厄尔特 尔安特布厄尔特 尔厄德阿斯 尔奥斯阿尔 姆阿尼阿什阿尔 姆阿尼厄尔伊克 姆安阿尔 姆阿利奥布奥德厄斯 姆阿尔阿什阿尔 姆阿尔克奥姆厄尔
+			姆阿尔厄利 姆阿尔特因 姆奥尔伊弗伊 姆厄格因赫阿尔 姆厄尔奥格艾斯 姆厄尔奥夫厄什 姆温德厄尔伊克 恩耶布厄尔温格 奥德厄尔尔伊克 奥德奥尔尔伊克 奥特布厄尔特 奥特格厄尔伊 奥特克厄尔 普厄普因 弗阿尔阿姆奥恩德
+			普伊普因 尔阿德乌尔弗 尔阿格阿姆阿尔德 尔阿格厄恩阿 尔阿格恩阿尔 尔阿格伊恩阿尔伊 尔阿尼阿什阿尔 尔阿尼阿尔德 尔阿尼奥 尔艾姆奥尔德 尔阿伊恩阿尔德 尔阿姆恩乌尔弗 尔阿斯阿尔
+			尔艾恩奥尔德 尔厄格伊恩阿尔伊 尔伊克克赫阿尔 尔伊尼奥姆厄尔 尔奥尔安德 尔奥布厄尔特 尔奥特布厄尔特 斯厄格奥伊恩 斯厄格韦恩 斯伊克布阿尔德 斯伊什阿尔 斯伊克安德 斯伊克阿尔 斯伊克厄夫奥尔德
+			斯伊格厄布阿尔德 斯伊格厄布厄尔特 斯伊格厄尔伊克 斯伊格伊斯温德 斯伊格奥布厄尔特 斯伊恩奥普 斯温恩厄格伊斯伊尔 斯温恩奥 特安克阿德 特安克厄德 特阿斯伊尔奥 特厄奥特布厄尔特 特厄特布厄尔特 特厄特布阿尔德 特厄特布厄尔特
+			斯厄奥德厄尔伊克 斯厄奥尔伊克 斯厄德厄布阿尔德 斯厄德厄姆厄尔厄斯 斯厄德厄尔伊克 斯厄德奥尔德 斯厄特布阿尔德 特乌特格奥德 夫韦特阿尔 夫乌尔弗阿尔伊 夫乌尔弗尔阿姆恩 夫乌尔夫阿尔伊
+			沃阿尔特格奥德 沃厄尔因布厄尔特 沃伊尔布厄尔特 沃伊利伊什阿尔 沃奥尔弗阿尔伊
+		}
+	}
+
+	female_names = {
+		3 = { #Canon names
+			阿尔耶 布奥恩阿 克阿斯阿恩阿 吉厄什阿夫伊斯 奥尔厄斯阿 
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿德阿尔格阿尔德伊斯 阿德阿利因德阿 阿德阿尔特尔乌德 阿德阿尔韦尔德伊斯 阿德厄尔艾德伊斯 艾尔斯恩德阿 阿尔布奥弗厄德阿 阿尔布尔阿德阿 阿尔德阿 阿尔德厄格奥恩德 阿尔伊布厄尔特阿 阿尔伊特乌德伊斯 安斯厄格乌德伊斯 安斯厄格温德伊斯
+			安斯乌德 阿尔斯因德伊斯 奥德奥弗厄德阿 奥德奥夫厄尔阿 奥斯厄布厄尔特阿 奥斯厄什伊尔德 布阿尔特赫伊尔德 布厄格阿 布厄尔厄特乌德 布厄尔恩厄格伊尔德伊斯 布厄尔特厄恩伊尔德伊斯 布厄尔特赫厄弗厄德 布厄尔特赫厄弗耶德
+			布厄尔特赫厄格温德 布厄尔特赫伊尔德伊斯 布厄尔特伊利阿 布厄尔特尔阿德阿 布阿德奥夫伊尔德伊斯 布温赫伊尔德 布乌尔格温德奥弗阿尔阿 克厄尔斯阿 克厄尔斯奥夫伊尔德伊斯 克厄斯阿尔亚 克赫尔奥德奥斯因德 克赫尔奥特赫斯因德阿 克奥特伊尔德 克耶德阿
+			德阿格厄恩阿 厄尔德厄斯恩德伊斯 厄尔姆厄恩格阿尔德伊斯 厄尔姆厄恩格伊尔德伊斯 厄尔姆恩斯因德伊斯 厄斯阿德约尔阿 弗艾尔厄布阿 弗阿尔厄格伊尔德伊斯 弗阿斯阿德阿 弗阿姆厄尔特阿 弗厄德厄格温德 弗奥尔艾克阿 弗奥特布厄尔格阿
+			弗奥特尔伊尔德伊斯 弗奥特尔伊恩阿 格阿尔斯沃因斯 格奥德伊尔德伊斯 格奥特尔因德伊斯 格厄恩奥夫厄弗阿 格厄尔斯夫因德阿 格厄尔特尔乌德 格伊斯厄尔阿 格奥德厄斯因德 格奥伊斯因斯 格奥特布厄尔格阿 格温德阿德阿 赫阿尔德厄尔乌德伊斯
+			赫阿尔伊尔德伊斯 赫伊尔德厄格阿尔德 赫伊尔德厄格阿尔德伊斯 赫伊尔德厄斯恩德伊斯 赫伊尔特尔乌德 伊利厄格阿尔德伊斯 伊恩格伊特乌德 伊恩格奥赫伊尔德伊斯 伊恩格乌恩德 伊特阿 尔安德伊恩阿 尔安斯厄什伊尔德 尔安茨伊德阿 尔厄布阿斯 尔厄布奥夫厄尔阿
+			尔厄特布厄尔格阿 尔厄特格阿尔德伊斯 尔尤特格阿尔德 姆阿德厄尔格阿尔德 姆阿尼阿特乌德 姆阿尔克阿特乌德 姆阿尔克奥夫厄弗阿 姆阿尔特伊恩格阿 姆奥恩厄格温德 姆奥尔布厄尔格阿 尔阿德厄格温德 尔伊克特尔乌德 尔伊格温斯
+			尔奥斯阿姆温德 尔奥斯艾德 尔奥特乌德 尔沃斯伊尔德 尔乌斯伊克乌尔阿 斯阿德阿尔布厄尔格阿 斯伊克厄赫伊尔德伊斯 斯伊格阿尔斯伊斯 斯厄奥德厄尔因德阿 斯厄奥德厄尔阿德阿 乌尔特尔奥格奥斯阿 夫乌尔德尔厄特阿德阿 沃阿尔特尔乌德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+}
+
+### ORLESIAN ###
+name_list_orlesian = {
+
+	cadet_dynasty_names = {
+		"dynn_Azoulet"
+		"dynn_Belal"
+		"dynn_Eneas"		
+		"dynn_Chavel"
+		"dynn_Gautron"
+		"dynn_Mellerin"
+		"dynn_Pallier"
+		"dynn_Richomme"
+		"dynn_Trillaud"
+		"dynn_Vedel"
+		"dynn_Tourdegogne"
+		{ "dynnp_de" "dynn_Taurillion" }
+		{ "dynnp_de" "dynn_Tussel" }
+		{ "dynnp_de" "dynn_Ballois" }
+		{ "dynnp_de" "dynn_Jolibran" }
+		{ "dynnp_de" "dynn_Landeceau" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_de" "dynn_Verbois" }
+		{ "dynnp_de" "dynn_Lovignasse" }
+		{ "dynnp_de" "dynn_Bobal" }
+		{ "dynnp_de" "dynn_Pintade" }
+		{ "dynnp_de" "dynn_Sableverre" }
+		{ "dynnp_de" "dynn_Mupuis" }
+		{ "dynnp_de" "dynn_Sanriveau" }
+		{ "dynnp_d_" "dynn_Airent" }
+		{ "dynnp_de" "dynn_MouilleguE" }
+		{ "dynnp_de" "dynn_Secarlot" }
+		{ "dynnp_d_" "dynn_Austremont" }
+		{ "dynnp_de" "dynn_Blanciel" }
+		{ "dynnp_du" "dynn_Soleil" }
+		"dynn_Vaublanc"
+		"dynn_Monvert"
+		"dynn_Bouclierre"
+		"dynn_Delaleon"
+		"dynn_AmElanchier"
+		"dynn_Blanjonquil"
+		"dynn_Boiblanc"
+		"dynn_Bomasque"
+		"dynn_Chanbinelle"
+		"dynn_Cirselyons"
+		"dynn_Collinerelle"
+		"dynn_Coquinelle"
+		"dynn_Gurneleau"
+		"dynn_Hallatine"
+		"dynn_Jolinoix"
+		"dynn_CobEe"
+		"dynn_Saugelette"
+		"dynn_Lamoriflette"
+		"dynn_Lazurette"
+		"dynn_Luzullion"
+		"dynn_Mortescille"
+		"dynn_Myrtillerais"
+		"dynn_Ramelette"
+		"dynn_SolchEvre"
+		"dynn_Spiranthine"
+		"dynn_Sveltsouris"
+		"dynn_Telanchouve"
+		"dynn_TrEflereau"
+		"dynn_Vedairlyon"
+		"dynn_Veoirghest"
+		"dynn_Verdelyon"
+		"dynn_Vipernelle"
+		"dynn_Voldelance"
+		"dynn_Wyvernelle"
+		"dynn_ElodEe"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	dynasty_names = {
+		"dynn_Azoulet"
+		"dynn_Belal"
+		"dynn_Chavel"
+		"dynn_Eneas"		
+		"dynn_Gautron"
+		"dynn_Mellerin"
+		"dynn_Pallier"
+		"dynn_Richomme"
+		"dynn_Trillaud"
+		"dynn_Vedel"
+		"dynn_Tourdegogne"
+		{ "dynnp_de" "dynn_Taurillion" }
+		{ "dynnp_de" "dynn_Tussel" }
+		{ "dynnp_de" "dynn_Ballois" }
+		{ "dynnp_de" "dynn_Jolibran" }
+		{ "dynnp_de" "dynn_Landeceau" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_de" "dynn_Verbois" }
+		{ "dynnp_de" "dynn_Lovignasse" }
+		{ "dynnp_de" "dynn_Bobal" }
+		{ "dynnp_de" "dynn_Pintade" }
+		{ "dynnp_de" "dynn_Sableverre" }
+		{ "dynnp_de" "dynn_Mupuis" }
+		{ "dynnp_de" "dynn_Sanriveau" }
+		{ "dynnp_d_" "dynn_Airent" }
+		{ "dynnp_de" "dynn_MouilleguE" }
+		{ "dynnp_de" "dynn_Secarlot" }
+		{ "dynnp_d_" "dynn_Austremont" }
+		{ "dynnp_de" "dynn_Blanciel" }
+		{ "dynnp_du" "dynn_Soleil" }
+		"dynn_Vaublanc"
+		"dynn_Monvert"
+		"dynn_Bouclierre"
+		"dynn_Delaleon"
+		"dynn_AmElanchier"
+		"dynn_Blanjonquil"
+		"dynn_Boiblanc"
+		"dynn_Bomasque"
+		"dynn_Chanbinelle"
+		"dynn_Cirselyons"
+		"dynn_Collinerelle"
+		"dynn_Coquinelle"
+		"dynn_Gurneleau"
+		"dynn_Hallatine"
+		"dynn_Jolinoix"
+		"dynn_CobEe"
+		"dynn_Saugelette"
+		"dynn_Lamoriflette"
+		"dynn_Lazurette"
+		"dynn_Luzullion"
+		"dynn_Mortescille"
+		"dynn_Myrtillerais"
+		"dynn_Ramelette"
+		"dynn_SolchEvre"
+		"dynn_Spiranthine"
+		"dynn_Sveltsouris"
+		"dynn_Telanchouve"
+		"dynn_TrEflereau"
+		"dynn_Vedairlyon"
+		"dynn_Veoirghest"
+		"dynn_Verdelyon"
+		"dynn_Vipernelle"
+		"dynn_Voldelance"
+		"dynn_Wyvernelle"
+		"dynn_ElodEe"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	male_names = {
+		5 = { #"fancy names" - canon		(dukes and up names from canon)
+			克奥尔德伊利乌斯 克阿夫耶 阿尔普赫奥恩斯 弗艾安 克伊尔伊尔 厄特耶讷 尔厄夫伊耶 
+			吉乌德伊克厄尔 弗奥尔伊安 加斯帕尔 克奥尔恩特伊恩厄 尔耶恩德尔 尔厄奥普奥尔德 格阿特耶恩 
+			尔艾恩奥德 阿尔沃安德 伊斯伊德奥尔 伊夫翁 斯厄弗安 普奥斯厄尔 尔厄姆阿什 布阿斯耶恩
+			尔奥尔恩特 格厄尔姆安 斯厄奥德奥尔 斯厄弗安 阿尔夫因 夫阿尔埃尔
+		}
+		5 = { #Other Canon names
+			阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔布伊翁 阿尔弗奥恩斯 阿尔特 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 奥格乌斯 阿夫厄尔伊 
+			布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔阿尔 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+			克厄德伊克 什安克 什安克厄尔 什安特阿尔 什伊尔德厄布厄尔特 
+			德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+			厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆厄尔尤斯 厄姆伊尔 厄斯厄尔阿尔 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+			弗厄尔伊克 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗乌尔布厄尔特
+			格阿斯阿尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格伊斯安 格伊尔布厄尔特 格伊尔乌 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+			赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格
+			伊尼阿克 
+			吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌尔耶恩 吉乌斯耶恩
+			克阿尔奥尔伊斯 克伊恩安 克伊斯奥弗 
+			尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔耶恩 尔阿兹阿尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+			姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯阿什 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+			恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+			普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 
+			尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌德阿尔特 
+			斯厄夫厄尔因  
+			特安恩厄尔 特阿斯乌斯 特厄姆阿恩厄 特奥伊尔乌斯 
+			乌姆厄尔特 乌尔布安
+			夫耶尔 夫因克恩特 
+			沃厄尔恩厄尔 沃伊尔尔夫安  
+			伊阿尔伊斯 伊夫厄斯
+		}
+		1 = { #modcanon
+			阿什伊耶 阿德耶恩 阿尔安 安德 安特奥伊恩 阿尔姆安德 阿尔恩厄尔 阿尔恩奥尔特
+			布恩吉阿姆因 布厄尔特尔安德
+			什阿尔翁 什阿尔尔厄斯 什阿尔尔奥特
+			德乌尔安
+			厄尔伊奥特 厄特耶讷 厄尔伊克 厄夫尔阿尔
+			格厄奥尔格厄斯
+			赫厄尔布厄尔特 赫韦特 赫乌格韦斯
+			吉阿斯厄尔 吉奥斯厄特
+			尔乌克耶恩
+			姆阿尔克 姆阿尔克 姆阿尔特因 姆奥尔伊克 姆奥尔阿克
+			普厄普因 普厄尔克伊夫阿尔
+			尔阿格恩阿尔 尔伊克阿尔 尔奥德伊克 尔奥格耶 尔奥尔安德 尔奥尔因 尔乌布奥德
+			斯伊姆翁
+			斯厄奥德厄尔伊克 斯耶尔伊 斯奥姆阿斯
+			沃伊利亚姆
+			伊姆厄尔厄特
+		}
+	}
+	female_names = {
+		5 = { #Canon names
+			阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 阿姆厄斯伊斯 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+			阿夫厄尔伊恩厄 
+			布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+			克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿姆伊耶 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+			克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥尔因恩 克奥斯因恩 克奥斯奥 克乌特奥 
+			德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+			厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+			弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+			格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格伊斯埃尔 格韦恩厄夫埃尔 
+			赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+			伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+			吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+			尔阿姆阿尔 尔奥德伊恩厄 莱莉安娜 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+			姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+			姆伊克厄尔阿 姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+			恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+			奥德埃特 奥尔厄斯阿 
+			普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+			尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+			斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+			斯厄尔厄斯 
+			夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫厄尔厄恩厄 夫约尔埃特 夫乌格耶恩 
+			沃伊尔赫厄尔姆伊恩阿 
+			伊夫埃特 伊夫奥讷 
+		}
+		1 = { #modcanon
+			阿尔伊克 阿尔耶恩奥尔 阿恩格厄尔伊恩厄 安恩埃特 阿尔耶
+			克阿利耶恩 克阿尔奥尔伊恩厄 克艾尔 什阿尔尔奥特 克赫尔奥厄'
+			厄尔耶恩奥尔 厄利阿 厄尔伊兹阿布厄斯 厄尔瓦兹 厄姆伊尔亚 厄斯
+			格阿布伊埃尔
+			赫奥尔特恩斯亚
+			伊斯阿布埃尔 伊夫阿尔伊恩
+			吉耶恩 吉奥赫安恩阿 吉乌德伊斯 吉乌尔伊埃特 吉乌斯伊恩厄
+			尔伊尔亚恩 尔奥尔阿伊恩厄 尔奥乌伊斯阿 尔乌克耶讷
+			姆安特伊利阿 姆阿尔格厄尔厄特 姆阿尔格奥特 姆阿尔格韦尔伊特 姆阿尔亚 姆阿尔吉奥尔伊恩 姆伊什埃尔 姆伊什奥恩
+			恩奥厄尔
+			奥德厄尔阿 奥德厄尔埃特 奥尔尔厄斯阿
+			弗奥厄布
+			尔厄恩厄厄 尔奥斯阿尔耶 尔奥斯阿尔伊恩厄 尔奥斯阿姆温德
+			斯厄尔阿弗伊恩厄 斯奥弗亚
+			斯厄奥德奥尔阿
+			夫约尔阿
+			伊奥尔安德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 20
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 20
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = "mercenary_company_fishers_bleeders" }
+		{ name = "mercenary_company_black_dogs" }
+		{ name = "mercenary_company_company_of_the_lion" }
+	}
+}
+name_list_vandalarien = {
+
+	cadet_dynasty_names = {
+		"dynn_Abycille"
+		"dynn_Blanfennec"
+		"dynn_Eneas"		
+		"dynn_Dunelle"
+		"dynn_HyEnelle"
+		"dynn_Legurnelion"
+		"dynn_Lurkenin"
+		"dynn_Profondelle"
+		"dynn_Sablyon"
+		"dynn_SveltphEnix"
+		"dynn_Varghestelle"
+		"dynn_Amouroux"
+		"dynn_Cabrol"
+		"dynn_Fabre"
+		"dynn_Fauriel"
+		"dynn_Lafargue"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	dynasty_names = {
+		"dynn_Abycille"
+		"dynn_Blanfennec"
+		"dynn_Eneas"		
+		"dynn_Dunelle"
+		"dynn_HyEnelle"
+		"dynn_Legurnelion"
+		"dynn_Lurkenin"
+		"dynn_Profondelle"
+		"dynn_Sablyon"
+		"dynn_SveltphEnix"
+		"dynn_Varghestelle"
+		"dynn_Amouroux"
+		"dynn_Cabrol"
+		"dynn_Fabre"
+		"dynn_Fauriel"
+		"dynn_Lafargue"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	male_names = { #Canon names
+		阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔布伊翁 阿尔弗奥恩斯 阿尔普赫奥恩斯 阿尔特 阿尔夫因 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 阿尔沃安德 奥格乌斯 阿夫厄尔伊 
+	    布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布阿斯耶恩 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔阿尔 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+		克厄德伊克 什安克 什安克厄尔 什安特阿尔 什伊尔德厄布厄尔特 克奥尔恩特伊恩厄 克伊尔伊尔 
+		德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+		厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆伊尔 厄斯厄尔阿尔 厄特耶讷 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+		弗厄尔伊克 弗奥尔伊安 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗艾安 弗乌尔布厄尔特
+		格阿斯阿尔 加斯帕尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格厄尔姆安 格伊斯安 格伊尔布厄尔特 格伊尔乌 格阿特耶恩 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+		赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格 
+		伊尼阿克 伊斯伊德奥尔 
+		吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌德伊克厄尔 吉乌尔耶恩 吉乌斯耶恩
+		克阿尔奥尔伊斯 克伊恩安 克奥尔德伊利乌斯 克伊斯奥弗 
+		尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔恩特 尔奥尔耶恩 尔阿兹阿尔 尔耶恩德尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥普奥尔德 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+		姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯阿什 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+		恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+		普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 普奥斯厄尔 
+		尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆阿什 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔厄夫伊耶 尔艾恩奥德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌 尔乌德阿尔特 
+		斯厄夫厄尔因 斯厄弗安 斯厄弗安 
+		特安恩厄尔 特阿斯乌斯 斯厄奥德奥尔 特厄姆阿恩厄 特奥伊尔乌斯 
+		乌姆厄尔特 乌尔布安
+		夫阿尔埃尔 夫耶尔 夫因克恩特 
+		沃厄尔恩厄尔 沃伊尔尔夫安 
+		克阿夫耶 
+		伊阿尔伊斯 伊夫厄斯 伊夫翁
+	}
+
+	female_names = { #Canon names
+		阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 阿姆厄斯伊斯 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+		阿夫厄尔伊恩厄 
+		布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+		克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿姆伊耶 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+		克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥尔因恩 克奥斯因恩 克奥斯奥 克乌特奥 
+		德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+		厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+		弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+		格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格伊斯埃尔 格韦恩厄夫埃尔 
+		赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+		伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+		吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+		尔阿姆阿尔 尔奥德伊恩厄 莱莉安娜 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+		姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+		姆伊克厄尔阿 姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+		恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+		奥德埃特 奥尔厄斯阿 
+		普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+		尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+		斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+		斯厄尔厄斯 
+		夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫厄尔厄恩厄 夫约尔埃特 夫乌格耶恩 
+		沃伊尔赫厄尔姆伊恩阿 
+		伊夫埃特 伊夫奥讷 
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = "mercenary_company_fishers_bleeders" }
+		{ name = "mercenary_company_black_dogs" }
+		{ name = "mercenary_company_company_of_the_lion" }
+	}
+}
+name_list_borsol = {
+
+	cadet_dynasty_names = {
+		"dynn_Cavalyon"
+		"dynn_Eneas"		
+		"dynn_Steppeloy"
+		"dynn_Austreloup"
+		"dynn_Herbemer"
+		"dynn_Ladeauve"
+		"dynn_Frontenard"
+		"dynn_Plavalien"
+		"dynn_Horizelier"
+		"dynn_Chaneige"
+		"dynn_Ouestrelfine"
+		"dynn_Arceneaux"
+		"dynn_Boutin"
+		"dynn_Debois"
+		"dynn_Naquin"
+		"dynn_Sivelle"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	dynasty_names = {
+		"dynn_Cavalyon"
+		"dynn_Eneas"		
+		"dynn_Steppeloy"
+		"dynn_Austreloup"
+		"dynn_Herbemer"
+		"dynn_Ladeauve"
+		"dynn_Frontenard"
+		"dynn_Plavalien"
+		"dynn_Horizelier"
+		"dynn_Chaneige"
+		"dynn_Ouestrelfine"
+		"dynn_Arceneaux"
+		"dynn_Boutin"
+		"dynn_Debois"
+		"dynn_Naquin"
+		"dynn_Sivelle"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	male_names = { #Canon names
+		阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔布伊翁 阿尔弗奥恩斯 阿尔普赫奥恩斯 阿尔特 阿尔夫因 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 阿尔沃安德 奥格乌斯 阿夫厄尔伊 
+	    布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布阿斯耶恩 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔阿尔 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+		克厄德伊克 什安克 什安克厄尔 什安特阿尔 什伊尔德厄布厄尔特 克奥尔恩特伊恩厄 克伊尔伊尔 
+		德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+		厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆伊尔 厄斯厄尔阿尔 厄特耶讷 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+		弗厄尔伊克 弗奥尔伊安 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗艾安 弗乌尔布厄尔特
+		格阿斯阿尔 加斯帕尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格厄尔姆安 格伊斯安 格伊尔布厄尔特 格伊尔乌 格阿特耶恩 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+		赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格 
+		伊尼阿克 伊斯伊德奥尔 
+		吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌德伊克厄尔 吉乌尔耶恩 吉乌斯耶恩
+		克阿尔奥尔伊斯 克伊恩安 克奥尔德伊利乌斯 克伊斯奥弗 
+		尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔恩特 尔奥尔耶恩 尔阿兹阿尔 尔耶恩德尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥普奥尔德 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+		姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯阿什 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+		恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+		普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 普奥斯厄尔 
+		尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆阿什 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔厄夫伊耶 尔艾恩奥德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌 尔乌德阿尔特 
+		斯厄夫厄尔因 斯厄弗安 斯厄弗安 
+		特安恩厄尔 特阿斯乌斯 斯厄奥德奥尔 特厄姆阿恩厄 特奥伊尔乌斯 
+		乌姆厄尔特 乌尔布安
+		夫阿尔埃尔 夫耶尔 夫因克恩特 
+		沃厄尔恩厄尔 沃伊尔尔夫安 
+		克阿夫耶 
+		伊阿尔伊斯 伊夫厄斯 伊夫翁
+	}
+
+	female_names = { #Canon names
+		阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 阿姆厄斯伊斯 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+		阿夫厄尔伊恩厄 
+		布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+		克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿姆伊耶 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+		克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥尔因恩 克奥斯因恩 克奥斯奥 克乌特奥 
+		德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+		厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+		弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+		格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格伊斯埃尔 格韦恩厄夫埃尔 
+		赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+		伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+		吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+		尔阿姆阿尔 尔奥德伊恩厄 莱莉安娜 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+		姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+		姆伊克厄尔阿 姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+		恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+		奥德埃特 奥尔厄斯阿 
+		普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+		尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+		斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+		斯厄尔厄斯 
+		夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫厄尔厄恩厄 夫约尔埃特 夫乌格耶恩 
+		沃伊尔赫厄尔姆伊恩阿 
+		伊夫埃特 伊夫奥讷 
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = "mercenary_company_fishers_bleeders" }
+		{ name = "mercenary_company_black_dogs" }
+		{ name = "mercenary_company_company_of_the_lion" }
+	}
+}
+name_list_chanvalois = {
+
+	cadet_dynasty_names = {
+		"dynn_Belsyrah"
+		"dynn_Carignelle"
+		"dynn_Cottonroy"
+		"dynn_Eneas"		
+		"dynn_Decinsault"
+		"dynn_MaItrEpi"
+		"dynn_Oursorge"
+		"dynn_Pleinevigne"
+		"dynn_Ravinois"
+		"dynn_Seiglechamp"
+		"dynn_Amatein"
+		"dynn_Coysset"
+		"dynn_Perese"
+		"dynn_Tissot"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	dynasty_names = {
+		"dynn_Belsyrah"
+		"dynn_Carignelle"
+		"dynn_Cottonroy"
+		"dynn_Decinsault"
+		"dynn_Eneas"		
+		"dynn_MaItrEpi"
+		"dynn_Oursorge"
+		"dynn_Pleinevigne"
+		"dynn_Ravinois"
+		"dynn_Seiglechamp"
+		"dynn_Amatein"
+		"dynn_Coysset"
+		"dynn_Perese"
+		"dynn_Tissot"
+		"dynn_Corneillon"
+		"dynn_Vargons"
+		"dynn_Diluette"
+		"dynn_Sellezeau"
+		"dynn_Puijaune"
+		"dynn_Corbin"
+		"dynn_Moisnel"
+		"dynn_Granveille"
+		"dynn_Noirvigie"
+		"dynn_Adaire"
+		"dynn_Battier"
+		"dynn_Lefort"
+		"dynn_Moreaux"
+		"dynn_Nielle"
+		"dynn_Pummeroy"
+		"dynn_Rondeau"
+		"dynn_Ruisard"
+		"dynn_Volange"
+		"dynn_Aigle"
+		"dynn_AlumErt"
+		"dynn_Barrelet"
+		"dynn_Baudiniere"
+		"dynn_Damont"
+		"dynn_Jerrain"
+		{ "dynnp_L'" "dynn_Hernault" }
+		"dynn_Martinou"
+		"dynn_Abreceau"
+		"dynn_Bartlet"
+		"dynn_Belleloup"
+		"dynn_Bellien"
+		"dynn_Bencour"
+		"dynn_Bescond"
+		"dynn_Boisvert"
+		"dynn_Boloncelle"
+		"dynn_Bornoie"
+		"dynn_Bortellois"
+		"dynn_Brandault"
+		"dynn_Calvairons"
+		"dynn_Cambienne"
+		"dynn_Candide"
+		"dynn_Carrignole"
+		{ "dynnp_la" "dynn_Celestienne" }
+		"dynn_Chapuis"
+		"dynn_Charetier"
+		"dynn_Chayeau"
+		{ "dynnp_de" "dynn_Chevais" }
+		{ "dynnp_d_" "dynn_Ameride" }
+		{ "dynnp_d_" "dynn_Amortisan" }
+		{ "dynnp_d_" "dynn_Archambon" }
+		{ "dynnp_d_" "dynn_Arnee" }
+		{ "dynnp_d_" "dynn_Auberive" }
+		{ "dynnp_d_" "dynn_Aubrigne" }
+		"dynn_Darriveau"
+		"dynn_Dauvern"
+		{ "dynnp_de" "dynn_Bayard" }
+		{ "dynnp_de" "dynn_Brassard" }
+		{ "dynnp_de" "dynn_Lasouche" }
+		{ "dynnp_de" "dynn_Launcet" }
+		{ "dynnp_de" "dynn_Lion" }
+		{ "dynnp_de" "dynn_Remache" }
+		{ "dynnp_de" "dynn_Melun" }
+		{ "dynnp_de" "dynn_Monterey" }
+		"dynn_Desjardins"
+		{ "dynnp_de" "dynn_Poisson" }
+		"dynn_Dever"
+		"dynn_Deveraux"
+		"dynn_Didot"
+		{ "dynnp_d_" "dynn_Onterre" }
+		"dynn_Dufayel"
+		"dynn_DuLac"
+		"dynn_Dumont"
+		{ "dynnp_du" "dynn_Paraquette" }
+		"dynn_DuPuis"
+		"dynn_Emmel"
+		"dynn_Faulx"
+		"dynn_Fernande"
+		"dynn_Fleming"
+		"dynn_Fortetruite"
+		"dynn_Freyette"
+		"dynn_Garde_Haut"
+		"dynn_GEantine"
+		"dynn_Gelinaux"
+		"dynn_Germaine"
+		"dynn_Grandelance"
+		"dynn_Hertubise"
+		"dynn_Huileux"
+		"dynn_Jauquin"
+		{ "dynnp_le" "dynn_Joueur" }
+		"dynn_Lafaille"
+		"dynn_Larmielle"
+		"dynn_Laroche"
+		"dynn_Lemarque"
+		"dynn_Lescot"
+		{ "dynnp_le" "dynn_Seuille" }
+		"dynn_Lory"
+		"dynn_Lusseau"
+		"dynn_Rouche"
+		"dynn_Lyconceau"
+		"dynn_Maigny"
+		"dynn_Mainserai"
+		"dynn_Maliphant"
+		"dynn_Maron"
+		"dynn_Maronn"
+		"dynn_Marquette"
+		"dynn_Marsanne"
+		"dynn_Maurel"
+		"dynn_Mayer"
+		"dynn_Mondere"
+		"dynn_Montilyet"
+		"dynn_Morticelle"
+		"dynn_Morveau"
+		"dynn_Nester"
+		"dynn_Nusket"
+		"dynn_Parentin"
+		"dynn_Pendell"
+		"dynn_Petitforet"
+		"dynn_Planureau"
+		"dynn_Plumereau"
+		"dynn_PointeflEche"
+		"dynn_Poivrette"
+		"dynn_Pontival"
+		"dynn_Poulenc"
+		"dynn_Pourri"
+		"dynn_Proulx"
+		"dynn_Renaures"
+		{ "dynnp_la" "dynn_Rivelette" }
+		"dynn_Rivlyon"
+		"dynn_Robinelle"
+		"dynn_Severin"
+		"dynn_Solegarde"
+		"dynn_Souris"
+		"dynn_Stroud"
+		"dynn_Tremaine"
+		"dynn_Vascal"
+		"dynn_Valmont"
+		"dynn_Varondale"
+		"dynn_Vauclain"
+		"dynn_Vasseur"
+		"dynn_Veneur"
+		"dynn_Verchin"
+		"dynn_Vignelle"
+		"dynn_Volant"
+		"dynn_Wickens"
+		"dynn_Wiscotte"
+	}
+
+	male_names = { #Canon names
+		阿布厄尔 阿德厄姆阿尔 阿格乌尔 阿尔布伊翁 阿尔弗奥恩斯 阿尔普赫奥恩斯 阿尔特 阿尔夫因 阿姆布尔奥斯 阿姆伊斯 安特翁 阿尔德阿尔 阿尔尔阿恩格厄 阿尔恩奥德 阿尔沃安德 奥格乌斯 阿夫厄尔伊 
+	    布阿尔恩阿布乌斯 布阿斯伊尔 布阿斯伊安 布阿斯耶恩 布厄阿乌尔伊厄乌 布恩吉伊 布厄恩奥伊特 布厄尔阿尔 布厄尔恩阿尔 布厄恩 布安德伊斯 布厄格安 布厄夫因 
+		克厄德伊克 什安克 什安克厄尔 什安特阿尔 什伊尔德厄布厄尔特 克奥尔恩特伊恩厄 克伊尔伊尔 
+		德厄姆厄特尤斯 德厄尔阿布奥姆 多里安 德温沃伊什 
+		厄德姆奥恩德 厄德姆奥恩德 厄德乌阿尔 厄利厄尔尔伊 厄姆厄尔伊克 厄姆伊尔 厄斯厄尔阿尔 厄特耶讷 厄夫阿尔伊斯 厄夫尔安 厄夫尔阿姆 
+		弗厄尔伊克 弗奥尔伊安 弗奥尔斯阿尔 弗奥尔特耶 弗安克 弗安克瓦 弗厄德厄尔伊克 弗艾安 弗乌尔布厄尔特
+		格阿斯阿尔 加斯帕尔 格阿斯翁 格恩埃尔 格厄奥弗弗尔奥伊 格厄尔阿尔 格厄尔姆安 格伊斯安 格伊尔布厄尔特 格伊尔乌 格阿特耶恩 格厄特耶恩 格韦利奥姆 格乌斯 格乌伊 
+		赫阿夫阿尔-普耶尔 赫恩尔伊 赫厄尔夫 赫乌布厄尔特 赫乌格 
+		伊尼阿克 伊斯伊德奥尔 
+		吉阿克克u厄斯 吉安 吉安-格阿斯阿尔 吉安-姆阿尔克 吉耶恩奥特 吉安-普厄特伊特 吉厄克因 吉厄赫安 吉奥弗弗尔艾 吉奥斯厄弗 吉乌德伊克厄尔 吉乌尔耶恩 吉乌斯耶恩
+		克阿尔奥尔伊斯 克伊恩安 克奥尔德伊利乌斯 克伊斯奥弗 
+		尔阿格韦尔 尔阿姆厄尔特 尔奥尔安 尔奥尔恩特 尔奥尔耶恩 尔阿兹阿尔 尔耶恩德尔 尔翁 尔厄奥恩阿尔 尔厄奥恩阿斯 尔厄奥普奥尔德 尔厄奥尔安德 尔奥斯艾尔 尔奥乌伊斯 尔韦斯 尔乌姆耶尔 尔乌姆伊尔 
+		姆阿尔克厄尔 姆阿尔克厄利因 姆阿尔克奥 姆阿尔特厄尔 姆阿斯阿什 姆阿斯伊厄乌 姆阿克伊姆伊利伊安 姆厄格赫尔恩 姆伊什厄尔 
+		恩阿兹艾尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯
+		普阿斯阿尔 普奥尔 普厄尔克伊夫阿尔 弗伊尔伊普 弗伊利伊普 普耶尔 普耶尔-姆阿尔耶 普耶尔恩 普奥恩克赫阿尔 普奥斯厄尔 
+		尔阿姆奥恩德 尔厄格阿尔伊安 尔厄格伊恩阿尔德 尔厄姆阿什 尔厄姆伊 尔厄姆伊耶 尔恩阿尔 尔厄恩阿乌德 尔厄夫伊耶 尔艾恩奥德 尔艾恩厄尔尤斯 尔奥布厄尔特 尔奥斯厄尔因 尔乌 尔乌德阿尔特 
+		斯厄夫厄尔因 斯厄弗安 斯厄弗安 
+		特安恩厄尔 特阿斯乌斯 斯厄奥德奥尔 特厄姆阿恩厄 特奥伊尔乌斯 
+		乌姆厄尔特 乌尔布安
+		夫阿尔埃尔 夫耶尔 夫因克恩特 
+		沃厄尔恩厄尔 沃伊尔尔夫安 
+		克阿夫耶 
+		伊阿尔伊斯 伊夫厄斯 伊夫翁
+	}
+
+	female_names = { #Canon names
+		阿克厄尔耶 阿德阿尔厄恩厄 阿德厄尔 阿德伊安 艾姆伊 阿尔布安 阿尔克伊奥恩 阿尔伊恩厄 阿尔伊斯 阿姆安德伊恩厄 阿姆厄尔德阿 阿姆厄尔耶 阿姆伊特伊 阿姆厄斯伊斯 安德耶 阿恩伊特阿 安特奥伊恩埃特 阿尔尔埃特 奥尔阿 
+		阿夫厄尔伊恩厄 
+		布阿布埃特 布埃尔 布厄利伊斯 布厄尔恩伊克 布安什 布伊埃尔 
+		克阿尔耶讷 克阿利伊斯阿 克阿姆阿利亚 克阿姆伊耶 克阿尔阿尔伊恩阿 克阿尔伊恩厄 克厄克伊尔耶 塞莱娜 克厄尔厄斯 克厄尔伊斯 什安特阿尔 什阿尔尔奥特 什奥夫埃特 什埃尔 什厄尔埃特 克阿尔阿 克阿尔厄尔 
+		克阿尔伊斯 克奥斯伊尔德 克奥尔奥姆 克奥尔因恩 克奥斯因恩 克奥斯奥 克乌特奥 
+		德阿布伊斯阿 德奥尔阿布埃尔 德奥尔奥斯耶 德乌克埃特 德乌尔克伊 
+		厄弗伊尔奥什 厄尔伊斯 厄尔奥德耶 厄尔斯普厄斯 厄姆厄尔奥德 厄姆厄尔伊恩厄 厄弗奥尔布亚 厄斯阿克 厄夫阿恩格厄尔伊恩厄 厄夫埃特
+		弗阿布耶讷 弗伊弗伊 弗厄尔 弗洛里安 弗奥伊斯伊恩厄 弗艾埃特 
+		格阿布耶利阿 格厄尔 格厄恩厄夫耶夫 格厄尔特尔乌德 格因埃特 格伊斯埃尔 格韦恩厄夫埃尔 
+		赫厄德因埃尔 赫厄尔厄恩厄 赫厄夫阿尔阿 
+		伊利阿恩阿 伊斯奥尔德 伊夫阿尔伊恩厄 
+		吉耶恩厄夫 吉耶恩埃特 吉耶恩厄夫埃尔 吉奥克厄尔伊恩 吉奥恩克u伊尔 约瑟芬 吉奥斯埃特
+		尔阿姆阿尔 尔奥德伊恩厄 莱莉安娜 尔厄奥恩伊德 尔厄奥恩特伊恩厄 尔耶讷 尔伊尔埃特 尔因埃特 尔伊斯埃尔 尔伊斯 尔奥乌伊斯 尔乌特厄特亚 尔伊恩埃特 
+		姆阿德厄尔伊恩厄 姆厄 姆安翁 姆阿尔克厄利埃特 姆阿尔克厄利伊恩厄 姆阿尔克赫厄利埃特 姆阿尔耶 姆阿尔伊斯阿 姆阿尔吉奥尔阿伊恩厄 姆阿尔特厄 姆厄尔克恩德 姆厄尔伊恩厄 姆厄尔伊斯安德 姆厄尔伊斯 
+		姆伊克厄尔阿 姆伊什厄尔 姆伊尔阿 姆奥恩埃特 姆厄尔斯奥尔特
+		恩安埃特 恩阿特阿尔 恩阿特阿尔耶 恩伊克奥尔 恩伊克奥尔伊恩厄 恩因埃特 
+		奥德埃特 奥尔厄斯阿 
+		普厄尔伊恩厄 普厄特伊克 弗伊利伊德阿 
+		尔埃姆阿斯 尔恩埃特 尔伊尔厄恩厄 尔奥斯埃尔
+		斯阿尔吉奥 斯厄尔夫阿恩阿 斯厄尔伊尔 什厄尔伊斯 斯伊德奥恩亚 斯伊姆奥恩 斯奥尔阿恩格厄 斯乌兹安恩 斯伊尔夫耶 
+		斯厄尔厄斯 
+		夫阿尔厄尔耶 夫奥克安 夫厄尔伊斯 夫厄尔厄恩厄 夫约尔埃特 夫乌格耶恩 
+		沃伊尔赫厄尔姆伊恩阿 
+		伊夫埃特 伊夫奥讷 
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+
+	mercenary_names = {
+		{ name = "mercenary_company_fishers_bleeders" }
+		{ name = "mercenary_company_black_dogs" }
+		{ name = "mercenary_company_company_of_the_lion" }
+	}
+}
+name_list_cendrerin = {
+
+	cadet_dynasty_names = {
+        "dynn_Vignes"
+		"dynn_Eneas"		
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	dynasty_names = {
+        "dynn_Vignes"
+        "dynn_Fauroy"
+        "dynn_Faussoy"
+        "dynn_Fleuroy"
+        "dynn_Forgeacier"
+        "dynn_Guincamp"
+		"dynn_Eneas"		
+        "dynn_Lepont"
+        "dynn_Maribeau"
+        "dynn_Roseval"
+        "dynn_Valeuroy"
+        "dynn_Varghestions"
+	}
+
+	male_names = {
+		3 = { #Canon names
+			布厄尔恩阿尔 布厄尔特尔阿姆 布厄尔特尔安德 克阿尔尔 姆阿尔特因 尔奥布厄尔特 尔奥尔安德 尔乌 沃伊尔布厄尔特
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿布阿赫伊尔 阿布阿姆 阿德阿尔布阿尔德 阿德阿尔布厄尔特 阿德阿尔格阿尔伊 阿德阿尔格尔伊姆 厄格伊德尤斯 阿格厄尔伊克 阿格伊尔布厄尔特 阿格尤尔弗 艾尔布厄尔特 阿尔布尔伊克 阿尔德厄德阿姆恩
+			安德伊克阿 安斯奥夫阿尔德 阿尔克阿姆阿尔德 阿尔厄格伊斯厄尔 阿尔恩厄格伊斯厄尔 阿尔恩乌尔弗 阿斯阿尔伊克 奥德奥夫阿尔德 奥斯厄格伊斯厄尔 奥特布厄尔特 奥特格阿尔伊 奥特格厄尔伊
+			阿夫尔厄姆阿尔 布阿德厄格伊斯厄尔 布阿尔德韦恩 布阿尔恩阿尔 布厄尔阿尔德 布厄尔恩阿尔 布厄尔恩厄尔伊 布厄尔奥 布厄尔奥尔德 布厄尔特赫厄弗耶德 布厄尔特尔因 布厄尔特尔阿姆
+			布厄尔特尔安德 布乌尔克赫阿尔 克阿尔尔奥姆安 克厄斯因 什阿尔阿尔伊克 什阿尔伊布厄尔特 什伊尔德厄布厄尔特 什伊尔德厄尔伊克 什伊尔普厄尔伊克
+			克赫尔奥德奥姆厄尔 克赫尔奥斯阿尔 克赫尔阿姆恩厄斯因德 克奥德约 克奥德伊翁 克奥夫伊斯 克耶特 德阿格阿尔伊克 德阿格奥布厄尔特 德奥格奥 厄布厄尔乌尔弗 厄布厄格伊斯厄尔 厄恩格伊尔布厄尔特
+			厄尔伊克 厄夫厄尔阿尔 弗阿尔奥阿尔 弗阿尔奥伊恩 弗厄尔厄姆温德 弗厄尔奥阿尔 弗奥尔奥厄恩 弗奥布厄尔特 弗奥特阿尔伊 弗奥斯阿尔 弗奥斯阿尔伊 弗奥特尔阿伊克 弗乌尔克阿尔伊 弗乌尔克尔阿德
+			格阿尔特厄尔伊 格阿尔阿尔伊克 格阿尔伊夫阿尔德 格奥克厄尔姆 格奥德乌尔弗 格奥吉奥伊恩 格奥斯布厄尔特 格奥斯布奥尔德 格奥特姆阿尔 格奥兹布厄尔特 格厄德阿尔布厄尔特 格厄德阿尔克阿 格厄恩奥布奥德 格厄尔布厄尔特
+			格厄尔阿尔 格厄尔奥尔德 格伊斯阿尔伊 格伊斯厄夫厄尔特 格奥克厄尔姆 格奥德阿尔布厄尔特 格奥德奥姆阿尔 格奥兹赫厄尔姆 格伊姆阿尔德 格瓦德乌尔弗 格瓦尔特阿尔伊 格瓦尔特厄尔 格韦恩奥尔 格韦利阿布厄尔特 格韦特阿尔 格温德奥布阿德
+			格温斯阿尔 格温特阿姆 赫阿尔德厄姆阿尔 赫阿尔特姆乌特 赫伊尔德厄布阿尔德 赫伊尔德厄布奥尔德 赫伊尔德厄格奥德 赫伊尔德厄夫奥尔德 赫伊尔德奥伊恩 赫乌克布厄尔特 赫乌格布厄尔特 伊姆恩阿什阿尔 伊恩格阿尔布厄尔特
+			伊恩格奥姆厄尔 克阿尔尔 尔阿姆厄尔特 尔安特布厄尔特 尔厄德阿斯 尔奥斯阿尔 姆阿尼阿什阿尔 姆阿尼厄尔伊克 姆安阿尔 姆阿利奥布奥德厄斯 姆阿尔阿什阿尔 姆阿尔克奥姆厄尔
+			姆阿尔厄利 姆阿尔特因 姆奥尔伊弗伊 姆厄格因赫阿尔 姆厄尔奥格艾斯 姆厄尔奥夫厄什 姆温德厄尔伊克 恩耶布厄尔温格 奥德厄尔尔伊克 奥德奥尔尔伊克 奥特布厄尔特 奥特格厄尔伊 奥特克厄尔 普厄普因 弗阿尔阿姆奥恩德
+			普伊普因 尔阿德乌尔弗 尔阿格阿姆阿尔德 尔阿格厄恩阿 尔阿格恩阿尔 尔阿格伊恩阿尔伊 尔阿尼阿什阿尔 尔阿尼阿尔德 尔阿尼奥 尔艾姆奥尔德 尔阿伊恩阿尔德 尔阿姆恩乌尔弗 尔阿斯阿尔
+			尔艾恩奥尔德 尔厄格伊恩阿尔伊 尔伊克克赫阿尔 尔伊尼奥姆厄尔 尔奥尔安德 尔奥布厄尔特 尔奥特布厄尔特 斯厄格奥伊恩 斯厄格韦恩 斯伊克布阿尔德 斯伊什阿尔 斯伊克安德 斯伊克阿尔 斯伊克厄夫奥尔德
+			斯伊格厄布阿尔德 斯伊格厄布厄尔特 斯伊格厄尔伊克 斯伊格伊斯温德 斯伊格奥布厄尔特 斯伊恩奥普 斯温恩厄格伊斯伊尔 斯温恩奥 特安克阿德 特安克厄德 特阿斯伊尔奥 特厄奥特布厄尔特 特厄特布厄尔特 特厄特布阿尔德 特厄特布厄尔特
+			斯厄奥德厄尔伊克 斯厄奥尔伊克 斯厄德厄布阿尔德 斯厄德厄姆厄尔厄斯 斯厄德厄尔伊克 斯厄德奥尔德 斯厄特布阿尔德 特乌特格奥德 夫韦特阿尔 夫乌尔弗阿尔伊 夫乌尔弗尔阿姆恩 夫乌尔夫阿尔伊
+			沃阿尔特格奥德 沃厄尔因布厄尔特 沃伊尔布厄尔特 沃伊利伊什阿尔 沃奥尔弗阿尔伊
+		}
+	}
+
+	female_names = {
+		3 = { #Canon names
+			阿尔耶 布奥恩阿 克阿斯阿恩阿 吉厄什阿夫伊斯 奥尔厄斯阿 
+		}
+		1 = { #Borrowed from Frankish namelist
+			阿德阿尔格阿尔德伊斯 阿德阿利因德阿 阿德阿尔特尔乌德 阿德阿尔韦尔德伊斯 阿德厄尔艾德伊斯 艾尔斯恩德阿 阿尔布奥弗厄德阿 阿尔布尔阿德阿 阿尔德阿 阿尔德厄格奥恩德 阿尔伊布厄尔特阿 阿尔伊特乌德伊斯 安斯厄格乌德伊斯 安斯厄格温德伊斯
+			安斯乌德 阿尔斯因德伊斯 奥德奥弗厄德阿 奥德奥夫厄尔阿 奥斯厄布厄尔特阿 奥斯厄什伊尔德 布阿尔特赫伊尔德 布厄格阿 布厄尔厄特乌德 布厄尔恩厄格伊尔德伊斯 布厄尔特厄恩伊尔德伊斯 布厄尔特赫厄弗厄德 布厄尔特赫厄弗耶德
+			布厄尔特赫厄格温德 布厄尔特赫伊尔德伊斯 布厄尔特伊利阿 布厄尔特尔阿德阿 布阿德奥夫伊尔德伊斯 布温赫伊尔德 布乌尔格温德奥弗阿尔阿 克厄尔斯阿 克厄尔斯奥夫伊尔德伊斯 克厄斯阿尔亚 克赫尔奥德奥斯因德 克赫尔奥特赫斯因德阿 克奥特伊尔德 克耶德阿
+			德阿格厄恩阿 厄尔德厄斯恩德伊斯 厄尔姆厄恩格阿尔德伊斯 厄尔姆厄恩格伊尔德伊斯 厄尔姆恩斯因德伊斯 厄斯阿德约尔阿 弗艾尔厄布阿 弗阿尔厄格伊尔德伊斯 弗阿斯阿德阿 弗阿姆厄尔特阿 弗厄德厄格温德 弗奥尔艾克阿 弗奥特布厄尔格阿
+			弗奥特尔伊尔德伊斯 弗奥特尔伊恩阿 格阿尔斯沃因斯 格奥德伊尔德伊斯 格奥特尔因德伊斯 格厄恩奥夫厄弗阿 格厄尔斯夫因德阿 格厄尔特尔乌德 格伊斯厄尔阿 格奥德厄斯因德 格奥伊斯因斯 格奥特布厄尔格阿 格温德阿德阿 赫阿尔德厄尔乌德伊斯
+			赫阿尔伊尔德伊斯 赫伊尔德厄格阿尔德 赫伊尔德厄格阿尔德伊斯 赫伊尔德厄斯恩德伊斯 赫伊尔特尔乌德 伊利厄格阿尔德伊斯 伊恩格伊特乌德 伊恩格奥赫伊尔德伊斯 伊恩格乌恩德 伊特阿 尔安德伊恩阿 尔安斯厄什伊尔德 尔安茨伊德阿 尔厄布阿斯 尔厄布奥夫厄尔阿
+			尔厄特布厄尔格阿 尔厄特格阿尔德伊斯 尔尤特格阿尔德 姆阿德厄尔格阿尔德 姆阿尼阿特乌德 姆阿尔克阿特乌德 姆阿尔克奥夫厄弗阿 姆阿尔特伊恩格阿 姆奥恩厄格温德 姆奥尔布厄尔格阿 尔阿德厄格温德 尔伊克特尔乌德 尔伊格温斯
+			尔奥斯阿姆温德 尔奥斯艾德 尔奥特乌德 尔沃斯伊尔德 尔乌斯伊克乌尔阿 斯阿德阿尔布厄尔格阿 斯伊克厄赫伊尔德伊斯 斯伊格阿尔斯伊斯 斯厄奥德厄尔因德阿 斯厄奥德厄尔阿德阿 乌尔特尔奥格奥斯阿 夫乌尔德尔厄特阿德阿 沃阿尔特尔乌德
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 10
+	mat_grf_name_chance = 10
+	father_name_chance = 10
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 10
+	mat_grm_name_chance = 10
+	mother_name_chance = 10
+}

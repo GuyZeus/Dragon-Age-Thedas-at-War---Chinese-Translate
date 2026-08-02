@@ -1,0 +1,220 @@
+name_list_cumberling = {
+
+	cadet_dynasty_names = {
+		"dynn_Aehrenthal"
+		"dynn_Anaxas"
+		"dynn_Blackwall"
+		"dynn_Forsythia"
+		"dynn_Lueger"
+		"dynn_Veneto"
+		"dynn_Vogl"
+	}
+
+	dynasty_names = {
+		"dynn_Aehrenthal"
+		"dynn_Anaxas"
+		"dynn_Blackwall"
+		"dynn_Forsythia"
+		"dynn_Lueger"
+		"dynn_Veneto"
+		"dynn_Vogl"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			格奥尔德翁 
+			赫恩德伊克 
+			奥克特阿夫伊安 奥克特阿夫 
+			普奥尔伊 
+			尔阿伊恩厄尔 
+			斯安德阿尔 
+			特伊尔厄恩乌斯 特伊尔伊翁 
+			夫埃特 
+			夫伊乌乌斯 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿姆阿尔亚 
+			克厄尔阿 
+			尔阿夫尔亚 
+			特厄斯阿 特厄斯阿尔艾 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_winters" }
+	}
+}
+name_list_nevarran = {
+
+	cadet_dynasty_names = {
+		"dynn_Antagne"
+		"dynn_Artelli"
+		"dynn_Blackthorne"
+		"dynn_Felhausen"
+		"dynn_Felldevar"
+		"dynn_Gaulene"
+		"dynn_Ginnis"
+		"dynn_Hezenkoss"
+		"dynn_Hildebrand"
+		"dynn_Ingellvar"
+		"dynn_Karn"
+		"dynn_Kultenbach"
+		"dynn_Lavenhazt"
+		"dynn_Ludlow"
+		"dynn_Pentaghast"
+		"dynn_Reinhardt"
+		"dynn_Reldevar"
+		"dynn_Stoudenmire"
+		"dynn_Stravelton"
+		"dynn_Tanhausen"
+		{ "dynnp_van" "dynn_Heigl" }
+		{ "dynnp_van" "dynn_Markham" }
+		"dynn_Vanderstern"
+		"dynn_Verheim"
+	}
+
+	dynasty_names = {
+		"dynn_Antagne"
+		"dynn_Artelli"
+		"dynn_Blackthorne"
+		"dynn_Felhausen"
+		"dynn_Felldevar"
+		"dynn_Gaulene"
+		"dynn_Ginnis"
+		"dynn_Hezenkoss"
+		"dynn_Hildebrand"
+		"dynn_Ingellvar"
+		"dynn_Karn"
+		"dynn_Kultenbach"
+		"dynn_Lavenhazt"
+		"dynn_Ludlow"
+		"dynn_Pentaghast"
+		"dynn_Reinhardt"
+		"dynn_Reldevar"
+		"dynn_Stravelton"
+		"dynn_Stoudenmire"
+		"dynn_Tanhausen"
+		{ "dynnp_van" "dynn_Heigl" }
+		{ "dynnp_van" "dynn_Markham" }
+		"dynn_Vanderstern"
+		"dynn_Verheim"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			阿尔姆厄尔伊克 安斯奥恩伊 奥德伊克 
+			克阿斯阿尔 
+			德阿夫伊德乌斯 
+			耶尔恩厄斯 厄姆伊尔约 厄姆姆尔伊什 厄尔恩厄斯
+			弗厄尔德伊恩阿恩德 
+			格沃厄恩阿厄尔 
+			赫厄克特奥尔 赫恩尔伊克 赫厄尔翁 
+			约恩阿斯 
+			吉阿恩乌斯 
+			尔厄奥恩伊德 尔奥尔恩 
+			姆安弗厄德 姆阿尔克乌斯 姆阿斯阿斯 姆阿特特赫亚斯 
+			恩厄普赫尔阿姆 恩厄斯奥尔 恩伊克奥尔阿斯 恩伊克奥尔奥斯 
+			普恩尔伊克 
+			尔奥德奥姆奥恩特 尔乌普厄尔特
+			斯奥德阿尔 
+			特厄斯 特伊尔乌斯 特伊弗翁 特伊斯阿斯 
+			夫厄斯阿尔乌斯
+			沃伊尔弗尔厄德 
+		}
+		1 = { #Filler names
+			阿德伊安 阿尔厄克安德厄尔 阿尔厄克尤斯 阿恩阿斯阿斯尤斯 安德耶斯  
+			布阿尔德阿斯 布阿尔特赫奥尔奥姆厄沃 布阿斯伊尔 
+			克赫尔伊斯奥弗厄尔 克奥恩斯特安特伊恩厄 克奥斯奥 克伊尔伊尔 克伊尔乌斯 
+			德阿姆伊安 德阿恩伊厄尔 德阿夫伊德 德厄姆厄特尤斯 德恩恩伊斯 
+			厄格厄恩厄 厄斯阿克 厄尔亚斯 
+			格阿布耶尔 格厄奥尔格 格厄尔姆安 格厄格奥尔伊 
+			赫厄尔克乌尔 
+			伊尼阿特尤斯 因恩奥克恩特 
+			吉阿克奥布 吉奥赫恩 吉奥尔德安 吉奥斯厄弗 
+			伊斯阿阿克 伊斯阿伊阿赫 伊斯伊德奥尔 
+			吉乌尔伊安 吉乌斯伊恩伊安 吉乌斯因 
+			尔奥尔恩克 尔阿兹阿尔乌斯 尔翁 尔乌克阿斯 
+			姆阿恩乌厄尔 姆阿尔克 姆阿特特赫厄沃 姆奥尔伊克 姆伊什厄尔 
+			恩阿尔斯厄斯 恩伊克奥德厄姆乌斯 
+			普阿斯阿尔 普奥尔 普厄特厄尔 弗伊尔伊普 普伊尔奥 
+			尔阿弗厄尔 尔奥姆安 
+			斯阿姆韦尔 塞巴斯蒂安 斯阿尔格恩特 斯厄弗恩 斯伊姆翁 
+			斯阿恩奥斯 斯厄奥德奥尔 斯厄奥弗伊尔乌斯 斯奥姆阿斯 特伊姆奥斯伊 
+			夫阿尔厄尔约 
+			兹阿什阿尔伊 兹厄恩奥 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿德阿 阿尔亚 阿利厄格阿 阿恩阿斯阿斯亚 安特奥恩亚
+			布伊格埃特 
+			克阿尔奥格厄尔阿 卡桑德拉 
+			德厄利阿赫 
+			厄格安特伊恩厄 厄尔安恩奥尔阿 厄姆厄尔伊恩厄 
+			弗厄尔伊克伊特伊 弗伊尔奥姆厄恩阿 
+			格阿布耶尔 格伊斯厄尔德阿
+			约恩阿 伊夫奥恩阿 
+			吉奥赫安恩阿 吉乌斯伊恩伊阿 
+			克阿尔阿 
+			姆阿斯伊尔德 姆厄尔伊恩阿 姆伊尔恩阿 
+			恩厄普赫尔阿姆 恩奥姆伊 
+			奥尔安 
+			普奥尔特亚 
+			尔奥斯阿姆温德 
+			斯伊德奥恩伊 斯奥特伊尔亚 
+			特伊格阿恩阿
+			夫安恩厄斯阿 
+			夫厄尔尔安德 
+		}
+		1 = { #Filler names
+			阿德亚恩 阿格阿斯阿 阿尼厄斯 阿尔厄克安德阿 阿尔厄克伊斯 安恩阿 
+			布阿尔布阿尔阿 
+			德阿姆亚恩 德厄姆厄特阿 德奥尔奥斯伊 
+			克阿斯厄尔伊恩厄 克奥恩斯特安特亚 克奥恩斯特安特伊恩阿 
+			伊尔厄恩厄 
+			厄尔阿伊奥德奥尔阿 厄格厄恩伊阿 厄恩伊克 厄斯阿克亚 厄夫安斯亚 
+			格厄奥尔格亚 格厄格奥尔亚 
+			赫厄尔恩 
+			吉奥恩阿 吉乌尔亚 吉乌尔亚恩阿 吉乌斯伊恩阿 
+			克阿尔 克伊尔阿 
+			姆阿尔格阿尔厄特 姆阿尔亚 姆阿尔克亚 姆阿尔特赫阿 姆厄尔伊斯阿 
+			恩伊克奥尔埃特 恩奥恩阿 
+			普阿尔特赫厄恩阿 普阿夫尔伊恩阿 普厄尔阿格亚 普厄特奥恩亚 弗伊尔伊普阿 弗伊利伊斯 
+			尔奥姆阿恩厄 尔奥姆伊尔亚 
+			斯厄尔格亚 斯伊布伊利阿 斯伊姆奥恩 斯奥弗亚 斯厄弗阿恩伊厄 
+			斯厄克阿 斯厄奥德奥尔阿 斯奥姆艾斯 
+			夫阿尔厄尔亚 夫伊夫亚恩阿 
+			兹奥厄 
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_van"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_winters" }
+	}
+}

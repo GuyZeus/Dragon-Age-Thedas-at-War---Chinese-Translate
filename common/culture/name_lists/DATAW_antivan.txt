@@ -1,0 +1,314 @@
+name_list_antivan = {
+
+	cadet_dynasty_names = {
+		"dynn_Allegri"
+		"dynn_Arainai"
+		"dynn_Avastana"
+		"dynn_Balazar"
+		"dynn_Campana"
+		"dynn_Cantori"
+		"dynn_Castillon"
+		"dynn_Cordova"
+		{ "dynnp_de" "dynn_Riva" }
+		{ "dynnp_d_" "dynn_Evaliste"}
+		{ "dynnp_di" "dynn_Bastion" }
+		{ "dynnp_di" "dynn_Brynnlaw" }
+		{ "dynnp_di" "dynn_Rialto" }
+		{ "dynnp_di" "dynn_Salle" }
+		{ "dynnp_di" "dynn_Seleny" }
+		"dynn_Ferragani"
+		"dynn_Fiore"
+		"dynn_Florez"
+		"dynn_Gaspari"
+		"dynn_Genitivi"
+		"dynn_Harris"
+		"dynn_Kortez"
+		"dynn_Lanos"
+		"dynn_Leonardo"
+		"dynn_Lupana"
+		"dynn_Montivecchio"
+		"dynn_Nadovino"
+		"dynn_Otranto"
+		"dynn_Salvail"
+		"dynn_Salvatrice"
+		"dynn_Vallesti"
+		"dynn_Vesevri"
+		"dynn_Allucingoli" #<-- Beginning of the add-on names
+		"dynn_Antelminelli"
+		"dynn_Bandinelli"
+		"dynn_Biancolaccio"
+		"dynn_Bobone"
+		"dynn_Boccaccio"
+		"dynn_Boticelli"
+		"dynn_Borghese"
+		"dynn_Borri"
+		"dynn_Buzzacavani"
+		"dynn_Capponi"
+		"dynn_Capraia"
+		"dynn_Castracani"
+		"dynn_Cenci"
+		"dynn_Colonna"
+		"dynn_Concini"
+		"dynn_Duodi"
+		"dynn_Farnese"
+		"dynn_Fibonacci"
+		"dynn_Glandi"
+		"dynn_Gerra"
+		"dynn_Lanfranchi"
+		"dynn_Larzone"
+		"dynn_Lasan"
+		"dynn_Lodde"
+		"dynn_Luzzati"
+		"dynn_Mancini"
+		"dynn_Mastropiero"
+		"dynn_Orsini"
+		"dynn_Ossoli"
+		"dynn_Pannocchieschi"
+		"dynn_Panico"
+		"dynn_Parentucelli"
+		"dynn_Petrarca"
+		"dynn_Piga"
+		"dynn_Pilloni"
+		"dynn_Pio"
+		"dynn_Rainalducci"
+		"dynn_Ramberti"
+		"dynn_Razzi"
+		"dynn_Romano"
+		"dynn_Rossi"
+		"dynn_Sasudo"
+		"dynn_Savelli"
+		"dynn_Scolari"
+		"dynn_Scripari"
+		"dynn_Strozzi"
+		"dynn_Tittoni"
+		"dynn_Tocco"
+		"dynn_Torda"
+		"dynn_Vacca"
+		"dynn_Visconti"
+		"dynn_Zen"
+	}
+
+	dynasty_names = {
+		"dynn_Allegri"
+		"dynn_Arainai"
+		"dynn_Avastana"
+		"dynn_Balazar"
+		"dynn_Campana"
+		"dynn_Cantori"
+		"dynn_Castillon"
+		"dynn_Cordova"
+		{ "dynnp_de" "dynn_Riva" }
+		{ "dynnp_d_" "dynn_Evaliste"}
+		{ "dynnp_di" "dynn_Bastion" }
+		{ "dynnp_di" "dynn_Brynnlaw" }
+		{ "dynnp_di" "dynn_Rialto" }
+		{ "dynnp_di" "dynn_Salle" }
+		{ "dynnp_di" "dynn_Seleny" }
+		"dynn_Ferragani"
+		"dynn_Fiore"
+		"dynn_Florez"
+		"dynn_Gaspari"
+		"dynn_Genitivi"
+		"dynn_Harris"
+		"dynn_Kortez"
+		"dynn_Lanos"
+		"dynn_Leonardo"
+		"dynn_Lupana"
+		"dynn_Montivecchio"
+		"dynn_Otranto"
+		"dynn_Nadovino"
+		"dynn_Salvail"
+		"dynn_Salvatrice"
+		"dynn_Vallesti"
+		"dynn_Vesevri"
+		"dynn_Allucingoli" #<-- Beginning of the add-on names
+		"dynn_Antelminelli"
+		"dynn_Bandinelli"
+		"dynn_Biancolaccio"
+		"dynn_Bobone"
+		"dynn_Boccaccio"
+		"dynn_Boticelli"
+		"dynn_Borghese"
+		"dynn_Borri"
+		"dynn_Buzzacavani"
+		"dynn_Capponi"
+		"dynn_Capraia"
+		"dynn_Castracani"
+		"dynn_Cenci"
+		"dynn_Colonna"
+		"dynn_Concini"
+		"dynn_Duodi"
+		"dynn_Farnese"
+		"dynn_Fibonacci"
+		"dynn_Glandi"
+		"dynn_Gerra"
+		"dynn_Lanfranchi"
+		"dynn_Larzone"
+		"dynn_Lasan"
+		"dynn_Lodde"
+		"dynn_Luzzati"
+		"dynn_Mancini"
+		"dynn_Mastropiero"
+		"dynn_Orsini"
+		"dynn_Ossoli"
+		"dynn_Pannocchieschi"
+		"dynn_Panico"
+		"dynn_Parentucelli"
+		"dynn_Petrarca"
+		"dynn_Piga"
+		"dynn_Pilloni"
+		"dynn_Pio"
+		"dynn_Rainalducci"
+		"dynn_Ramberti"
+		"dynn_Razzi"
+		"dynn_Romano"
+		"dynn_Rossi"
+		"dynn_Sasudo"
+		"dynn_Savelli"
+		"dynn_Scolari"
+		"dynn_Scripari"
+		"dynn_Strozzi"
+		"dynn_Tittoni"
+		"dynn_Tocco"
+		"dynn_Torda"
+		"dynn_Vacca"
+		"dynn_Visconti"
+		"dynn_Zen"
+	}
+
+	male_names = { #Canon names
+		阿德阿尔布厄尔特奥 阿德安 阿德奥尔恩奥 阿尔奥恩兹奥 阿尔伊斯伊德 阿尔夫奥德 阿兹阿尔 阿兹尔因 
+		布阿尔德阿斯阿尔 布阿斯伊尔约 
+		克阿尔耶恩 克厄斯阿尔 克耶尔 
+		德阿恩阿尔奥 德安特 德阿尔约 德伊姆阿斯 
+		厄尔阿德约 厄尔奥德约 厄姆伊尔 恩兹奥 厄奥姆安 厄斯厄弗安 
+		弗乌尔格厄恩奥 
+		格厄尔夫阿斯约 格亚恩伊 格乌伊奥姆阿尔
+		赫厄姆亚尔 
+		伊尼阿克约 
+		吉奥恩阿尔奥 
+		姆阿尔兹约 
+		恩阿特阿尔 恩伊克奥尔阿斯 恩温克约 
+		尔伊克特厄尔 尔恩兹奥 尔奥布厄尔特奥 尔奥尔德安 
+		斯阿布阿斯 斯厄姆伊翁 
+		特阿尔阿夫 特奥尔 
+		夫亚格奥 夫因克恩特奥 
+		兹阿克阿尔阿斯 
+	}
+
+	female_names = { #Canon names
+		阿布厄尔 阿德厄尔艾德阿 阿斯厄布阿德伊 阿特奥恩乌斯 阿夫艾尔阿 
+		克阿尔亚斯伊 克阿利伊斯奥 克阿尔尔奥特阿 克阿特阿尔伊恩阿 什亚尔阿 克奥恩德厄斯阿 
+		德厄恩厄尔 德奥恩阿特阿 
+		厄姆伊尔亚 
+		弗厄尔恩恩阿 
+		格厄姆阿 格伊特阿 格尤夫阿恩阿 
+		伊斯伊德奥尔阿 
+		尔厄奥恩奥尔 尔厄斯厄弗 尔伊夫亚恩阿 
+		姆阿德伊格阿尔 姆阿尔克厄利阿 姆阿尔伊斯阿 
+		恩伊夫厄斯 
+		奥尔亚恩阿 
+		普奥尔阿尔阿 普耶尔阿 
+		尔艾恩阿 尔温恩 
+		夫阿尔厄尔亚
+		伊奥尔安德阿
+	}
+
+	dynasty_of_location_prefix = "dynnp_di"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_compagnia_della_stella" coat_of_arms = "mc_compagnia_della_stella" }
+		{ name = "mercenary_company_black_band" }
+		{ name = "mercenary_company_condottiere_band" }
+
+	}
+}
+name_list_trevisan = {
+
+	cadet_dynasty_names = {
+		"dynn_Alidare"
+		"dynn_Calvano"
+		"dynn_Charris"
+		{ "dynnp_de" "dynn_Acutis" }
+		"dynn_Dellamorte"
+		{ "dynnp_di" "dynn_Treviso" }
+		"dynn_Egrativi"
+		"dynn_Gegar"
+		"dynn_Ivenci"
+		"dynn_Lazar"
+		"dynn_Magneretti"
+		"dynn_Sanvelli"
+		"dynn_Trella"
+		"dynn_Valisti"
+	}
+
+	dynasty_names = {
+		"dynn_Alidare"
+		"dynn_Calvano"
+		"dynn_Charris"
+		{ "dynnp_de" "dynn_Acutis" }
+		"dynn_Dellamorte"
+		{ "dynnp_di" "dynn_Treviso" }
+		"dynn_Egrativi"
+		"dynn_Gegar"
+		"dynn_Ivenci"
+		"dynn_Lazar"
+		"dynn_Magneretti"
+		"dynn_Sanvelli"
+		"dynn_Trella"
+		"dynn_Valisti"
+	}
+
+	male_names = { #Canon names
+		克奥德约
+		德阿尔厄斯
+		厄德瓦尔德奥 恩兹约 厄兹约
+		弗厄奇厄尔
+		伊利阿尔约
+		吉阿克奥布乌斯
+		尔乌克阿恩伊斯
+		恩厄尔伊
+		尔艾安
+	}
+
+	female_names = { #Canon names
+		克阿特厄尔伊恩阿
+		德阿尔特奥恩亚
+		格尤利亚
+		吉瓦恩伊特阿
+		尔厄尔阿
+		姆阿尔亚恩阿
+		恩阿特阿尔 恩奥
+		奥尔尔安德阿
+		夫耶尔
+	}
+
+	dynasty_of_location_prefix = "dynnp_di"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_compagnia_della_stella" coat_of_arms = "mc_compagnia_della_stella" }
+		{ name = "mercenary_company_black_band" }
+		{ name = "mercenary_company_condottiere_band" }
+
+	}
+}

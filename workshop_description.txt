@@ -1,0 +1,58 @@
+========================================
+Steam Workshop 描述（复制下方内容到上传页面）
+========================================
+
+Dragon Age: Thedas at War - 简体中文汉化
+
+本模组为 Dragon Age: Thedas at War 的完整简体中文翻译子模组。
+
+⛔ 必须先订阅并启用原模组「Dragon Age: Thedas at War」才能生效！
+
+📋 安装方法：
+1. 订阅原模组 Dragon Age: Thedas at War
+2. 订阅本汉化模组
+3. 在 CK3 启动器中，先启用原模组，再启用本汉化模组
+4. 开始游戏，享受中文体验
+
+📊 汉化覆盖：
+- 18,599 条唯一文本，24,471 条本地化条目
+- 100% 覆盖率，0 条英文回退
+- 包含：地名、人名、文化、宗教、事件、决议、特质、建筑、神器等全部内容
+- 角色名按文化音译（精灵语/阿瓦尔语/矮人语等）
+- 奥莱法语地名逐条音译
+- 游戏内日历已本地化
+
+🔔 注意事项：
+- 本模组仅包含本地化文件和名字列表修改，不含原模组任何核心代码
+- 需与原模组同时启用，顺序为：原模组 → 汉化模组
+- 如果原模组更新后出现新英文文本，本汉化会跟进更新
+
+🙏 特别感谢：
+原模组团队 DA:TaW Team 创作了这个精彩的龙腾世纪大型转换模组。
+请务必订阅原模组支持原作者：Dragon Age: Thedas at War
+
+🏷️ 标签：Translation
+
+========================================
+English Description (for international visibility)
+========================================
+
+This is a Simplified Chinese translation submod for Dragon Age: Thedas at War.
+
+⛔ You MUST subscribe to and enable the original mod "Dragon Age: Thedas at War" first!
+
+Installation:
+1. Subscribe to the original mod "Dragon Age: Thedas at War"
+2. Subscribe to this translation mod
+3. In CK3 launcher, enable the original mod first, then enable this translation
+4. Play and enjoy in Chinese!
+
+Coverage:
+- 18,599 unique strings, 24,471 localization entries
+- 100% coverage, 0 English fallbacks
+- Includes all place names, character names, cultures, religions, events, decisions, traits, buildings, artifacts, etc.
+- Character names transliterated by culture (Elvish/Avvar/Dwarven etc.)
+- Orlesian French place names phonetically transliterated
+- In-game calendar localized
+
+This mod only contains localization files and name list modifications. All credit for the original mod goes to the DA:TaW Team.

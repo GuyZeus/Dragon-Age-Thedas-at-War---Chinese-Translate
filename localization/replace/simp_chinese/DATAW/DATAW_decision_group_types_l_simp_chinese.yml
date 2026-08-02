@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ decision_group_type_character:0 "人物决议"
+ decision_group_type_region:0 "地区决议"
+ decision_group_type_religion:0 "宗教决议"
+ decision_group_type_culture:0 "文化决议"
+ decision_group_type_roux:0 "西里亚内叛乱决议"
+ decision_group_type_caedmon:0 "凯德蒙统一决议"
+ decision_group_type_ulstor:0 "乌尔斯托的旅程"

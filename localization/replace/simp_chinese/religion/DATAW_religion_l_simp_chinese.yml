@@ -1,0 +1,13 @@
+﻿l_simp_chinese:
+ special_doctrine_is_alamarri_faith_name:0 "旧信仰追随"
+ is_alamarri_faith_name:0 "$special_doctrine_is_alamarri_faith_name$"
+ special_doctrine_is_alamarri_faith_desc:0 "塞达斯中有人虽已疏远 [ROOT.Faith.PantheonTerm]，却似乎仍与其新神一同敬拜前者。此一异例，我等视其人尚未全然迷失，或可调以正道。"
+ doctrine_parameter_hostility_override_tenet_alamarri_paganism_religion_syncretic:3 "非阿拉玛瑞的 [faiths|E] 若持 $tenet_alamarri_paganism_religion_syncretic_name$ 信条，则被视为 [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] 而非 $hostility_evil_tooltippable$"
+ special_doctrine_is_andrastian_faith_name:0 "安德拉丝特之训"
+ is_andrastian_faith_name:0 "$special_doctrine_is_andrastian_faith_name$"
+ special_doctrine_is_andrastian_faith_desc:0 "塞达斯中有人有此怪习：承认造物主与光明圣咏，却仍敬奉其怪异万神。虽未真奉造物主，其承认之举令其较可容忍，似已踏上终将奉造物主为唯一真神之路。"
+ doctrine_parameter_hostility_override_tenet_andrastianism_religion_syncretic:3 "非安德拉斯蒂的 [faiths|E] 若持 $tenet_andrastianism_religion_syncretic_name$ 信条，则被视为 [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] 而非 $hostility_evil_tooltippable$"
+ special_doctrine_is_elven_paganism_faith_name:0 "埃凡瑞斯崇拜"
+ is_elven_paganism_faith_name:0 "$special_doctrine_is_elven_paganism_faith_name$"
+ special_doctrine_is_elven_paganism_faith_desc:0 "尽管埃凡瑞斯几乎仅为埃尔维恩人所奉，我等手足——甚至怪哉，其他种族中的若干——亦崇拜埃凡瑞斯与其神祇。此一异例，乃受接纳。"
+ doctrine_parameter_hostility_override_tenet_elven_paganism_religion_syncretic:0 "非精灵异教的 [faiths|E] 若持 $tenet_elven_paganism_religion_syncretic_name$ 信条，则被视为 [GetHostilityLevelName( TOKEN_PARAMETER.GetIntValue )|V] 而非 $hostility_evil_tooltippable$"

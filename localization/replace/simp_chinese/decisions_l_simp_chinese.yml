@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ stress_loss_hashishiyah_decision:1 "食用精灵根蛋糕"
+ stress_loss_hashishiyah_decision_desc:1 "只咬几口，压力便仿佛从我体内流走。我的神思开始朦胧，一种安宁与闲适之感将我笼罩。再没有比上好的精灵根更令人放松的了！"
+ stress_loss_hashishiyah_decision_tooltip:1 "让你的压力消融于药物带来的迷蒙之中"
+ stress_loss_hashishiyah_decision_confirm:1 "给我端盘吃的来！"
+ embrace_english_culture_vassals_custom:1 "法理费罗登内的每个$clayne$或$wake$[vassal|E]"
+ embrace_english_culture_counties_custom:1 "法理费罗登内的每个$clayne$[county|e]"
+ decision_embrace_english_culture_get_innovations:1 "费罗登的[culture|E]获得克莱恩与韦克所有的[innovations|E]"

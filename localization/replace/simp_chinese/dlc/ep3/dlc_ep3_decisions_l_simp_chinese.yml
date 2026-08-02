@@ -1,0 +1,7 @@
+﻿l_simp_chinese:
+ found_varangian_guard_decision:0 "设立帝国圣殿骑士"
+ found_varangian_guard_decision_desc:0 "多年来，来自偏远行省的圣殿骑士为我们的财富所吸引，聚集于都城。他们以护卫为业——此道他们颇为擅长——除金币与自身骄傲外别无忠忱。若能将其部署于执政官（Archon）左右，便可拥有一支为我们私人效力的无敌之师！"
+ found_varangian_guard_decision_tooltip:0 "$found_varangian_guard_decision$"
+ found_varangian_guard_decision_confirm:0 "开始招募"
+ unlocked_varangian_guard_desc:0 "为[GetTitleByKey('h_tevinter').GetName]解锁[court_position|E]$akolouthos_court_position$与[GetMaA('imperial_templars').GetName][men_at_arms|E]。"
+ unlocked_varangian_guard_desc_tt:0 "帝国圣殿骑士创立"

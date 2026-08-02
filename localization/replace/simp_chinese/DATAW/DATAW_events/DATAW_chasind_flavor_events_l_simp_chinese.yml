@@ -1,0 +1,12 @@
+﻿l_simp_chinese:
+ DATAW_chasind_flavor_travel.1.t:0 "一场争论"
+ DATAW_chasind_flavor_travel.1.a:0 "[angry_mareschois_man.GetFirstNameNoTooltip]言之有理。马雷斯乔瓦人是奥莱文化锦绣图景之一部。"
+ DATAW_chasind_flavor_travel.1.b:0 "我赞同[angry_mareschois_man_1.GetFirstNameNoTooltip]。马雷斯乔瓦人更像西里安人，而非奥莱人。"
+ DATAW_chasind_flavor_travel.1.c:0 "协议定可开启。"
+ DATAW_chasind_flavor_travel.1.d:0 "此皆主观之见。有何分别？"
+ DATAW_chasind_flavor_travel.1.orlesian_vassals:0 "每位奥莱附庸"
+ DATAW_chasind_flavor_travel.1.mareschois_vassals:0 "每位马雷斯乔瓦附庸"
+ DATAW_chasind_flavor_travel.1.orlesian_and_mareschois_vassals:0 "每位奥莱与马雷斯乔瓦附庸"
+ DATAW_chasind_flavor_travel.1.c.good:0 "我的论辩颇具说服力"
+ DATAW_chasind_flavor_travel.1.c.bad:0 "我的论辩尚显不足"
+ DATAW_chasind_flavor_travel.1.bad.toast:0 "你未能说服两方"

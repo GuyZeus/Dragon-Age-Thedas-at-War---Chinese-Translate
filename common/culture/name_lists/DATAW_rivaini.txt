@@ -1,0 +1,221 @@
+name_list_rivaini = {
+
+	cadet_dynasty_names = {
+		"dynn_Adgaz"
+		"dynn_Alonso"
+		"dynn_Alvarado"
+		"dynn_Alvarez_de_Afsaana"
+		"dynn_Arias"
+		"dynn_Arvale"
+		"dynn_Barragan"
+		"dynn_Barrientos"
+		"dynn_Berasa"
+		"dynn_Bermudez"
+		"dynn_Cabeza_de_Vaca"
+		"dynn_Camundo"
+		{ "dynnp_de" "dynn_Afsaana" }
+		{ "dynnp_de" "dynn_Aysleigh" }
+		{ "dynnp_de" "dynn_Dairsmuid" }
+		{ "dynnp_de" "dynn_Granada" }
+		{ "dynnp_de" "dynn_Llomerryn" }
+		{ "dynnp_de" "dynn_Seere" }
+		"dynn_Diaz"
+		"dynn_Episcopus"
+		"dynn_Feijoo"
+		"dynn_Fernandez"
+		"dynn_Furtado"
+		"dynn_Gallego"
+		"dynn_Gelmirez"
+		"dynn_Gundesteiz"
+		"dynn_Gutierrez"
+		"dynn_Helias"
+		"dynn_Huracan"
+		"dynn_Icaza"
+		"dynn_Laidir"
+		"dynn_Lainez"
+		"dynn_Lopez"
+		"dynn_Maldonado"
+		"dynn_Manrique"
+		"dynn_Martinez_de_Llomerryn"
+		"dynn_Martin"
+		"dynn_Maulrich"
+		"dynn_Mejia"
+		"dynn_Menendez"
+		"dynn_Muniz"
+		"dynn_Munoz"
+		"dynn_Pelaez"
+		"dynn_Perez"
+		"dynn_Poole"
+		"dynn_Ponce_de_Seere"
+		"dynn_Ramirez"
+		"dynn_Revaud"
+		"dynn_Ritzinger"
+		"dynn_Rodriguez"
+		"dynn_Ruiz"
+		"dynn_Sabol"
+		"dynn_Sanchez"
+		"dynn_Sawyer"
+		"dynn_Tesoro"
+		"dynn_Treviento"
+		"dynn_Trillo_de_las_Aysleigh"
+		"dynn_Venegas"
+		"dynn_Wolf"
+	}
+
+	dynasty_names = {
+		"dynn_Adgaz"
+		"dynn_Alonso"
+		"dynn_Alvarado"
+		"dynn_Alvarez_de_Afsaana"
+		"dynn_Arias"
+		"dynn_Arvale"
+		"dynn_Barragan"
+		"dynn_Barrientos"
+		"dynn_Berasa"
+		"dynn_Bermudez"
+		"dynn_Cabeza_de_Vaca"
+		"dynn_Camundo"
+		{ "dynnp_de" "dynn_Afsaana" }
+		{ "dynnp_de" "dynn_Aysleigh" }
+		{ "dynnp_de" "dynn_Dairsmuid" }
+		{ "dynnp_de" "dynn_Granada" }
+		{ "dynnp_de" "dynn_Llomerryn" }
+		{ "dynnp_de" "dynn_Seere" }
+		"dynn_Diaz"
+		"dynn_Episcopus"
+		"dynn_Feijoo"
+		"dynn_Fernandez"
+		"dynn_Furtado"
+		"dynn_Gallego"
+		"dynn_Gelmirez"
+		"dynn_Gundesteiz"
+		"dynn_Gutierrez"
+		"dynn_Helias"
+		"dynn_Huracan"
+		"dynn_Icaza"
+		"dynn_Laidir"
+		"dynn_Lainez"
+		"dynn_Lopez"
+		"dynn_Maldonado"
+		"dynn_Manrique"
+		"dynn_Martinez_de_Llomerryn"
+		"dynn_Martin"
+		"dynn_Maulrich"
+		"dynn_Mejia"
+		"dynn_Menendez"
+		"dynn_Muniz"
+		"dynn_Munoz"
+		"dynn_Pelaez"
+		"dynn_Perez"
+		"dynn_Poole"
+		"dynn_Ponce_de_Seere"
+		"dynn_Ramirez"
+		"dynn_Revaud"
+		"dynn_Ritzinger"
+		"dynn_Rodriguez"
+		"dynn_Ruiz"
+		"dynn_Sabol"
+		"dynn_Sanchez"
+		"dynn_Sawyer"
+		"dynn_Tesoro"
+		"dynn_Treviento"
+		"dynn_Trillo_de_las_Aysleigh"
+		"dynn_Venegas"
+		"dynn_Wolf"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			厄斯厄尔尔厄德 阿尔阿恩奥 阿尔夫阿尔阿德奥 阿姆阿德奥尔 阿尔姆阿克 阿尔恩奥尔德
+			克阿德 克阿斯阿夫伊尔 克厄尔斯奥
+			厄尔尔阿德奥 厄斯阿尔
+			弗厄尔伊普 
+			格伊尔 
+			赫阿尔翁 赫厄尔奥尔德
+			吉艾姆 吉伊姆 吉伊姆厄恩奥 吉奥恩阿斯
+			克埃尔 
+			亚恩特奥 伊尼阿尔德奥 伊尔伊阿斯 
+			尔阿克赫尔安 尔阿尔奥 尔耶恩德尔奥 尔乌德伊克 尔韦斯 
+			姆阿尔厄斯 姆阿尔特因 姆阿特厄奥 姆赫厄姆厄特 
+			奥斯伊夫厄尔 
+			尔阿弗 尔阿姆奥斯 尔厄恩阿特乌斯 尔乌伊 
+			斯厄夫厄尔安
+			特阿德厄斯 特伊姆厄特伊
+			夫厄尔阿斯奥 
+			沃奥尔弗 
+		}
+		1 = { #Filler names
+			阿尔弗奥恩斯奥 阿尔奥恩斯奥 阿尔夫阿尔 阿尔夫阿尔奥 安德厄斯 安斯乌尔 安特奥恩伊恩奥 阿尔亚斯 
+			布厄恩伊特奥 布厄尔厄恩格乌厄尔 布厄尔姆乌德奥 布厄尔恩阿尔德奥 
+			德耶格奥 德奥姆伊恩格奥 
+			恩尔伊夸 厄斯厄布安 
+			弗阿德伊夸 弗厄尔恩安 弗厄尔恩安德奥 弗韦尔阿 
+			格阿尔克亚 格厄尔阿尔德奥 格奥姆厄兹 格奥恩兹阿尔奥 格韦利恩 格韦利厄尔姆奥 格乌特耶尔 
+			赫厄尔姆厄恩厄格伊尔德奥 
+			吉乌安 
+			尔安 尔奥普 尔奥尔恩兹奥 
+			姆安尔伊夸 姆阿恩乌厄尔 姆厄恩厄恩德奥 姆乌恩伊奥 
+			恩乌恩奥 
+			奥尔德奥恩奥 奥斯奥尔约 奥夫厄克奥 
+			普厄德奥 普厄尔阿伊奥 普厄尔奥 普奥恩克 
+			尔艾姆温德奥 尔阿姆伊尔奥 尔阿姆翁 尔奥德伊格奥 
+			斯阿尔夫阿德奥尔 斯安什奥 塞巴斯蒂安 斯伊姆翁 斯韦尔奥 
+			特厄利奥 特厄奥布阿尔德奥 
+			夫厄尔阿 夫厄利伊德奥 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿格阿特阿 阿尔斯亚恩阿 安恩阿姆阿尔亚 阿什阿
+			布厄利阿克阿尔 布厄利阿德奥恩阿
+			克阿尔姆恩 
+			德阿恩伊厄尔阿 
+			弗安克厄斯阿
+			格厄恩伊斯 
+			伊斯阿布厄尔 伊莎贝拉 
+			尔乌克亚 
+			姆厄尔因德阿尔阿赫 姆厄尔伊恩 姆伊尔阿布厄尔
+			恩伊恩阿 恩伊尔伊 
+			尔伊夫厄利阿 罗万
+			斯安德伊恩厄 斯奥尔 
+			特阿伊阿恩阿 
+			薇薇安
+		}
+		1 = { #Filler names
+			阿尔德奥恩兹阿 阿尔德瓦尔阿 阿尔伊克亚 安德厄尔克u伊恩阿 安德厄格奥特奥 阿尔阿格奥恩特 阿尔格伊尔奥 
+			布耶特伊兹 布厄恩伊特阿 布厄尔厄恩格乌厄尔阿 布安克阿 布伊格伊德阿 
+			克阿特阿尔伊恩阿 克奥恩斯特安兹阿 克伊斯伊恩阿 
+			德韦恩阿 德乌尔克 
+			厄尔夫伊尔阿 厄尔姆厄恩格阿尔德阿 厄尔姆厄斯因德阿 厄斯奥恩兹阿 厄斯厄弗阿恩伊阿 厄尔阿尔亚 厄夫阿 艾尔奥 
+			弗阿姆乌尔阿 弗奥恩伊尔德 
+			格奥德伊恩阿 格奥特奥 格奥特乌德阿 格韦恩阿 格乌伊奥姆阿尔 格乌斯约 
+			伊恩厄斯 
+			吉伊姆厄恩阿 吉瓦恩阿 
+			尔厄奥恩奥尔 
+			姆阿弗阿尔德阿 姆阿尔格阿尔伊特阿 姆阿尔亚 姆阿尔伊恩阿 姆阿尔克u厄斯阿 姆阿伊奥尔 姆恩克亚 姆伊尔亚 姆乌恩伊阿 姆乌恩伊阿德奥恩阿  
+			奥恩厄克阿 
+			斯安什阿 
+			特厄尔厄斯阿 特奥德阿 
+			乌尔阿克阿 
+			夫厄尔阿斯伊特阿 夫约尔安特 夫伊斯克尔阿夫阿尔阿 
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_slaughterers" }
+		{ name = "mercenary_company_band_of_the_brigand_emperor" }
+	}
+}

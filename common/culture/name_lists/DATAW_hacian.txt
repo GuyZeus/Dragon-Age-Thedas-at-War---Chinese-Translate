@@ -1,0 +1,457 @@
+name_list_ansburisch = {
+
+	cadet_dynasty_names = {
+		"dynn_Aurum"
+		"dynn_Ashwell"
+		"dynn_Cavin"
+		"dynn_Mallorick"
+		"dynn_Sulzbacher"
+		"dynn_Thornton"
+		"dynn_Weinman"
+		"dynn_De_Graeff" #<-- Beginning of the add-on names
+		"dynn_Groth"
+		"dynn_Cirksena"
+		"dynn_Munthe"
+		"dynn_Hoving"
+		"dynn_Kuiper"
+	}
+
+	dynasty_names = {
+		"dynn_Aurum"
+		"dynn_Ashwell"
+		"dynn_Cavin"
+		"dynn_Mallorick"
+		"dynn_Sulzbacher"
+		"dynn_Thornton"
+		"dynn_Weinman"
+		"dynn_De_Graeff" #<-- Beginning of the add-on names
+		"dynn_Groth"
+		"dynn_Cirksena"
+		"dynn_Munthe"
+		"dynn_Hoving"
+		"dynn_Kuiper"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			布安 
+			克阿德奥尔 
+			吉奥尔恩 
+			尔韦德厄格 
+			姆阿特特赫亚斯 
+			普厄尔克伊夫阿尔 
+			沃伊尔赫厄尔姆 
+		}
+		1 = { #Filler names
+		阿德伊阿厄恩 阿尔布尔厄克赫特 阿尔沃因 阿姆布尔乌斯 安特奥翁 阿尔恩奥尔德 阿尔恩乌尔弗 布阿尔德厄尔伊克 布阿尔恩德 布阿尔恩厄尔德 布阿尔特奥尔奥姆厄斯
+		布阿夫奥 布厄尔特奥尔德 布乌德厄沃伊吉恩 克厄斯 克阿厄乌沃厄尔特 德厄夫伊特 德阿姆厄斯 德耶德厄尔伊克 德伊尔克 德乌沃 厄德乌阿尔 厄格姆温德 厄克布厄尔特
+		厄姆奥 厄恩格厄尔布尔厄克赫特 弗伊尔伊斯 弗奥尔伊斯 弗奥尔布厄尔特 弗安斯 弗厄德厄尔伊克 格厄尔阿尔 格厄尔奥尔特 格厄尔乌尔弗
+		格厄尔伊特 格伊吉斯布尔厄克赫特 格伊斯厄尔布厄尔特 格奥德弗尔耶德 格奥德斯克赫阿尔克 格奥兹厄沃伊吉恩 格韦吉 格沃伊吉德 赫恩德伊克 赫厄尔姆安 赫乌布厄尔特
+		赫乌格奥 伊吉斯布尔安德 伊吉斯布尔厄克赫特 吉阿克奥 吉阿克奥布 吉安 克阿尔厄尔 克奥厄恩尔阿阿德
+		克伊斯奥弗 尔阿姆厄尔特 尔奥德厄沃伊吉克 尔乌德厄沃伊吉恩 尔乌特布厄尔特 尔乌斯阿尔 姆厄尔特伊吉恩 姆阿尔克u阿尔特 恩伊克厄斯
+		奥尔伊夫耶 奥特奥 奥特因 奥恩奥 普耶特厄尔 尔厄伊恩阿厄尔德 尔厄伊恩奥乌德 尔厄格伊恩阿尔 尔奥布厄克赫特 尔奥布厄尔特 尔奥德乌尔弗
+		尔奥厄尔奥弗 尔奥尔安德 尔乌特格厄尔 斯厄布阿斯伊阿厄恩 斯伊克奥 斯伊姆翁 斯厄夫恩 斯艾恩 斯厄奥德奥尔弗 沃厄尔尔阿姆 沃阿尔特厄尔
+		沃伊什厄尔 沃伊利厄姆 沃奥尔弗阿尔 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿姆阿尔亚 
+			姆阿尔伊恩阿 
+			斯乌斯安恩阿 
+			斯阿尔亚 
+		}
+		1 = { #Filler names
+		阿德阿 阿德厄尔阿 阿德厄尔赫埃德 厄克赫特 阿格厄特 阿尔埃德 阿尔伊吉斯 阿尔伊克恩 安恩阿 安恩厄尔耶斯 布阿德厄尔奥格 布阿夫阿 布耶特伊吉斯 布厄恩厄德伊克特阿
+		布安克阿 布安克厄弗奥尔 克厄克伊尔伊 克伊耶 克阿尔阿 克厄姆恩特亚 厄尔伊斯阿布厄斯 厄利伊吉恩奥尔 厄姆阿 厄尔姆伊恩格阿尔德 弗恩恩
+		弗伊尔伊普阿 弗伊德阿 格伊尔特尔乌德 格厄尔德阿 格奥德伊尔阿 赫阿德乌沃伊吉恩 赫厄尔厄恩阿 赫厄尔尔因德阿 赫伊利伊格奥恩德阿 伊德 伊姆阿格伊恩阿 伊尔厄恩厄 伊斯阿布埃尔 尤德伊斯
+		吉阿克奥布阿 吉阿克奥布伊吉恩 吉阿斯因恩 吉奥赫安恩阿 吉奥尔安德阿 吉乌尔亚恩阿 吉乌特 克阿特赫尔伊吉恩 克阿特耶恩 尔耶德因 尔伊斯厄布厄特 姆阿克赫特厄尔特 姆阿尔格阿尔厄特阿
+		姆阿尔亚 姆阿斯伊尔德 奥德阿 奥德厄尔特 奥尔因德 奥恩阿 普耶特厄尔恩埃尔 尔艾恩伊尔德 斯安恩 斯伊格厄尔德阿 斯奥弗耶 斯安赫伊尔德伊斯 斯厄特布乌尔格阿 沃阿尔特尔乌德
+		沃伊尔阿 沃恩德厄尔姆奥厄特 沃恩恩阿 沃伊利厄姆伊恩厄 伊奥恩厄弗伊吉 伊夫奥讷 兹奥厄特 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_of_the_brabancon_wolf" coat_of_arms = "mc_company_of_the_brabancon_wolf" }
+		{ name = "mercenary_company_flemish_band" }
+		{ name = "mercenary_false_earls_company" }
+	}
+}
+name_list_marsk = {
+
+	cadet_dynasty_names = {
+		"dynn_Rainier"
+		"dynn_Sorrell"
+		"dynn_Abdena"  #<-- Beginning of the add-on names
+		"dynn_Allena"
+		"dynn_Andringa"
+		"dynn_Bauwenga"
+		"dynn_Beninga"
+		"dynn_Boltinge"
+		"dynn_Botta"
+		"dynn_Buning"
+		"dynn_Butzel"
+		"dynn_Cammingha"
+		"dynn_Cirksema"
+		"dynn_Clant"
+		"dynn_Coenders"
+		"dynn_Cordinghe"
+		"dynn_Dives"
+		"dynn_Ewsum"
+		"dynn_Folkerdinga"
+		"dynn_Gaykema"
+		"dynn_Ghetzerka"
+		"dynn_Gockinga"
+		"dynn_Goltraven"
+		"dynn_Haijkama"
+		"dynn_Harting"
+		"dynn_Heddama"
+		"dynn_Hedegu"
+		"dynn_Hedinge"
+		"dynn_Hornada"
+		"dynn_Hornekingh"
+		"dynn_Houwerda"
+		"dynn_Huginge"
+		"dynn_Huninga"
+		"dynn_Huwenga"
+		"dynn_Idzarda"
+		"dynn_Ildsisma"
+		"dynn_Jarges"
+		"dynn_Kalemere"
+		"dynn_Kater"
+		"dynn_Korenporta"
+		"dynn_Kote"
+		"dynn_Lewe"
+		"dynn_Manninga"
+		"dynn_Martena"
+		"dynn_Meckema"
+		"dynn_Mernseta"
+		"dynn_Niding"
+		"dynn_Oenema"
+		"dynn_Omken"
+		"dynn_Ommeloop"
+		"dynn_Onsta"
+		"dynn_Papinge"
+		"dynn_Poder"
+		"dynn_Pol"
+		"dynn_Popinghe"
+		"dynn_Potens"
+		"dynn_Reding"
+		"dynn_Remian"
+		"dynn_Rengers"
+		"dynn_Rickwardsma"
+		"dynn_Ripperda"
+		"dynn_Rodmersma"
+		"dynn_Schulte"
+		"dynn_Serda"
+		"dynn_Sickinge"
+		"dynn_Spegel"
+		"dynn_Stickel"
+		"dynn_Suanckerus"
+		"dynn_Swaneke"
+		"dynn_Tayingha"
+		"dynn_Tiddinga"
+		"dynn_Tjarksena"
+		"dynn_Ukena"
+		"dynn_Umbelap"
+		{ "dynnp_van" "dynn_Hambleton" }
+		"dynn_Wiemken"
+	}
+
+	dynasty_names = {
+		"dynn_Rainier"
+		"dynn_Sorrell"
+		"dynn_Abdena"  #<-- Beginning of the add-on names
+		"dynn_Allena"
+		"dynn_Andringa"
+		"dynn_Bauwenga"
+		"dynn_Beninga"
+		"dynn_Boltinge"
+		"dynn_Botta"
+		"dynn_Buning"
+		"dynn_Butzel"
+		"dynn_Cammingha"
+		"dynn_Cirksema"
+		"dynn_Clant"
+		"dynn_Coenders"
+		"dynn_Cordinghe"
+		"dynn_Dives"
+		"dynn_Ewsum"
+		"dynn_Folkerdinga"
+		"dynn_Gaykema"
+		"dynn_Ghetzerka"
+		"dynn_Gockinga"
+		"dynn_Goltraven"
+		"dynn_Haijkama"
+		"dynn_Harting"
+		"dynn_Heddama"
+		"dynn_Hedegu"
+		"dynn_Hedinge"
+		"dynn_Hornada"
+		"dynn_Hornekingh"
+		"dynn_Houwerda"
+		"dynn_Huginge"
+		"dynn_Huninga"
+		"dynn_Huwenga"
+		"dynn_Idzarda"
+		"dynn_Ildsisma"
+		"dynn_Jarges"
+		"dynn_Kalemere"
+		"dynn_Kater"
+		"dynn_Korenporta"
+		"dynn_Kote"
+		"dynn_Lewe"
+		"dynn_Manninga"
+		"dynn_Martena"
+		"dynn_Meckema"
+		"dynn_Mernseta"
+		"dynn_Niding"
+		"dynn_Oenema"
+		"dynn_Omken"
+		"dynn_Ommeloop"
+		"dynn_Onsta"
+		"dynn_Papinge"
+		"dynn_Poder"
+		"dynn_Pol"
+		"dynn_Popinghe"
+		"dynn_Potens"
+		"dynn_Reding"
+		"dynn_Remian"
+		"dynn_Rengers"
+		"dynn_Rickwardsma"
+		"dynn_Ripperda"
+		"dynn_Rodmersma"
+		"dynn_Schulte"
+		"dynn_Serda"
+		"dynn_Sickinge"
+		"dynn_Spegel"
+		"dynn_Stickel"
+		"dynn_Suanckerus"
+		"dynn_Swaneke"
+		"dynn_Tayingha"
+		"dynn_Tiddinga"
+		"dynn_Tjarksena"
+		"dynn_Ukena"
+		"dynn_Umbelap"
+		{ "dynnp_van" "dynn_Hambleton" }
+		"dynn_Wiemken"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			斯奥姆 斯奥姆阿斯 
+		}
+		1 = { #Filler names
+			阿德厄尔布尔伊克 艾特厄特 阿尔德格伊斯 奥德乌尔弗 阿乌乌特厄特 阿夫因 阿夫奥 阿夫乌克奥 阿夫乌特厄特 
+			布阿夫奥 布恩特厄特 布厄尔恩赫阿尔 布厄克乌尔弗 布伊斯乌尔弗 布温赫阿尔 布乌布奥 布奥伊奥 
+			厄德乌尔弗 厄格伊尔德厄格 埃尔布厄尔恩 埃尔赫厄尔德 埃尔乌尔弗 埃尔沃阿尔 厄尔德埃 厄尔德厄尔德 厄尔赫阿尔 厄恩格伊尔布阿尔德 恩赫阿尔 恩特厄特 厄斯乌尔弗 厄乌伊特厄特 
+			弗伊斯乌恩阿斯 
+			格厄尔德乌尔弗 格厄尔特厄特 格厄尔布阿尔德 格厄尔布尔安德 格厄尔布尔乌赫特 格厄尔德厄格 格厄尔阿尔 格厄尔奥尔德 格厄尔乌尔弗 格厄尔沃阿尔 格奥斯 
+			赫阿布奥 赫阿尔因 赫阿斯乌沃阿尔 赫阿特奥 赫厄布厄特厄特 赫厄尔伊布阿德 赫厄斯厄尔 赫奥布厄尔恩 赫奥伊特厄特 赫尔奥斯阿尔 赫尔奥特阿尔 
+			吉乌沃 
+			尔亚弗特厄特 尔尤德布阿德 尔尤德布阿尔德 尔尤吉厄尔 尔尤吉奥德 尔尤德乌尔弗 尔尤德阿尔 尔尤普奥 尔乌布伊克奥 
+			姆阿尼乌斯 姆厄格因布阿赫特 姆厄格因赫阿尔 姆厄格伊恩乌尔弗 姆安特厄特 姆恩布奥尔德 姆恩弗伊德 姆厄恩格厄尔 姆恩赫阿尔 姆恩赫奥尔德 姆厄恩伊克奥 姆恩特厄特 姆恩沃阿尔 姆厄尔乌尔弗 
+			姆伊格因沃阿尔 
+			恩奥斯厄尔伊 
+			奥克奥 奥德奥 奥斯阿斯 奥斯奥特 
+			普奥普厄特厄特 普奥普奥 
+			尔厄德厄格 尔安耶 尔阿乌阿恩特厄特 尔厄德布阿德 尔厄格因赫阿尔 尔安布厄尔恩 尔恩赫阿尔 尔恩沃阿尔 尔伊克厄弗 尔伊克沃伊 尔奥德布厄尔恩 
+			斯阿克奥 斯阿尔阿克奥 斯伊布奥德 斯伊布阿赫特 斯伊德埃 斯伊克克 斯伊尔厄弗 斯伊沃阿尔 斯伊沃伊 斯吉奥厄尔德 斯伊茨 
+			特阿克奥 特阿德阿克奥 特阿德奥 斯安克沃阿尔 斯安克布厄尔恩 斯亚德布奥尔德 斯亚德布尔温德 斯亚德伊 斯亚德厄尔德 斯亚德乌尔弗 斯亚德阿尔 斯亚德伊 斯耶德奥尔德 
+			斯奥恩克尔伊克 
+			沃阿姆阿尔德 沃厄恩伊恩格 沃恩特厄特 沃伊布阿德 沃伊布阿赫特 沃伊布温德 沃伊弗特厄特 沃伊格布阿尔德 沃伊格厄尔德 沃伊赫阿尔 沃伊尔布尔安德 沃伊尔克奥 沃伊尔特厄特 沃乌尔弗恩奥斯 
+			伊格奥 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			尔伊德伊 
+		}
+		1 = { #Filler names
+			阿尔厄布厄尔恩阿 阿尔厄恩阿 阿尔艾德伊斯 阿尔尔厄特耶尔恩 阿姆阿尔布乌尔格阿 阿姆厄尔格埃尔 阿特格赫阿尔德伊斯 阿乌厄 阿乌厄斯奥厄特 
+			布阿德厄尔奥格恩 布阿乌阿 布厄尔特阿 布厄特 布厄格赫尔恩特 布温德奥恩伊斯 
+			德伊厄乌沃克 德乌沃恩 
+			安格厄尔亚德伊斯 厄尔伊德伊斯 厄尔克 厄姆格厄尔布厄尔恩阿 厄尔克恩尔阿德伊斯 厄尔姆厄格阿尔德伊斯 厄斯阿 
+			弗厄姆克 弗恩恩阿 弗奥尔克u伊 
+			格厄尔布乌尔格伊斯 格厄尔阿 格奥德厄尔德 
+			赫阿德厄沃伊格伊斯 赫埃克 赫厄尔斯厄沃因德伊斯 赫奥德伊恩厄 
+			伊姆阿 伊姆斯奥厄特 因克阿 伊特斯布乌尔格伊斯 
+			吉厄尔特斯吉 
+			尔厄恩伊尔德伊斯 尔耶德厄尔德 尔尤德布乌尔格伊斯 尔乌特格赫阿尔德伊斯 尔伊斯 
+			姆艾克 姆阿尔埃克 姆埃特 姆因克 
+			恩耶恩克 
+			尔恩恩阿尔德阿 
+			夫奥克沃伊伊弗 
+			沃恩德厄尔姆奥德伊斯 沃耶布克 沃奥布 
+			伊德阿 伊姆厄克伊恩厄 
+		}
+	}
+
+	dynasty_of_location_prefix = "dynnp_van"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_of_the_brabancon_wolf" coat_of_arms = "mc_company_of_the_brabancon_wolf" }
+		{ name = "mercenary_company_flemish_band" }
+		{ name = "mercenary_false_earls_company" }
+	}
+}
+name_list_wycomean = {
+
+	cadet_dynasty_names = {
+		"dynn_Antoine"
+		"dynn_Bentivoglio"
+		"dynn_Colombo"
+		"dynn_Malatesta"
+		"dynn_Moneta"
+		"dynn_Obertenghi"
+		"dynn_Pico_di_Mirandola"
+		{ "dynnp_de" "dynn_Wycome" }
+	}
+
+	dynasty_names = {
+		"dynn_Antoine"
+		"dynn_Adorno"
+		"dynn_Aleramo"
+		"dynn_Ariosti"
+		"dynn_Avogadro"
+		"dynn_Badoer"
+		"dynn_Beccaria"
+		"dynn_Boccadelli"
+		"dynn_Boccanegra"
+		"dynn_Caccianemici"
+		"dynn_Cambiano"
+		"dynn_Campofregoso"
+		"dynn_CavalcabO_"
+		"dynn_Cipolla"
+		"dynn_Clavelli"
+		"dynn_Colleoni"
+		"dynn_Condulmer"
+		"dynn_Coniolo"
+		"dynn_Cornaro"
+		"dynn_Crivelli"
+		"dynn_Crispo"
+		"dynn_Cybo"
+		"dynn_Dandolo"
+		"dynn_Defuseh"
+		"dynn_Delfino"
+		"dynn_Faliero"
+		"dynn_Foscaro"
+		"dynn_Gattilusio"
+		"dynn_Ghisi"
+		"dynn_Gonzaga"
+		"dynn_Gozzadini"
+		"dynn_Gradenigo"
+		"dynn_Grasso"
+		"dynn_Graziano"
+		"dynn_Guerrazzi"
+		"dynn_Lancia"
+		"dynn_Loredano"
+		"dynn_Maggi"
+		"dynn_Manini"
+		"dynn_Mocenigo"
+		"dynn_Navigajoso"
+		"dynn_Ordelaffo"
+		"dynn_Paganelli"
+		"dynn_Pepoli"
+		"dynn_Pescatore"
+		"dynn_Pettiti"
+		"dynn_Pintus"
+		"dynn_Polentano"
+		"dynn_Polo"
+		"dynn_Scrovegni"
+		"dynn_Sfondrati"
+		"dynn_Sforza"
+		"dynn_Sommariva"
+		"dynn_Soranzo"
+		"dynn_Steno"
+		"dynn_Taparelli"
+		"dynn_Terzi"
+		"dynn_Tiepolo"
+		"dynn_Tizzone"
+		"dynn_Togliatti"
+		"dynn_Torelli"
+		"dynn_Traversari"
+		"dynn_Turati"
+		"dynn_Valenti"
+		"dynn_Velate"
+		"dynn_Ventimiglia"
+		"dynn_Visconti"
+		"dynn_Vistarini"
+		"dynn_Zaccaria"
+		"dynn_Zanardelli"
+		"dynn_Zoagli"
+		"dynn_Zorzi"
+        { "dynnp_de" "dynn_Wycome" }
+	}
+
+	male_names = {
+		阿德阿尔布厄尔特奥 阿尔布厄尔特奥 阿尔布厄尔特奥-阿兹兹奥 阿尔德奥布安德伊恩奥 阿尔厄尔阿姆奥 阿尔厄斯安德奥 阿姆布尔奥格约 阿姆厄德厄奥 安德耶 安斯阿尔约 安斯厄尔姆奥 安特厄尔约 安特奥恩约 阿尔德伊克伊恩奥
+		阿尔德伊兹兹奥恩 阿尔德奥伊恩奥 阿兹兹奥 阿兹兹奥恩 布厄尔恩阿布奥_ 布阿尔特奥尔奥姆厄奥 布厄恩厄德厄特奥 布厄尔厄恩格阿尔约 布厄尔恩阿尔德奥 布厄尔恩阿尔德伊恩奥 布厄尔特奥尔德奥 布亚格约 布奥恩克奥恩特 布奥恩伊弗阿克约
+		布奥恩伊弗阿兹约 布奥斯奥 布乌尔格奥恩德奥 克阿尔尔奥 克奥尔阿德奥 德阿德奥 德阿姆亚恩奥 德厄姆厄特约 德奥姆厄恩伊克奥 厄姆阿恩乌厄尔 厄姆尔伊克奥 恩尔伊克奥 厄尔伊普安德奥 厄夫厄尔阿尔德奥 弗厄德厄尔伊格奥 弗伊尔伊普奥
+		弗奥尔克奥 弗安克厄斯奥 弗厄斯奥 格阿尔耶兹兹奥 格安德奥尔弗奥 格奥斯布厄尔特奥 格厄尔阿尔德奥 格伊布厄尔特奥 格亚克奥姆奥 格亚克奥普奥 格约尔格约 格约夫安恩伊 格伊尔奥尔阿姆奥 格伊斯厄尔布厄尔特奥 格尤尔约
+		格奥特厄弗厄德奥 格乌格耶尔姆奥 格韦德奥 尔阿姆厄尔特奥 尔安弗安克奥 尔厄奥 尔尤德弗尔厄德奥 尔奥德奥夫伊克奥 尔奥尔恩兹奥 尔乌什厄特奥 尔乌什伊恩奥 尔韦格伊 姆安弗厄德奥 姆阿尔特伊恩奥 姆阿斯伊姆伊尔亚恩奥
+		姆阿特厄奥 姆伊什厄尔 姆奥恩特厄弗厄尔特尔阿恩奥 姆奥尔韦利奥 恩阿普奥尔厄奥恩 恩伊克奥尔奥_ 奥布厄尔特奥 奥布伊兹兹奥 奥德阿尔尔伊克奥 奥德奥恩 奥德奥尔德奥 奥普伊兹兹伊恩奥 奥特奥恩 奥斯伊斯约 普阿格阿恩奥
+		普阿利奥德伊恩奥 普安德奥尔弗奥 普阿奥尔奥 普耶特奥 普约 尔艾姆奥恩德奥 尔阿姆阿尔德奥 尔阿恩伊厄尔伊 尔阿恩伊厄尔奥-伊奥阿恩恩厄斯 尔伊克阿尔德奥 尔伊恩阿尔德奥 尔伊普安德奥 尔奥布厄尔特奥 尔奥德奥尔弗奥 尔乌格耶尔奥
+		斯厄弗阿恩奥 乌布阿尔德奥 乌德阿尔尔伊克奥 乌格奥尔伊恩奥 斯阿尔伊恩格乌厄尔阿 斯厄布阿斯亚恩奥 斯伊格伊弗厄德奥 斯伊格伊恩奥尔弗奥 斯伊姆奥恩 特阿德厄奥 特厄奥布阿尔德奥 特厄奥德奥尔奥 特奥姆阿斯奥 乌格奥 乌格奥恩伊恩奥
+		夫伊尔弗尔厄德奥 夫因克恩兹奥 夫伊特奥尔约 沃阿尔弗尔厄德奥
+	}
+
+	female_names = {
+		阿布厄尔伊恩阿 阿德阿尔布厄尔特阿 阿德阿尔格伊斯阿 阿德厄尔艾德阿 阿德厄尔阿斯亚 阿德厄尔亚 阿德亚恩阿 阿格阿尔伊恩阿 阿尼厄斯 阿格奥斯伊恩阿 阿尔布伊恩阿 阿尔德阿 阿尔厄斯安德阿 阿尔弗奥恩斯伊恩阿 阿尔伊斯亚
+		阿尔奥伊斯亚 阿姆阿尔亚 阿姆布尔奥斯亚 阿恩阿斯阿斯亚 安恩阿 安特奥恩厄利阿 安特奥恩亚 阿尔格恩特伊恩阿 奥格乌斯阿 奥尔厄尔亚 奥斯伊尔亚 奥斯奥恩亚 布耶特伊克 布厄恩厄德厄特阿 布厄恩伊尔德
+		布厄尔厄恩伊克 布厄尔特阿 布亚恩克阿 布奥恩阿 布乌恩伊尔德 克阿姆伊利阿 克安德伊德阿 克阿尔阿克奥斯阿 克阿尔尔阿 克阿尔奥尔阿 克阿特厄尔伊恩阿 克厄克伊尔亚 克阿尔阿 克奥德亚 克奥尔因德阿 克奥特伊尔德
+		克奥恩斯特安兹阿 克奥尔恩厄尔亚 德厄尔因德阿 德奥尔阿 厄德阿 厄尔厄恩阿 厄尔厄奥恩奥尔阿 厄尔伊斯阿 厄尔伊斯阿布厄特阿 厄尔姆厄恩厄格伊尔德阿 厄德奥斯亚 厄格厄恩伊阿 弗奥斯阿 弗厄尔伊克亚 弗厄尔伊克伊特阿 弗伊尔伊普阿
+		弗伊尔奥姆厄恩阿 弗阿夫亚 弗奥尔阿 弗奥尔特乌恩阿特阿 弗奥斯阿 弗安克厄斯阿 弗奥伊兹兹阿 格亚克因特阿 格伊恩厄夫尔阿 格约夫安恩阿 格尤德伊特阿 格尤尔亚 格尤尔亚恩阿 格尤斯厄普阿 伊普奥尔伊特阿
+		伊斯阿布厄利阿 吉奥斯厄利阿 尔奥尔阿 尔阿夫伊恩伊阿 尔厄奥恩伊德 尔厄特伊兹亚 尔伊德亚 尔伊夫亚 尔奥德奥夫伊克阿 尔乌克亚 尔乌克伊恩厄特阿 尔乌克厄兹亚 姆阿德阿尔厄恩阿 姆阿尔克厄利阿 姆阿尔格赫厄尔伊特阿 姆阿尔亚
+		姆阿尔亚恩阿 姆阿尔耶特阿 姆阿尔特伊恩阿 姆阿特伊尔德阿 姆伊克厄尔阿 恩温兹亚 普阿奥尔阿 普阿特伊兹亚 尔厄恩阿特阿 尔伊克亚尔德阿 斯伊尔夫阿恩阿 斯奥弗亚 斯厄弗阿恩伊阿 特伊兹亚恩阿 特奥姆阿斯伊恩阿 夫阿尔恩特伊恩阿
+		夫约尔安特 夫伊尔格伊恩伊阿
+	}
+
+	dynasty_of_location_prefix = "dynnp_di"
+
+	patronym_prefix_male = "dynnpat_pre_di"
+	patronym_prefix_female = "dynnpat_pre_di"
+
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 30
+	mat_grf_name_chance = 10
+	father_name_chance = 25
+
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 20
+	mat_grm_name_chance = 40
+	mother_name_chance = 5
+
+	
+
+	mercenary_names = {
+		{ name = "mercenary_company_compagnia_di_san_giorgio" coat_of_arms = "mc_compagnia_di_san_giorgio" }
+		{ name = "mercenary_company_compagnia_della_stella" coat_of_arms = "mc_compagnia_della_stella" }
+		{ name = "mercenary_company_compagnia_del_cappalletto" }
+		{ name = "mercenary_company_compagnia_della_rosa" coat_of_arms = "mc_compagnia_della_rosa" }
+		{ name = "mercenary_company_condottiere_band" }
+	}
+}

@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ tradition_roman_legacy_name:2 "泰文特尔遗产"
+ tradition_roman_legacy_desc:2 "泰文特尔帝国的军事组织在此文化中仍记忆犹新。相较于征召兵，他们更青睐职业军队。"
+ tradition_female_only_inheritance_requirements:1 "你 必须 拥有 一 [GetFaithDoctrine('doctrine_gender_female_dominated').GetBaseName] [faith|E]"
+ culture_in_himalaya_desc:1 "（内容已移除）"

@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ hauterin_culture_event.0003.t:0 "荒野之声"
+ hauterin_culture_event.0003.desc:0 "在沙漠扎营后，我悄然离去，独自漫步。隐私乃统治者最大的奢侈，尤其当与扈从同行之时。星空之下，与荒野独处，我漫游至再也听不见营地声响之处。然而一声音不绝于缕。虽我不能懂，却清晰无误。那声音几似黄沙自身在向我低语。"
+ hauterin_culture_event.0003.a:0 "连[maker|E]的造物也宣示着[chant_of_light|E]。"
+ hauterin_culture_event.0003.b:0 "或许[dwarves|E]关于「磐石」之言，并不尽错。"
+ hauterin_culture_event.0003.c:0 "无为之念，徒劳而已。回营去。"
+ hauterin_cultural_acceptance_gain:0 "领悟磐石。"
+ hauterin_culture_event.0005.t:0 "天平倾斜"
+ hauterin_culture_event.0005.desc:0 "调试描述：马雷斯乔瓦统治者[mare.GetTitledFirstName]，夏瓦洛瓦统治者[chan.GetTitledFirstName]。"

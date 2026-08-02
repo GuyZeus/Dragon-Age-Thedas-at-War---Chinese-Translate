@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ DATAW_morreau_events.001.tit:0 "被窃取与蹂躏的故土"
+ DATAW_morreau_events.001.desc:0 "自西马尔家族末次统治蒙希马尔，已逾十载。自南境都城遭暗裔破城、又被精灵弃之不顾，西马尔家族便已绝嗣。如今，[house|E] [percivale.GetHouse.GetName]统治着第一神圣主教的诞生地，声言因当今[percivale.GetName]乃西马尔家族末代苗裔之一子，故与旧统治家族血缘最近。\n\n「可他们哪像[ROOT.Char.GetHouse.GetName]！」[jean.GetName]打断我的讲授，叫道。「奥雷利安家不过与西马尔家有杂血缘，而我们才是其后裔。我们是西马尔家族的支系，蒙希马尔真正的继承者，这城与城郊本凭出生之权属我。」\n\n虽我们已接受现状，但莫罗家族中确有许多人自觉被欺，渴盼重返那曾为我王朝之荣的城池。我见那青年眼中怒火混杂勇气。那是愿为一梦耗尽一生者的眼。"
+ DATAW_morreau_events.001.opt.a:0 "一步一步来，年轻人。"
+ DATAW_morreau_events.001.opt.a.tooltip:0 "赫迪内尔将把让收入羽翼之下，盼能引导他走向收复西马尔之道。"
+ DATAW_morreau_events.002.tit:0 "王朝光复"
+ DATAW_morreau_events.002.desc:0 "终于，第一神圣主教的诞生地落入[ROOT.Char.GetHouse.GetName]之手。[ROOT.Char.GetDynasty.GetName]真正的继承者，终统治这本应我等承袭的城。\n\n这仅是重夺蒙希马尔陷落前西马尔家族所居地位的第一步。终有一日，我们将重夺德奥文统治者的位子。但此刻，我们已收复西马尔家族的地位与家园，是时候重拾那闲置数十载的名号了。"
+ DATAW_morreau_events.002.opt.a:0 "我们重归西马尔了！"
+ DATAW_morreau_events.002.opt.a.tooltip:0 "你与你的直系后裔，归入西马尔家族。"

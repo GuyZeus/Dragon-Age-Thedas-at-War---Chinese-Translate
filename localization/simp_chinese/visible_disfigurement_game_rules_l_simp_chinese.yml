@@ -1,0 +1,6 @@
+﻿l_simp_chinese:
+ rule_disfigurement_visibility:0 "面具可见性"
+ setting_masks_off:0 "从不"
+ setting_masks_off_desc:0 "毁容的角色永远不戴面具。"
+ setting_masks_on:0 "罕见"
+ setting_masks_on_desc:0 "拥有相应特质、且为「王」或「皇帝」阶位的毁容角色可以戴面具。"

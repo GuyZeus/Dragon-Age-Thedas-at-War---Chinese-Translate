@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ ep3_laamps.5005.t:0 "一位虔诚的访客"
+ ep3_laamps.5005.samefaith:0 "此类人物在[ROOT.Char.GetFaith.GetAdjective]圈中广为人知。云游的布道者将[priest.GetFaith.HighGodName]的教诲传遍世界的每个角落。"
+ ep3_laamps.5005.difffaith:0 "或许是[ROOT.Char.GetFaith.PriestNeuter]，却绝非[ROOT.Char.GetFaith.GetAdjective]信仰的[ROOT.Char.GetFaith.PriestNeuter]，这点我看得出来。几名同道信徒也幡然醒悟，不自在地挪着脚步。"
+ ep3_laamps.5005.a:0 "我们正需要一位如此见多识广的[priest.GetWomanMan]……"
+ ep3_laamps.5005.a.success:0 "[priest.GetSheHe|U]答应稍作停留"
+ ep3_laamps.5005.a.failure:0 "[priest.GetSheHe|U]的谋划远不止营地于此"
+ ep3_laamps.5005.c.tt:0 "实在是没有足够的地方：我绝不会要我的随从为陌生者让出床榻！"
+ every_non_faith_follower:0 "每一个非[priest.GetFaith.GetAdjective]的[follower|E]"

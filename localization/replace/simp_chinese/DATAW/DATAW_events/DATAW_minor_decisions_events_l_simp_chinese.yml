@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ DATAW_minor_decision.0001.tit:0 "堪当此任之人"
+ DATAW_minor_decision.0001.desc:0 "看来我的邀约引来诸多老兵登门。剔除数名公然谎报资历者后，唯余三人令我们感兴趣：[veteran01.GetFullName]、[veteran02.GetFullName]与[veteran03.GetFullName]。三人皆具独到之能，抉择如今落于我手。"
+ DATAW_minor_decision.0001.opt.a:0 "我将招募[veteran01.GetName]。"
+ DATAW_minor_decision.0001.opt.b:0 "[veteran02.GetName]似是值得。"
+ DATAW_minor_decision.0001.opt.c:0 "[veteran03.GetName]，毋庸置疑。"
+ DATAW_minor_decision.0001.opt.d:0 "我谁也不选。"
+ martial_chivalry.6000.desc:0 "森林向来是宝贵的历练场。人人皆知，任何英勇骑士总在寻觅新冒险：暴虐的暴君、隐秘的审判、待援的无辜。\n\n我此前未曾探索过[church_province.GetTerrain.GetNameNoTooltip|l]的这一处；或许正因如此，这突现的废墟才宛如勇气的试炼。\n\n[ROOT.Char.GetFaith.HouseOfWorship]看来已被废弃数十年。蛛网取代了窗上的玻璃，断木成了新的长椅。我走近朽门时，几只鸟惊飞而去。"

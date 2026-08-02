@@ -1,0 +1,421 @@
+name_list_hasmalian = {
+
+		cadet_dynasty_names = {
+			"dynn_Srednogorski"
+			"dynn_Karvuna"
+			"dynn_Terter"
+			"dynn_Shishman"
+			"dynn_Struma"
+			"dynn_Asen"
+			"dynn_Delyan"
+			"dynn_Radomir"
+			"dynn_Kometopoulos"
+			"dynn_Mytzes"
+			"dynn_Tikh"
+			"dynn_Bardovka"
+			"dynn_Sliven"
+			"dynn_Terter"
+			"dynn_Bogoris"
+			"dynn_Slav"
+			"dynn_Hriz"
+			"dynn_Momtchil"
+			"dynn_Cherven"
+			"dynn_Marko"
+			"dynn_Fruzhin"
+			"dynn_Ermi"
+			"dynn_Hrabar"
+			"dynn_Exarch"
+			"dynn_Sigritsa"
+			"dynn_Chrysos"
+			"dynn_Komnene"
+			"dynn_Svetoslav"
+			"dynn_Palaeologus"
+			"dynn_Asanes"
+			"dynn_Komitopulov"
+		}
+	
+		dynasty_names = {
+			"dynn_Srednogorski"
+			"dynn_Karvuna"
+			"dynn_Terter"
+			"dynn_Shishman"
+			"dynn_Struma"
+			"dynn_Asen"
+			"dynn_Delyan"
+			"dynn_Radomir"
+			"dynn_Kometopoulos"
+			"dynn_Mytzes"
+			"dynn_Tikh"
+			"dynn_Bardovka"
+			"dynn_Sliven"
+			"dynn_Terter"
+			"dynn_Bogoris"
+			"dynn_Slav"
+			"dynn_Hriz"
+			"dynn_Momtchil"
+			"dynn_Cherven"
+			"dynn_Marko"
+			"dynn_Fruzhin"
+			"dynn_Ermi"
+			"dynn_Hrabar"
+			"dynn_Exarch"
+			"dynn_Sigritsa"
+			"dynn_Chrysos"
+			"dynn_Komnene"
+			"dynn_Svetoslav"
+			"dynn_Palaeologus"
+			"dynn_Asanes"
+			"dynn_Komitopulov"
+		}
+	
+	male_names = {
+		5 = { #Canon names
+			布伊克恩
+			尔伊恩德恩 
+		}
+		1 = { #Filler Bulgarian names
+		阿尔厄克斯伊伊 布阿尔因 布厄尔恩阿尔德因 布厄尔特阿尔安 布奥格奥尔伊斯 布奥尔伊尔 布奥兹伊德阿尔 布阿斯阿夫 德安 德约恩伊斯伊伊 德奥姆伊恩伊克 德阿格奥姆安 德阿格斯赫安 德尔兹伊斯阿夫 厄夫特伊姆伊伊 弗乌吉因 格厄尔姆安 格尔格乌尔 赫尔阿恩伊姆伊尔
+		伊奥阿克伊姆 伊夫安 吉厄尔奥尔伊姆 克阿尔奥吉安 克奥克厄尔吉 克奥兹姆阿 克厄斯伊姆伊尔 克乌尔因 尔吉乌布奥姆伊尔 尔吉乌特奥姆伊斯 姆阿尔克奥 姆伊赫艾尔 姆伊克伊克阿 姆伊尔奥斯阿夫 姆奥姆克赫伊尔 恩伊克奥尔阿 奥尼恩 普厄特阿尔
+		普伊吉厄兹德阿 尔阿德伊斯阿夫 尔阿德乌 斯阿夫阿 斯厄尔姆翁 斯阿夫阿克 斯奥伊姆伊尔 斯阿克伊姆伊尔 斯夫厄特伊斯阿夫 特奥姆伊斯阿夫 特尔普伊姆伊尔 夫阿斯伊尔伊伊 夫伊斯厄斯阿夫 夫尔阿德伊斯阿夫 夫奥吉恩奥姆伊尔 兹德厄斯阿夫
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+		尔伊斯布厄斯
+		}
+		1 = { #Filler Bulgarian names
+		阿尔厄克斯安德阿 阿尔厄克斯安德伊恩阿 布伊尔伊阿恩阿 布伊斯厄尔阿 布奥格德阿恩阿 布奥尼阿 布奥尔伊斯阿夫阿 布奥伊阿恩阿 德阿恩阿 德厄斯伊斯阿夫阿 德奥恩克阿 厄尔伊斯阿夫厄特阿 厄姆伊尔伊伊阿 厄夫德奥克伊伊阿 弗伊尔伊普阿 格厄尔格阿恩阿
+		赫尔伊斯伊恩阿 伊斯克尔阿 伊夫阿 伊夫阿恩阿 伊夫安克阿 伊夫厄特 尔阿尔阿 尔伊德伊伊阿 尔伊尔伊阿恩阿 尔伊乌德姆伊尔阿 姆阿伊阿 恩阿德厄吉德阿 恩厄夫厄恩阿 恩伊克奥尔伊恩阿 普恩克阿 尔阿德阿 尔阿德克阿 尔阿伊恩阿 尔阿伊阿 尔艾恩阿 尔奥斯阿
+		尔奥斯伊茨阿 斯伊尔夫阿 斯伊尔夫伊伊阿 斯厄兹赫阿恩阿 斯奥伊阿恩克阿 特厄尔厄兹阿 特奥德奥尔克阿 特斯夫厄特阿 特斯夫厄特安克阿 夫阿斯伊尔克阿 夫约尔厄特阿 伊阿恩阿 伊奥阿恩安 伊奥尔德安克阿 兹赫伊夫克阿
+		}
+	}
+	
+	dynasty_of_location_prefix = "dynnp_ot"
+	
+	patronym_suffix_male = "dynnpat_suf_ov"
+	patronym_suffix_female = "dynnpat_suf_ova"
+
+	
+
+	mercenary_names = {
+		{ name = "mercenary_company_company_of_the_skull_cup" }
+		{ name = "mercenary_company_brothers_of_bayan" }
+	}
+}
+
+name_list_hercinian = {
+
+	cadet_dynasty_names = {
+		"dynn_Bagratuni"
+		"dynn_Kuchka"
+		"dynn_Beskond"
+		"dynn_Mangaphas"
+		"dynn_Arzrouni"
+		"dynn_Hetoumi"
+		"dynn_Makisdros"
+		"dynn_Pakradouni"
+		"dynn_Sarkis"
+		"dynn_Shnorhali"
+		"dynn_Vanantezi"
+		"dynn_Bakunc"
+		"dynn_Arakelian"
+		"dynn_Baboian"
+		"dynn_Bagdazarian"
+		"dynn_Barsamian"
+		"dynn_Haladjian"
+		"dynn_Kaprielian"
+		"dynn_Kezerian"
+		"dynn_Aharonian"
+		"dynn_Sahakyan"
+		"dynn_Keshishian"
+		"dynn_Baljian"
+		"dynn_Petrosian"
+		"dynn_Ghougasian"
+		"dynn_Mickaelian"
+		"dynn_Maoukian"
+		"dynn_Zohrabian"
+		"dynn_Altoonian"
+		"dynn_Gardman-Aghbania"
+		"dynn_Andzewatsi"
+		"dynn_Hasan-Jalalyan"
+		"dynn_Melik-Avanyan"
+		"dynn_Mush"
+	}
+
+	dynasty_names = {
+		"dynn_Bagratuni"
+		"dynn_Kuchka"
+		"dynn_Beskond"
+		"dynn_Mangaphas"
+		"dynn_Arzrouni"
+		"dynn_Hetoumi"
+		"dynn_Makisdros"
+		"dynn_Pakradouni"
+		"dynn_Sarkis"
+		"dynn_Shnorhali"
+		"dynn_Vanantezi"
+		"dynn_Bakunc"
+		"dynn_Arakelian"
+		"dynn_Baboian"
+		"dynn_Bagdazarian"
+		"dynn_Barsamian"
+		"dynn_Haladjian"
+		"dynn_Kaprielian"
+		"dynn_Kezerian"
+		"dynn_Aharonian"
+		"dynn_Sahakyan"
+		"dynn_Keshishian"
+		"dynn_Baljian"
+		"dynn_Petrosian"
+		"dynn_Ghougasian"
+		"dynn_Mickaelian"
+		"dynn_Maoukian"
+		"dynn_Zohrabian"
+		"dynn_Altoonian"
+		"dynn_Gardman-Aghbania"
+		"dynn_Andzewatsi"
+		"dynn_Hasan-Jalalyan"
+		"dynn_Melik-Avanyan"
+		"dynn_Mush"
+	}
+
+	male_names = {
+		阿布阿斯 阿布伊尔阿德 阿布乌格阿姆尔 阿布乌尔格赫阿尔伊布 阿尔厄克斯安德 阿尔特阿什厄斯 阿尔特阿什伊尔 阿尔特阿夫阿兹德 阿尔斯恩 阿尔斯赫阿克 阿什奥特 阿斯奥姆 阿特尔恩厄尔斯厄赫 阿夫阿格 阿夫厄德伊斯 布阿格乌尔 布阿格阿特
+		布厄德奥斯 布奥格奥斯 德阿夫伊特 厄斯赫克赫安 格阿格伊克 格厄夫奥尔格
+		格奥斯德安特因 格伊格奥尔 格乌尔格恩 赫阿格奥普 赫阿姆阿兹阿斯 赫厄斯乌姆 赫奥夫赫安恩厄斯 赫奥夫斯厄普 伊斯赫克赫安 伊夫阿恩厄 克阿普耶尔 赫阿什伊克 赫奥斯尔奥夫 尔厄夫翁 姆阿尔克赫阿斯 姆阿姆伊格翁 姆阿恩乌厄尔
+		姆阿尔格奥斯 姆厄尔厄克 姆伊赫尔德阿特 姆伊克阿伊厄尔 姆尔厄赫 姆乌什厄格 姆乌什厄尔 姆兹赫厄兹赫
+		恩厄尔斯厄赫 奥什因 尔乌普恩 斯阿赫阿格 斯阿尔克伊斯 斯厄夫阿格 什阿赫安什阿赫 斯姆布阿特 斯厄普阿恩奥斯 特阿什阿特 特阿恩伊厄尔 特阿特乌尔 特伊格安 特奥尔恩伊克 特奥夫姆阿斯 斯奥尔奥斯 特尔德阿特 夫阿什
+		夫阿什阿格安 夫阿格阿尔斯赫阿克 夫阿赫阿格 夫阿赫安 夫阿赫尔阿姆 夫阿克赫特安克 夫阿尔阿兹德阿特 夫阿尔特安 夫阿斯阿克 夫厄斯德 夫尔特阿恩厄斯 兹阿克阿尔 兹阿尔姆伊赫尔
+		
+		阿尔伊斯阿克厄斯 阿尔伊斯阿克厄斯 赫乌斯伊克 弗阿尔恩 兹阿夫恩 阿斯乌尔阿克厄斯 布尔克伊什奥 姆厄尔伊特乌斯 克伊乌德 布阿布克恩 格厄夫奥恩德 德厄尔特阿德 吉奥布 姆阿斯赫德奥茨 伊厄格伊什 伊厄格伊斯 阿恩阿恩伊阿斯
+		赫阿什伊格
+	}
+	
+	female_names = {
+		阿格阿夫恩伊 阿尔伊茨 阿尔姆阿斯德 阿恩阿赫伊德 安恩阿 阿恩奥乌什 阿尔德阿 阿尔厄夫伊格 阿尔因 布艾德兹阿尔 布厄尔吉阿恩奥乌什 布厄尔吉乌赫伊 德阿特厄夫伊格 德阿尔伊特阿 厄尔伊兹 格阿德阿尔 格奥尔安德乌克赫特 赫阿斯伊格
+		赫乌尔伊 赫尔阿恩奥乌什 克阿特阿恩伊德
+		赫尔伊斯伊姆厄赫 克厄格阿恩奥乌什 克厄尔安 赫奥尔伊什阿赫 克奥赫阿尔 尔阿特阿夫尔伊 尔艾尔伊 尔乌斯因 姆阿尔阿 姆阿尔格阿尔伊德 姆阿尔亚 姆阿尔伊伊阿姆 姆厄格赫尔阿恩奥乌什 恩阿恩厄 恩阿兹阿恩伊 奥夫斯安恩阿 普奥乌恩伊格
+		尔阿兹姆乌赫伊 尔伊特阿 斯阿特厄恩伊克 斯厄特阿 斯伊尔安 斯伊尔夫阿尔特
+		斯尔普乌赫伊 什乌什阿恩伊格 特阿克乌赫伊 特阿姆阿尔 夫阿尔特阿恩奥乌什 夫阿尔特乌赫伊 夫奥斯格伊 伊厄夫阿 兹阿布厄尔 兹姆尔乌克赫德
+	}
+	
+	dynasty_of_location_prefix = "dynnp_ve"
+	
+	
+}
+name_list_tevene = {
+
+	cadet_dynasty_names = {
+		"dynn_Aclassi"
+		"dynn_Agorian"
+		"dynn_Alexius"
+		"dynn_Amladaris"
+		"dynn_Antonidas"
+		"dynn_Arida"
+		"dynn_Atrius"
+		"dynn_Aulos"
+		"dynn_Aurarius"
+		"dynn_Bataris"
+		"dynn_Brann"
+		"dynn_Calla"
+		"dynn_Ciconia"
+		"dynn_Crysanthus"
+		"dynn_Damas"
+		"dynn_Danarius"
+		"dynn_Drakon"
+		"dynn_Erimond"
+		"dynn_Fabria"
+		"dynn_Forfex"
+		"dynn_Gaian"
+		"dynn_Gallus"
+		"dynn_Helvia"
+		"dynn_Heradanus"
+		"dynn_Ilithis"
+		"dynn_Ingenvinus"
+		"dynn_Invidus"
+		"dynn_Issar"
+		"dynn_Kavlo"
+		"dynn_Krayvan"
+		"dynn_Lartys"
+		"dynn_Mercar"
+		"dynn_Mircea"
+		"dynn_Naevar"
+		"dynn_Naius"
+		"dynn_Nanterius"
+		"dynn_Nihalias"
+		"dynn_Nimian"
+		"dynn_Origanus"
+		"dynn_Pallus"
+		"dynn_Pavus"
+		"dynn_Pellnix"
+		"dynn_Porenni"
+		"dynn_Prosper"
+		"dynn_Qintara"
+		"dynn_Renata"
+		"dynn_Savas"
+		"dynn_Servis"
+		"dynn_Spina"
+		"dynn_Sulara"
+		"dynn_Talvas"
+		"dynn_Tavor"
+		"dynn_Teren"
+		"dynn_Thalrassian"
+		"dynn_Tilani"
+		"dynn_Titus"
+		"dynn_Trevelyan"
+		"dynn_Trius"
+		"dynn_Vadis"
+		"dynn_Valerius"
+		"dynn_Valyn"
+		"dynn_Varantus"
+		"dynn_Varanus"
+		"dynn_Vera"
+		"dynn_Vesperian"
+		"dynn_Vyrantus"
+		"dynn_Whett"
+		"dynn_Zinovia"
+	}
+
+	dynasty_names = {
+		"dynn_Aclassi"
+		"dynn_Agorian"
+		"dynn_Alexius"
+		"dynn_Amladaris"
+		"dynn_Antonidas"
+		"dynn_Arida"
+		"dynn_Atrius"
+		"dynn_Aulos"
+		"dynn_Aurarius"
+		"dynn_Bataris"
+		"dynn_Brann"
+		"dynn_Calla"
+		"dynn_Ciconia"
+		"dynn_Crysanthus"
+		"dynn_Damas"
+		"dynn_Danarius"
+		"dynn_Drakon"
+		"dynn_Erimond"
+		"dynn_Fabria"
+		"dynn_Forfex"
+		"dynn_Gaian"
+		"dynn_Gallus"
+		"dynn_Helvia"
+		"dynn_Heradanus"
+		"dynn_Ilithis"
+		"dynn_Ingenvinus"
+		"dynn_Invidus"
+		"dynn_Issar"
+		"dynn_Kavlo"
+		"dynn_Krayvan"
+		"dynn_Lartys"
+		"dynn_Mercar"
+		"dynn_Mircea"
+		"dynn_Naevar"
+		"dynn_Naius"
+		"dynn_Nanterius"
+		"dynn_Nihalias"
+		"dynn_Nimian"
+		"dynn_Origanus"
+		"dynn_Pallus"
+		"dynn_Pavus"
+		"dynn_Pellnix"
+		"dynn_Porenni"
+		"dynn_Prosper"
+		"dynn_Qintara"
+		"dynn_Renata"
+		"dynn_Savas"
+		"dynn_Servis"
+		"dynn_Spina"
+		"dynn_Sulara"
+		"dynn_Talvas"
+		"dynn_Tavor"
+		"dynn_Teren"
+		"dynn_Thalrassian"
+		"dynn_Tilani"
+		"dynn_Titus"
+		"dynn_Trevelyan"
+		"dynn_Trius"
+		"dynn_Vadis"
+		"dynn_Valerius"
+		"dynn_Valyn"
+		"dynn_Varantus"
+		"dynn_Varanus"
+		"dynn_Vera"
+		"dynn_Vesperian"
+		"dynn_Vyrantus"
+		"dynn_Whett"
+		"dynn_Zinovia"
+	}
+
+	male_names = { #Canon names
+		阿德厄姆阿尔 阿赫尔伊姆安 阿尔阿尔伊克 阿尔布因 阿尔厄尔约 阿尔伊斯 阿利伊恩厄阿斯 阿尔姆阿德尤斯 阿姆阿特乌斯 阿姆布尔奥斯 阿姆布尔奥斯尤斯 阿恩奥德阿特乌斯 阿普尤斯 阿尔伊恩 阿尔特奥尔尤斯 阿什乌尔 阿斯阿恩伊尔
+		阿特奥恩伊斯 阿特伊克乌斯 奥尔厄尔伊安 阿夫安斯乌姆 
+		布阿尔奥尔恩 布阿尔恩阿布阿斯 布阿斯伊尔 布恩恩伊 布厄斯奥尔乌斯 布伊克克尔尤斯 布奥姆 
+		克阿尔阿德尤斯 克阿尔安斯乌斯 克阿尔伊夫安 克阿尔伊克 克阿利伊斯乌斯 克阿斯尤斯 克阿斯乌斯 克阿斯伊利尤斯 克阿夫厄利乌斯 克厄尔阿斯厄斯 什阿尔翁 克伊利伊安 克奥德伊安 克奥德乌斯 克奥尔伊姆厄尔 克奥尔伊克 克阿利尤斯 克阿斯尤斯 克厄姆伊斯尤斯 
+		克伊斯因 克乌克伊斯 克伊尔安
+		德阿尔安 德阿尔伊恩伊乌斯 德阿夫安 德阿夫伊德 德伊 德厄夫翁 德厄夫尔厄恩伊克 多里安 
+		厄尔厄克 厄姆厄尔尤斯 厄尔阿斯特赫厄恩厄斯 厄斯奥尔伊斯 厄斯厄尔 厄夫安德厄尔
+		弗阿布伊安 弗奥斯乌斯 弗厄尔伊克 弗阿夫伊安 弗阿夫尤斯 弗奥尔伊安 弗奥尔伊克 
+		格阿伊乌斯 格阿尔伊恩厄乌斯 格厄尔翁 格伊德翁 格奥尔德伊安 格奥尔姆安
+		赫阿德阿尔尤斯 赫阿德亚恩乌斯 赫阿尔阿什 赫阿尔沃阿尔 赫阿尔姆姆奥恩乌姆 赫阿夫伊安 赫厄克特伊克乌斯 赫厄克特奥尔 赫厄利阿德尤斯 赫厄斯阿尔伊安 
+		伊尼阿克 伊尼阿特尤斯 伊什阿尔 
+		吉阿克克u厄斯 吉阿赫夫伊斯 吉乌利厄克
+		克奥尔德伊利乌斯 
+		尔阿兹阿尔 尔厄恩阿尔尤姆 尔恩克伊 尔厄恩奥斯 尔伊恩乌斯 尔奥夫亚斯
+		姆阿尔克厄利乌斯 姆阿克 姆厄尔奥斯 姆奥
+		恩伊克 恩奥姆阿德 恩奥姆阿尔安 恩奥夫伊安
+		奥尔恩特尤斯 奥夫伊德尤斯
+		普阿尔特赫阿尔安 普阿尔特赫厄恩伊乌斯 普阿利乌斯 普奥尔乌斯 普阿克乌斯 普厄尔伊德阿恩乌斯 普恩德伊克特乌斯 普恩特厄尔伊 普奥姆奥恩尤斯 普伊克伊斯 
+		夸恩特因 夸因特因 夸伊尔伊恩乌斯 夸伊利安 夸伊利翁
+		尔阿德奥恩伊斯 尔阿恩乌斯 尔厄格耶 尔恩恩 尔伊尔耶恩乌斯 尔乌弗乌斯
+		斯阿尔恩特因 斯安特阿尔尤斯 斯阿尔伊特奥尔 斯阿尔普厄德翁 斯厄利阿恩乌斯 斯厄弗乌斯 斯厄普特伊姆乌斯 斯厄尔阿弗伊恩伊安 斯厄斯尤斯 斯奥尔夫阿尔因 斯奥尔奥克安 斯乌利伊安
+		特阿克伊特乌斯 特阿尔厄尔约 特阿尔耶斯恩 特阿尔克u因 特阿尔斯伊安 特厄布因 斯阿尔阿斯伊安 斯厄尔伊翁 特伊德阿尔伊翁 特尔阿克尤斯 特阿克特乌斯 
+		乌尔阿斯乌斯 乌尔伊安 
+		夫阿尔厄尔尤斯 夫阿恩阿尔尤斯 夫安德厄尔因 夫阿尔阿斯 夫阿尔伊安 夫厄尔阿斯 夫厄尔伊克斯乌斯 夫厄尔特伊斯 夫厄斯阿斯伊安 夫伊布尤斯 夫伊尔恩 夫伊特乌斯 夫尤斯 夫伊尔阿恩伊翁 
+		克安斯因 
+		兹阿尔德厄尔翁 兹厄弗 
+	}
+
+	female_names = { #Canon names
+		阿德阿利阿 厄尔亚 厄姆伊尔 厄斯特赫亚 阿尔姆阿德亚 阿姆阿特阿 阿姆布尔奥斯亚 阿恩奥德阿特阿 阿普亚 阿夸伊恩厄阿 阿尔亚恩阿 阿尔特奥尔亚 阿特伊克阿 奥尔亚 奥尔阿尔因 奥尔厄尔亚 奥尔奥尔阿 
+		布厄斯奥尔阿 布伊克克尔亚 布乌恩厄利阿 
+		克阿尔阿德亚 克阿尔安斯阿 克阿利约普 克阿利伊斯阿 克阿尔普厄尔恩亚 克阿姆伊耶 克阿斯阿 克阿斯亚 克阿斯伊利亚 克阿夫厄利阿 克厄特阿弗伊恩阿 什恩克厄尔 克伊德阿 克伊利亚 克伊斯厄尔阿 克奥德阿 克奥德亚 克奥尔因恩亚 克阿利亚 克阿斯阿 克厄姆伊斯亚 
+		克厄斯恩斯 克伊尔阿 
+		德阿尔伊恩伊阿 德阿夫阿 德厄尔 德厄尔普赫伊恩厄 德亚恩阿 德奥尔亚 德乌斯伊尔亚 德乌尔克亚 
+		厄赫尔耶 厄尔厄恩伊 厄尔奥尔安恩阿 厄姆厄尔亚 
+		弗奥斯阿 弗厄尔伊克亚 弗阿夫亚 弗奥尔亚 弗安克厄斯阿 
+		格阿伊阿 格阿尔伊恩厄阿 格奥尔德亚 
+		赫阿德阿尔亚 赫阿德亚恩阿 赫阿夫亚 赫厄克特伊克阿 赫厄利阿德亚 赫厄斯阿尔亚 赫奥尔特恩斯亚
+		伊尼阿特亚 伊尔伊安 尤恩亚
+		吉阿斯厄克阿 吉乌尔亚
+		克阿尔伊 克厄利厄尔 
+		尔厄奥恩奥尔阿 尔恩 尔厄弗阿 尔厄什阿 尔伊恩阿 尔伊夫 尔伊夫亚 尔乌克阿恩阿 尔乌克亚 尔伊斯伊斯耶
+		姆阿克伊恩阿 姆厄夫阿尔伊斯 姆阿尔 姆阿恩阿 姆阿尔克阿 姆阿尔克厄利阿 姆阿尔亚 姆阿尔伊恩阿 姆阿尔伊斯阿 姆厄尔乌斯伊恩厄 姆伊尔奥 姆乌尔克亚 姆乌尔厄恩阿 
+		恩阿姆厄尔亚 恩阿斯阿斯亚 恩厄恩厄阿尔阿 恩厄尔厄德阿 恩厄夫 恩奥姆阿尔阿 恩奥夫亚
+		奥克特阿夫亚 奥利伊 奥尔阿特亚 奥尔恩特亚 奥夫伊德亚
+		普阿利阿 普阿利厄特阿 普阿尔特赫阿尔阿 普阿尔特赫厄恩伊阿 普奥尔阿 普阿克阿 普厄尔伊德阿恩阿 普厄利伊恩阿尔 普恩德伊克特阿 弗伊尔亚 普亚 普奥姆奥恩亚 普奥尔克亚
+		夸伊利阿 夸伊尔伊恩阿 
+		尔阿恩阿 尔耶尔耶恩阿 尔伊翁 尔乌弗阿
+		斯阿布伊恩阿 斯安特阿尔亚 斯厄利阿恩阿 斯厄恩厄斯阿 斯厄弗阿 斯厄普特伊姆阿 斯厄斯亚 斯厄夫厄尔伊恩阿 斯乌利亚 斯伊布伊尔
+		特阿克伊特阿 特阿赫尔阿 特阿尔阿 特阿尔斯亚 斯阿尔阿斯亚 特伊尔厄恩阿 特尔阿克亚 特阿克特阿 
+		乌尔阿斯阿 乌尔亚 
+		夫阿尔厄尔亚 夫阿恩阿 夫阿恩阿尔亚 夫阿尔亚 夫阿斯伊尔亚 夫厄尔伊克斯亚 夫伊布亚 夫亚 夫伊特阿 夫伊克
+		兹阿尔阿 
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_heruli" }
+		{ name = "mercenary_company_hoplites_of_place" }	
+	}
+}

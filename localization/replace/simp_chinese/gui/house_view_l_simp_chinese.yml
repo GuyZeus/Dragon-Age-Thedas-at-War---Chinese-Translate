@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ HOUSE_VIEW_FOUNDED:0 "由[DynastyHouse.GetFounder.GetName]建于$HOUSE_VIEW_YEAR_CONCAT$"
+ HOUSE_LIST_FOUNDATION:0 "建于$HOUSE_VIEW_YEAR_CONCAT$"

@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ yearly.9020.t:0 "猛犬"
+ yearly.9020.a:0 "我要与这猛兽缔结羁绊，亲自带她上战场。"
+ yearly.9020.b:1 "[marshal.GetCouncilTitle]。这畜生归你了。"
+ yearly.9020.c:2 "我的$knight_culture_player_no_tooltip_lowercase$[knight.GetTitledFirstNameNoTooltip]定能善加利用。"
+ yearly.9020.d1:1 "让我们向[ROOT.Char.GetFaith.KnowledgeGodName]致以敬意，放它归去。"
+ yearly.9020.d2:0 "这等猛兽应可自由择主。我不便干涉。"
+ yearly_9020_personal_war_mabari:0 "私人[war_mabari|E]"

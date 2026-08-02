@@ -1,0 +1,8 @@
+﻿l_simp_chinese:
+ chief_qadi_court_position:0 "首席法官"
+ chief_qadi_court_position_desc:0 "$chief_qadi_court_position$是国度的最高法官，负责在各种争端与法律事务中施行精灵律法。"
+ akolouthos_court_position:0 "骑士-指挥官"
+ akolouthos_employer_custom_effect_description:0 "$BULLET$提升[GetTrait('varangian').GetName( GetNullCharacter )][GetCourtPositionType('bodyguard_court_position').GetName()][aptitude|E]（基于[aptitude|E]）\n$BULLET$更多符合条件的[courtiers|E]获得[GetTrait('varangian').GetName( GetNullCharacter )]与[GetTrait('loyal').GetName( GetNullCharacter )][traits|E]\n$BULLET$将出现更多瓦兰吉卫兵\n@warning_icon!#X帝国圣殿骑士将在巴西琉斯死后索取部分[gold_i]金币。#!"
+ akolouthos_court_position_desc:0 "$akolouthos_court_position$统率着特文特大半的家族卫队，其中包括声名显赫的帝国圣殿骑士——他们甘愿为君主光荣赴死。"
+ akolouthos_founded_varangians_trigger_tt:0 "你已建立帝国圣殿骑士"
+ court_position_akolouthos_bonus:0 "[GetCourtPositionType('akolouthos_court_position').GetName()]"

@@ -1,0 +1,3 @@
+﻿l_simp_chinese:
+ ep3_laamp_decision_event.1031.return.tt:0 "你回到[THIS.Char.Custom('GetTavernDwelling')]入口"
+ ep3_laamp_decision_event.1031.t:0 "[visiting_location.GetBaronyNameExplicitlyNoTooltip]：说书人"

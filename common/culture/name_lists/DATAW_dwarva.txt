@@ -1,0 +1,281 @@
+# name_list_sharosk = {
+
+# 	cadet_dynasty_names = {
+# 		"dynn_Azagale"
+# 		"dynn_Azaharg"
+# 		"dynn_Brubock"
+# 		"dynn_Drizcole"
+# 		"dynn_Dunnharg"
+# 		"dynn_Griskin"
+# 		"dynn_Ironsinger"
+# 		"dynn_Kal-Sharok"
+# 		"dynn_Kitrik"
+# 		"dynn_Korkill"
+# 		"dynn_Laskar"
+# 		"dynn_Moratin"
+# 		"dynn_Nevvin"
+# 		"dynn_Saelac"
+# 		"dynn_Strakan"
+# 		"dynn_Sturhald"
+# 		"dynn_Tranador"
+# 		"dynn_Warhelm"
+# 	}
+
+# 	dynasty_names = {
+# 		"dynn_Azagale"
+# 		"dynn_Azaharg"
+# 		"dynn_Brubock"
+# 		"dynn_Drizcole"
+# 		"dynn_Dunnharg"
+# 		"dynn_Griskin"
+# 		"dynn_Ironsinger"
+# 		"dynn_Kal-Sharok"
+# 		"dynn_Kitrik"
+# 		"dynn_Korkill"
+# 		"dynn_Laskar"
+# 		"dynn_Moratin"
+# 		"dynn_Nevvin"
+# 		"dynn_Strakan"
+# 		"dynn_Saelac"
+# 		"dynn_Sturhald"
+# 		"dynn_Tranador"
+# 		"dynn_Warhelm"
+# 	}
+
+# 	male_names = {
+# 		Eadrek Eldrek 
+# 		Hilson 
+# 		Kerdik Kevan Kynewulf 
+# 		Lyulf
+# 		Metez 
+# 		Novas 
+# 		Oerik Oswulf
+# 		Stalgard 
+# 		Vengest 
+# 		Warrek Witred 
+# 	}
+
+# 	female_names = {
+# 		Althild 
+# 		Binthus
+# 		Durra 
+# 		Ethelwid 
+# 		Hildred
+# 		Ilya 
+# 		Kardek Kedwalla Kora
+# 		Milburga 
+# 		Peada 
+# 		Shalla Sigge
+# 		Terez 
+# 	}
+
+# 	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+# 	pat_grf_name_chance = 0
+# 	mat_grf_name_chance = 0
+# 	father_name_chance = 0
+	
+# 	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+# 	pat_grm_name_chance = 0
+# 	mat_grm_name_chance = 0
+# 	mother_name_chance = 0
+
+# 	mercenary_names = {
+# 		{ name = "mercenary_company_stones_bastards" }
+# 	}
+# }
+# name_list_orzmisch = {
+
+# 	cadet_dynasty_names = {
+# 		"dynn_Aeducan"
+# 		"dynn_Almas"
+# 		"dynn_Aratack"
+# 		"dynn_Bemot"
+# 		"dynn_Bera"
+# 		"dynn_Blackstone"
+# 		"dynn_Brosca"
+# 		"dynn_Bulf"
+# 		"dynn_Cadash"
+# 		"dynn_Dace"
+# 		"dynn_Davri"
+# 		"dynn_Duncoat"
+# 		"dynn_Dural"
+# 		"dynn_Etoras"
+# 		"dynn_Feddic"
+# 		"dynn_Fellhammer"
+# 		"dynn_Forender"
+# 		"dynn_Galro"
+# 		"dynn_Garen"
+# 		"dynn_Garinson"
+# 		"dynn_Gavorn"
+# 		"dynn_Geldinblade"
+# 		"dynn_Glavonak"
+# 		"dynn_Gorosmote"
+# 		"dynn_Hammerspur"
+# 		"dynn_Hammertoe"
+# 		"dynn_Haran"
+# 		"dynn_Harding"
+# 		"dynn_Harrick"
+# 		"dynn_Harrowmont"
+# 		"dynn_Helmi"
+# 		"dynn_Hirol"
+# 		"dynn_Ivo"
+# 		"dynn_Kanarek"
+# 		"dynn_Keltarr"
+# 		"dynn_Kitroka"
+# 		"dynn_Klaret"
+# 		"dynn_Kondrat"
+# 		"dynn_Lantos"
+# 		"dynn_Lynchcar"
+# 		"dynn_Meino"
+# 		"dynn_Merow"
+# 		"dynn_Olmech"
+# 		"dynn_Oreson"
+# 		"dynn_Ortan"
+# 		"dynn_Paedus"
+# 		"dynn_Raed"
+# 		"dynn_Rumold"
+# 		"dynn_Saldras"
+# 		"dynn_Seuss"
+# 		"dynn_Sturhald"
+# 		"dynn_Tethras"
+# 		"dynn_Tintop"
+# 		"dynn_Tolban"
+# 		"dynn_Tollar"
+# 		"dynn_Turana"
+# 		"dynn_Turin"
+# 		"dynn_Uldra"
+# 		"dynn_Vollney"
+# 		"dynn_Weem"
+# 		"dynn_Weyro"
+# 		"dynn_Yonoch"
+# 	}
+
+# 	dynasty_names = {
+# 		"dynn_Aeducan"
+# 		"dynn_Almas"
+# 		"dynn_Aratack"
+# 		"dynn_Bemot"
+# 		"dynn_Bera"
+# 		"dynn_Blackstone"
+# 		"dynn_Brosca"
+# 		"dynn_Bulf"
+# 		"dynn_Cadash"
+# 		"dynn_Dace"
+# 		"dynn_Davri"
+# 		"dynn_Duncoat"
+# 		"dynn_Dural"
+# 		"dynn_Etoras"
+# 		"dynn_Feddic"
+# 		"dynn_Fellhammer"
+# 		"dynn_Forender"
+# 		"dynn_Galro"
+# 		"dynn_Garen"
+# 		"dynn_Garinson"
+# 		"dynn_Gavorn"
+# 		"dynn_Geldinblade"
+# 		"dynn_Glavonak"
+# 		"dynn_Gorosmote"
+# 		"dynn_Hammerspur"
+# 		"dynn_Hammertoe"
+# 		"dynn_Haran"
+# 		"dynn_Harding"
+# 		"dynn_Harrick"
+# 		"dynn_Harrowmont"
+# 		"dynn_Helmi"
+# 		"dynn_Hirol"
+# 		"dynn_Ivo"
+# 		"dynn_Kanarek"
+# 		"dynn_Keltarr"
+# 		"dynn_Kitroka"
+# 		"dynn_Klaret"
+# 		"dynn_Kondrat"
+# 		"dynn_Lantos"
+# 		"dynn_Lynchcar"
+# 		"dynn_Meino"
+# 		"dynn_Merow"
+# 		"dynn_Olmech"
+# 		"dynn_Oreson"
+# 		"dynn_Ortan"
+# 		"dynn_Paedus"
+# 		"dynn_Raed"
+# 		"dynn_Rumold"
+# 		"dynn_Saldras"
+# 		"dynn_Seuss"
+# 		"dynn_Sturhald"
+# 		"dynn_Tethras"
+# 		"dynn_Tintop"
+# 		"dynn_Tolban"
+# 		"dynn_Tollar"
+# 		"dynn_Turana"
+# 		"dynn_Turin"
+# 		"dynn_Uldra"
+# 		"dynn_Vollney"
+# 		"dynn_Weem"
+# 		"dynn_Weyro"
+# 		"dynn_Yonoch"
+# 	}
+
+# 	male_names = { #Canon names
+# 		Adalbo Ademaro Ahren Alimar Aller Andvar Annalar Ansgar Anso Anwer Aurvar 
+# 		Baizyl Bandelor Bardin Barran Bartrand Beraht Beirus Bern Bernat Bharv Bhelen Bodahn Boermor Bogdan Bragan Brennor Brogan Bruntin Burkel 
+# 		Cabot Caridin Czibor 
+# 		Darbir Darion Darvianak Denek Denier Dernal Dougal Dulin Duran Durius Dworkin Dwyn 
+# 		Ebryan Edric Egon Elahen Eithnar Emmet Emrys Endrin Everd 
+# 		Fairel Faren Figor Foral Frandlin 
+# 		Galten Garal Garbolg Garin Gatsi Gertek Gherlen Glassric Goilinar Gorim Greck Gredin Gwiddon 
+# 		Havel Heidrun Heldane Hekkat Hendir Hermelin Hugin 
+# 		Iwan Ivo
+# 		Janar Javaris Jerrik Jetrin Jukka 
+# 		Kaid Kaloch Kardol Karshol Kasch Kherek Kolg Korval Korbin 
+# 		Legnar Leske Loilinar Loris Lucjan 
+# 		Mainar Maius Makev Mandar Merin Minderel Moroc Munk 
+# 		Nalthur Nevin 
+# 		Oghren Olaniv Ordel Orrick Orseck Oskias Osteg 
+# 		Piotin Pyral 
+# 		Ragnan Renn Renvil Rhodri Rogan Roggar Rogek Ronus Roshen Ruck 
+# 		Seldrek Seweryn 
+# 		Tam Tegrin Temmerin Teruck Tethras Thaulid Trajan Trian Tug Tunk Turab 
+# 		Varick Varen Varric Varlan Vartag Velanz Voldrik Vond Vortag
+# 		Walder Widron Wojech Worthy 
+# 		Yekhar Yevhen 
+# 	}
+
+# 	female_names = { #Canon names
+# 		Adal Amrun Anika Ansa Astyth Axus Aydis 
+# 		Bashath Bianca Bolek Branka Bredona Brunar 
+# 		Carlol Corra 
+# 		Dagna Damira Darya Durnan Dusana 
+# 		Edelys Elman Erden Evka 
+# 		Farinden Faruma Felsi Filda 
+# 		Gant Gilly 
+# 		Hanashan Hardal Harvel Helga Hespith Hrildan
+# 		Ilona Ilsa Iora 
+# 		Jammer Jarvia Jaylia 
+# 		Kalah Karles Kelana Koral Korpin Korut 
+# 		Lace Laryn Lantena Lenka Liska Loknar
+# 		Magarl Malev Malika Mardy Mayla Midal Mischa Mortavold Myaja 
+# 		Nadezda Natia Nerav Novric 
+# 		Ogosa Olinda Orinna 
+# 		Pala Pique 
+# 		Revelka Rica 
+# 		Sardirak Scaea Sereda Sigrun 
+# 		Tamas Teli Tercy Tog Trovid Tyrlok 
+# 		Unger Unna Ureldin Utha 
+# 		Valda Valdan Valta Varia Varla Vidar 
+# 		Zerlinda 
+# 	}
+
+# 	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+# 	pat_grf_name_chance = 0
+# 	mat_grf_name_chance = 0
+# 	father_name_chance = 0
+	
+# 	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+# 	pat_grm_name_chance = 0
+# 	mat_grm_name_chance = 0
+# 	mother_name_chance = 0
+
+# 	mercenary_names = {
+# 		{ name = "mercenary_company_stones_bastards" }
+# 	}
+# }

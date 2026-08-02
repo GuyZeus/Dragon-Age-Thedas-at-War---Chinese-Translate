@@ -1,0 +1,169 @@
+name_list_vollen = {
+
+	cadet_dynasty_names = {
+		"dynn_Arias"
+		"dynn_Camelo"
+		"dynn_Certores"
+		"dynn_Coelho"
+		{ "dynnp_da" "dynn_Cunha" }
+		{ "dynnp_da" "dynn_Fonseca" }
+		{ "dynnp_da" "dynn_Nobrega" }
+		"dynn_Darc"
+		{ "dynnp_de" "dynn_Aboim" }
+		{ "dynnp_de" "dynn_Albuquerque" }
+		{ "dynnp_de" "dynn_Alcacer_do_Sal" }
+		{ "dynnp_de" "dynn_Alvarenga" }
+		{ "dynnp_de" "dynn_Aviz" }
+		{ "dynnp_de" "dynn_Borgonha" }
+		{ "dynnp_de" "dynn_Braga" }
+		{ "dynnp_de" "dynn_Braganza" }
+		{ "dynnp_de" "dynn_Briteiros" }
+		{ "dynnp_de" "dynn_Briteirose" }
+		{ "dynnp_de" "dynn_Castelo_Branco" }
+		{ "dynnp_de" "dynn_Coimbra" }
+		{ "dynnp_de" "dynn_Evora" }
+		{ "dynnp_de" "dynn_Faro" }
+		{ "dynnp_de" "dynn_Fonseca" }
+		{ "dynnp_de" "dynn_Lisboa" }
+		{ "dynnp_de" "dynn_Lumiares" }
+		{ "dynnp_de" "dynn_Melo" }
+		{ "dynnp_de" "dynn_Mertola" }
+		{ "dynnp_de" "dynn_Par_Vollen" }
+		{ "dynnp_de" "dynn_Pereira" }
+		{ "dynnp_de" "dynn_Ribeira" }
+		{ "dynnp_de" "dynn_Riva" }
+		{ "dynnp_de" "dynn_Sa" }
+		{ "dynnp_de" "dynn_Sande" }
+		{ "dynnp_de" "dynn_Silves" }
+		{ "dynnp_de" "dynn_Siones" }
+		{ "dynnp_de" "dynn_Sousa_Arronches" }
+		{ "dynnp_de" "dynn_Sousa_Chichorro" }
+		{ "dynnp_de" "dynn_Soverosa" }
+		{ "dynnp_de" "dynn_Tavora" }
+		{ "dynnp_de" "dynn_Valadares" }
+		{ "dynnp_de" "dynn_Vasconcelos" }
+		"dynn_Fernandez_de_Lima"
+		"dynn_Fogaca"
+		"dynn_Froilies"
+		"dynn_Hispano"
+		"dynn_Martins"
+		"dynn_Mendes"
+		"dynn_Moniz"
+		"dynn_Nunes"
+		"dynn_Pacheco"
+		"dynn_Pais"
+		"dynn_Pires"
+	}
+
+	dynasty_names = {
+		"dynn_Arias"
+		"dynn_Camelo"
+		"dynn_Certores"
+		"dynn_Coelho"
+		{ "dynnp_da" "dynn_Cunha" }
+		{ "dynnp_da" "dynn_Fonseca" }
+		{ "dynnp_da" "dynn_Nobrega" }
+		"dynn_Darc"
+		{ "dynnp_de" "dynn_Aboim" }
+		{ "dynnp_de" "dynn_Albuquerque" }
+		{ "dynnp_de" "dynn_Alcacer_do_Sal" }
+		{ "dynnp_de" "dynn_Alvarenga" }
+		{ "dynnp_de" "dynn_Aviz" }
+		{ "dynnp_de" "dynn_Borgonha" }
+		{ "dynnp_de" "dynn_Braga" }
+		{ "dynnp_de" "dynn_Braganza" }
+		{ "dynnp_de" "dynn_Briteiros" }
+		{ "dynnp_de" "dynn_Briteirose" }
+		{ "dynnp_de" "dynn_Castelo_Branco" }
+		{ "dynnp_de" "dynn_Coimbra" }
+		{ "dynnp_de" "dynn_Evora" }
+		{ "dynnp_de" "dynn_Faro" }
+		{ "dynnp_de" "dynn_Fonseca" }
+		{ "dynnp_de" "dynn_Lisboa" }
+		{ "dynnp_de" "dynn_Lumiares" }
+		{ "dynnp_de" "dynn_Melo" }
+		{ "dynnp_de" "dynn_Mertola" }
+		{ "dynnp_de" "dynn_Par_Vollen" }
+		{ "dynnp_de" "dynn_Pereira" }
+		{ "dynnp_de" "dynn_Ribeira" }
+		{ "dynnp_de" "dynn_Riva" }
+		{ "dynnp_de" "dynn_Sa" }
+		{ "dynnp_de" "dynn_Sande" }
+		{ "dynnp_de" "dynn_Silves" }
+		{ "dynnp_de" "dynn_Siones" }
+		{ "dynnp_de" "dynn_Sousa_Arronches" }
+		{ "dynnp_de" "dynn_Sousa_Chichorro" }
+		{ "dynnp_de" "dynn_Soverosa" }
+		{ "dynnp_de" "dynn_Tavora" }
+		{ "dynnp_de" "dynn_Valadares" }
+		{ "dynnp_de" "dynn_Vasconcelos" }
+		"dynn_Fernandez_de_Lima"
+		"dynn_Fogaca"
+		"dynn_Froilies"
+		"dynn_Hispano"
+		"dynn_Martins"
+		"dynn_Mendes"
+		"dynn_Moniz"
+		"dynn_Nunes"
+		"dynn_Pacheco"
+		"dynn_Pais"
+		"dynn_Pires"
+	}
+
+	male_names = {
+		阿布伊尔 阿弗奥恩斯奥 艾尔厄斯 阿尔奥伊特奥 阿尔夫阿尔奥 安德 阿尔瓦尔德奥 奥尔奥夫厄尔伊德奥 
+		布厄尔厄恩格阿尔约 布厄尔姆乌德奥 布厄尔恩阿尔德奥 
+		德伊恩伊斯 德约格奥 德乌尔阿奥 
+		厄格阿斯 厄斯厄夫阿奥 
+		弗厄尔恩阿奥 弗厄尔恩安德奥 
+		格阿尔因德奥 格阿尔克亚 格厄尔阿尔德奥 格伊尔 格奥德因赫奥 格奥姆厄斯 格奥恩克阿尔奥 格奥恩德厄斯恩德奥 格韦尔赫厄尔姆 格乌特厄尔 
+		赫埃特奥尔 赫恩尔伊夸 赫厄尔姆厄恩厄格伊尔德奥 赫厄尔姆伊格约 
+		吉奥阿奥 
+		尔奥普奥 尔乌尔恩克奥 尔奥夫厄斯恩德奥 尔乌克伊德约 
+		姆阿恩乌厄尔 姆阿尔特伊姆 姆阿尔特因赫奥 姆厄姆 姆恩德奥 姆奥恩约 姆乌尔阿奥 姆乌恩奥 
+		恩乌恩奥 
+		奥尔德奥恩赫奥 
+		普阿伊奥 普厄德奥 普厄尔奥 普奥恩克约 
+		尔艾姆温德奥 尔阿姆伊尔奥 尔奥布厄尔特奥 尔奥德伊格奥 尔韦 
+		斯安什奥 斯厄布阿斯伊阿奥 斯伊斯安德奥 斯奥厄伊尔奥 
+		特阿斯厄姆伊尔奥 
+		夫阿斯奥 夫厄尔阿 夫伊克恩特 
+		克厄尔姆伊尔约 
+	}
+
+	female_names = {
+		阿德奥斯因德阿 阿尔德阿 阿尔德阿尔阿 阿尔德奥恩克阿 阿尔阿格温特阿 奥斯恩德阿 
+		布耶特伊兹 布厄尔厄恩格阿尔亚 布安克阿 布伊特厄斯 
+		克阿特阿尔伊恩阿 什阿姆奥 克阿尔阿 克奥恩斯特安克阿 克伊斯伊恩阿 
+		德奥姆伊恩格阿斯 德奥尔德亚 德乌尔克 
+		厄尔夫伊尔阿 厄姆伊斯乌 厄尔姆厄斯因德阿 厄斯厄夫安赫阿 厄斯厄弗阿恩伊阿 厄夫阿 
+		弗韦尔赫 
+		格厄尔阿尔德阿 格奥恩克因赫阿 格奥德阿 格奥伊恩阿 格奥尔德尔厄格奥德奥 格奥恩特因赫阿 格奥恩特尔奥德阿 格乌伊奥姆阿尔 
+		伊尔德瓦尔阿 伊恩厄斯 伊斯阿布厄尔 
+		吉奥恩阿 
+		尔厄奥德厄格温德亚 尔厄奥恩奥尔 尔奥布阿 尔乌克亚 
+		姆阿弗阿尔德阿 姆阿尔格阿尔伊德阿 姆阿尔亚 姆阿尔因赫阿 姆阿尔克u厄斯阿 姆厄克亚 姆伊尔亚 姆奥恩因赫阿 姆奥尔 姆乌姆阿德奥恩阿 
+		奥恩厄格阿 乌尔奥恩阿 乌尔特伊格乌厄伊尔阿 
+		斯安什阿 斯恩赫奥尔伊恩阿 
+		特厄尔厄斯阿 特奥德阿 特奥特阿 特奥德伊尔德 
+		乌恩伊斯奥 乌尔阿克阿 乌斯奥 
+		夫厄尔阿斯伊德阿 夫约尔安特 夫伊夫伊尔伊 
+		克伊姆厄恩阿 
+	}
+
+	dynasty_of_location_prefix = "dynnp_de"
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = mercenary_company_counts_exiles }
+	}
+}

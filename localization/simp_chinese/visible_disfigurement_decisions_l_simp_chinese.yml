@@ -1,0 +1,9 @@
+﻿l_simp_chinese:
+ don_mask_decision:0 "戴上面具"
+ don_mask_decision_desc:0 "我所被诅咒的这副畸形毁损了我作为统治者的威严。我要用一副坚不可摧的金属面具，遮掩这副血肉之躯的软弱！"
+ don_mask_decision_tooltip:0 "你将戴上一副令人胆寒的面具，以遮掩你的残缺。"
+ don_mask_decision_confirm:0 "把面具给我拿来！"
+ remove_mask_decision:0 "摘下面具"
+ remove_mask_decision_desc:0 "我再也无力向世界隐藏自己。我的臣民将见到他们统治者真正的面孔！"
+ remove_mask_decision_tooltip:0 "你摘下面具，露出畸形的面容。"
+ remove_mask_decision_confirm:0 "摘下面具！"

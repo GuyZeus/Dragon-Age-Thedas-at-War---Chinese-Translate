@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+ TOP_BAR_VERSION:2 "TaW 版本：$TAW_version$\n游戏版本：[GetGameVersionInfo]\n联机校验和：[GetMPChecksum|V] $MODIFIED_CHECKSUM$ [GetRandomLogInfo]"
+ VERSION_SHORT:2 "$TAW_version$\n[GetGameVersionInfoShort]，校验和：[GetMPChecksum] $MODIFIED_CHECKSUM$"
+ COTW_ENABLE:0 "本周人物"

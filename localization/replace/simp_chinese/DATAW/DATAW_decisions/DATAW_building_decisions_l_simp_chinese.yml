@@ -1,0 +1,13 @@
+﻿l_simp_chinese:
+ investigate_ducarme_orphanage_andrastian:0 "调查迪卡尔姆孤儿院"
+ DATAW_investigate_ducarme_orphanage_andrastian_desc:0 "罗伯特·迪卡尔姆，人称\"神意之仆\"，是论及迪卡尔姆达利什儿童孤儿院时常被提及的名字。然而围绕此机构的流言甚多，关于其间真事的种种臆测皆被封锁于那扇门后。孤儿院周遭，隐秘太过、怪事太繁。调查必须即刻展开。"
+ investigate_ducarme_orphanage_andrastian_confirm:0 "迪卡尔姆的秘密将被揭开。"
+ investigate_ducarme_orphanage_andrastian_tooltip:0 "查明[GetBuilding('ducarme_orphanage').GetName]的谜团"
+ investigate_ducarme_orphanage_elvish:0 "调查迪卡尔姆孤儿院"
+ DATAW_investigate_ducarme_orphanage_elvish_desc:0 "迪卡尔姆孤儿院之名，常为我们族人所诅咒。从芬哈雷尔最虔诚的信徒，到地位最高的守护者，无人不识这遭咒之名，及其创立者罗伯特·迪卡尔姆之名。[ROOT.Char.GetFaith.HighGodName]指引我们，因为推倒这邪恶机构的时刻终于到来。"
+ investigate_ducarme_orphanage_elvish_confirm:0 "迪卡尔姆的污点将被清除。"
+ investigate_ducarme_orphanage_elvish_tooltip:0 "查明[GetBuilding('ducarme_orphanage').GetName]的谜团"
+ visit_halla_vhenasan:0 "拜访哈拉·维纳珊"
+ DATAW_visit_halla_vhenasan_desc:0 "哈拉·维纳珊是一处闻名遐迩的林间空地，哈拉相传便在此被创造、并聚集于此。据说造访这处空地能使人心神舒缓，在此放松当别有惬意。"
+ visit_halla_vhenasan_confirm:0 "前往哈拉·维纳珊！"
+ visit_halla_vhenasan_tooltip:0 "探访那闻名遐迩的[GetBuilding('halla_vhenasan_01').GetName]"

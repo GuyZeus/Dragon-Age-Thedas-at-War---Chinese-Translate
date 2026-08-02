@@ -1,0 +1,566 @@
+name_list_elvish = {
+
+	cadet_dynasty_names = {
+		"dynn_Elldahlen"
+		"dynn_Setharel"
+		"dynn_Tarndruil"
+		"dynn_Lutare"
+		"dynn_Mahariel"
+		"dynn_Silsam"
+		"dynn_Talas"
+		"dynn_Adahlenansal" # The Non-Canon ones Start Here
+		"dynn_Alhanan"
+		"dynn_Andruilahlen"
+		"dynn_Basolasan"
+		"dynn_Banalharel"
+		"dynn_Dafen"
+		"dynn_Dalavadahlin"
+		"dynn_Dheala"
+		"dynn_Dirthalis"
+		"dynn_Dorfelgar"
+		"dynn_Dorfenan"
+		"dynn_Egaradhal"
+		"dynn_Ehan"
+		"dynn_Elgarenansal"
+		"dynn_Elgarnanvir"
+		"dynn_Elgarenasal"
+		"dynn_Elvalaslinor"
+		"dynn_Enastemaan"
+		"dynn_Erelanis"
+		"dynn_Ethanehn"
+		"dynn_Evunel"
+		"dynn_Fensulahan"
+		"dynn_Feneth"
+		"dynn_Galantaan"
+		"dynn_Ghilanan"
+		"dynn_Hahrednan"
+		"dynn_Hahrenastan"
+		"dynn_Halamathim"
+		"dynn_Halamenfenim"
+		"dynn_Halamharel"
+		"dynn_Halanuminan"
+		"dynn_Haminsahlin"
+		"dynn_Harelan"
+		"dynn_Lasvhenan"
+		"dynn_Lasamhalan"
+		"dynn_Lasethan"
+		"dynn_Lashalaninan"
+		"dynn_Laslathan"
+		"dynn_Lasolasan"
+		"dynn_Lastarentan"
+		"dynn_Lathemathe"
+		"dynn_Lathnan"
+		"dynn_Mashemvhen"
+		"dynn_Mahrelan"
+		"dynn_Mamenesal"
+		"dynn_Marenasan"
+		"dynn_Mashem"
+		"dynn_Revasolasan"
+		"dynn_Revadahlen"
+		"dynn_Revasvir"
+		"dynn_Revasalas"
+		"dynn_Revasdaris"
+		"dynn_Shemhallavir"
+		"dynn_Shemshiral"
+		"dynn_Shemviran"
+		"dynn_Sulahnan"
+		"dynn_Tanvhenas"
+		"dynn_Tantaren"
+		"dynn_Thenerashiral"
+		"dynn_Thenrenan"
+		"dynn_Utheneran"
+		"dynn_Varasalan"
+		"dynn_Varthenerasan"
+		"dynn_Varvunin"
+		"dynn_Vashiral"
+	}
+
+	dynasty_names = {
+		"dynn_Elldahlen"
+		"dynn_Setharel"
+		"dynn_Tarndruil"
+		"dynn_Lutare"
+		"dynn_Mahariel"
+		"dynn_Silsam"
+		"dynn_Talas"
+		"dynn_Adahlenansal" # The Non-Canon ones Start Here
+		"dynn_Alhanan"
+		"dynn_Andruilahlen"
+		"dynn_Basolasan"
+		"dynn_Banalharel"
+		"dynn_Dafen"
+		"dynn_Dalavadahlin"
+		"dynn_Dheala"
+		"dynn_Dirthalis"
+		"dynn_Dorfelgar"
+		"dynn_Dorfenan"
+		"dynn_Egaradhal"
+		"dynn_Ehan"
+		"dynn_Elgarenansal"
+		"dynn_Elgarnanvir"
+		"dynn_Elgarenasal"
+		"dynn_Elvalaslinor"
+		"dynn_Enastemaan"
+		"dynn_Erelanis"
+		"dynn_Ethanehn"
+		"dynn_Evunel"
+		"dynn_Fensulahan"
+		"dynn_Feneth"
+		"dynn_Galantaan"
+		"dynn_Ghilanan"
+		"dynn_Hahrednan"
+		"dynn_Hahrenastan"
+		"dynn_Halamathim"
+		"dynn_Halamenfenim"
+		"dynn_Halamharel"
+		"dynn_Halanuminan"
+		"dynn_Haminsahlin"
+		"dynn_Harelan"
+		"dynn_Lasvhenan"
+		"dynn_Lasamhalan"
+		"dynn_Lasethan"
+		"dynn_Lashalaninan"
+		"dynn_Laslathan"
+		"dynn_Lasolasan"
+		"dynn_Lastarentan"
+		"dynn_Lathemathe"
+		"dynn_Lathnan"
+		"dynn_Mashemvhen"
+		"dynn_Mahrelan"
+		"dynn_Mamenesal"
+		"dynn_Marenasan"
+		"dynn_Mashem"
+		"dynn_Revasolasan"
+		"dynn_Revadahlen"
+		"dynn_Revasvir"
+		"dynn_Revasalas"
+		"dynn_Revasdaris"
+		"dynn_Shemhallavir"
+		"dynn_Shemshiral"
+		"dynn_Shemviran"
+		"dynn_Sulahnan"
+		"dynn_Tanvhenas"
+		"dynn_Tantaren"
+		"dynn_Thenerashiral"
+		"dynn_Thenrenan"
+		"dynn_Utheneran"
+		"dynn_Varasalan"
+		"dynn_Varthenerasan"
+		"dynn_Varvunin"
+		"dynn_Vashiral"
+	}
+
+	male_names = { #Canon names
+		阿布厄尔阿斯 阿姆厄尔伊德安 阿特赫尔阿斯 
+		布亚斯奥斯 
+		克阿姆恩 克阿尔翁 克伊利伊安 克伊尔伊安
+		德阿夫尔因 德艾格安 
+		厄布 厄尔安德因 厄尔德尔因
+		弗阿尔阿德赫因 弗阿尔奥斯 弗厄尔阿斯安 弗厄恩阿尔厄尔
+		赫阿姆韦尔 赫阿尔厄尔 赫阿斯安德耶尔 赫阿沃厄恩 
+		伊尔恩 伊尔奥尔恩 伊斯伊尔恩 
+		吉阿克恩 吉奥斯厄尔 吉乌恩阿尔 
+		尔因德厄尔 尔奥尔阿恩伊尔 
+		姆阿赫安翁 姆阿尔恩 姆阿斯阿尔伊安 姆阿斯阿尔因 
+		恩厄特赫尔阿斯 恩奥姆阿尔伊斯 
+		奥尔阿弗因 
+		普艾夫厄尔 普厄利伊安
+		尔阿吉姆厄尔 尔阿尔阿斯
+		斯阿尔厄尔 什阿尔特安 什伊夫阿恩阿斯 斯乌尔安 
+		特阿尔伊姆 特阿姆尔恩 特阿夫恩 特厄尔阿斯 斯厄尔赫恩 斯厄尔翁 
+		夫阿赫恩厄尔 夫阿尔奥尔因 夫阿尔阿斯奥尔恩 
+		伊厄夫夫恩 
+		兹阿特赫尔伊安 
+	}
+
+	female_names = { #Canon names
+		阿德安恩阿 阿德阿尔阿 安德阿尔 奥德恩 阿尔亚恩 阿尔亚恩伊 阿尔伊恩阿 阿什阿利
+		布厄利阿尔阿 
+		克阿尔姆阿尔 
+		德阿恩伊尔阿 德厄什安恩阿 德厄斯阿
+		厄利阿恩阿 厄利阿斯因 厄尔因德阿 厄尔恩奥尔阿 厄尔奥尔阿 厄姆阿尔耶恩 
+		弗阿恩奥尔阿 弗伊恩阿 
+		格艾恩阿 格伊什阿尔厄尔 
+		赫安安
+		伊尔安 伊尔安特阿 伊尔斯赫厄 伊恩厄尔亚 伊尔厄尔因
+		尔阿恩阿伊阿 尔厄夫伊恩伊阿 尔因德伊尔阿恩阿厄 尔伊恩阿 
+		姆阿尔阿姆 姆阿尔恩 姆阿尔厄斯阿尔伊 姆厄尔奥尔阿 梅里尔 姆伊赫尔夫阿 姆伊赫尔伊斯 姆伊恩阿厄夫 姆伊特赫尔阿 
+		恩厄尔亚 恩伊斯阿 
+		普阿恩奥沃厄恩 
+		尔阿恩阿利 尔因 
+		斯厄尔伊斯 斯厄尔安恩伊 什伊恩阿什阿 斯约恩阿 斯奥尔安 斯奥尔安
+		特厄尔伊恩 特厄尔阿恩阿德阿斯 特阿恩阿尔厄斯 特阿恩伊厄尔 
+		乌恩阿斯
+		夫阿赫阿尔厄尔 夫阿尔耶尔 维拉娜 夫伊恩厄利
+		伊厄恩阿尔厄尔 
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_ander_elvish = {
+
+	cadet_dynasty_names = { #TODO
+		"dynn_Trialmont"
+	}
+
+	dynasty_names = { #TODO
+		"dynn_Trialmont"
+	}
+
+	male_names = {
+		5 = {
+			克阿尔奥恩厄尔
+			尔厄奥 
+			沃伊利厄姆 
+		}
+	}
+
+	female_names = {
+		5 = {
+			夫阿尔伊阿 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_antivan_elvish = {
+
+	cadet_dynasty_names = { #TODO
+{"dynn_Mythril"
+	"dynn_Nero"}
+	}
+
+	dynasty_names = { #TODO
+{"dynn_Mythril"
+	"dynn_Nero"}
+	}
+
+	male_names = {
+		5 = {
+			布奥尔伊夫阿尔
+			兹厄夫尔安 
+		}
+	}
+
+	female_names = {
+		5 = {
+			安德阿尔阿特厄伊阿
+			德安'厄尔
+			格尤尔伊
+			尔因恩阿尔阿
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_fereldan_elvish = {
+
+	cadet_dynasty_names = { #TODO
+	    "dynn_Berwick"
+		"dynn_D'Sims"
+		"dynn_Grandin"
+		"dynn_Farrow"
+		"dynn_Surana"
+		"dynn_Tabris"
+		"dynn_Ve'mal"
+	}
+
+	dynasty_names = { #TODO
+		"dynn_Berwick"
+		"dynn_D'Sims"
+	    "dynn_Grandin"
+		"dynn_Farrow"
+		"dynn_Surana"
+		"dynn_Tabris"
+		"dynn_Ve'mal"
+	}
+
+	male_names = {
+		5 = {
+			阿德恩艾 阿德恩 阿尔伊姆 阿恩厄伊尔因 
+			克伊尔伊翁
+			德阿尔伊安
+			格厄斯翁
+			赫阿尔 赫伊恩德厄尔
+			姆伊克阿赫
+			恩厄尔阿尔奥斯 
+			奥利耶 
+			普伊克 普奥尔 普奥特厄尔 
+			斯阿姆韦尔 斯奥尔伊斯
+			特阿厄奥德奥尔 
+			夫阿尔恩德伊安 
+		}
+	}
+
+	female_names = {
+		5 = {
+			阿德阿伊阿 阿姆厄斯伊恩
+			克阿斯
+			德伊尔沃伊恩
+			厄尔安 厄尔夫阿
+			约恩阿
+			吉阿恩阿
+			克阿利伊安
+			尔阿恩阿伊阿 尔奥尔厄尔埃
+			姆伊尔阿
+			恩阿姆阿伊阿 恩厄利阿 恩厄尔亚 恩厄斯亚尔阿 恩厄斯阿 恩伊格厄利阿 恩奥尔阿 
+			斯阿尔厄斯亚 斯恩恩阿 瑟拉 什厄夫尔阿 什亚恩伊
+			特奥尔姆艾 
+			夫阿厄阿 夫阿尔奥尔阿
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_kirkwaller_elvish = {
+
+	cadet_dynasty_names = { #TODO
+{"dynn_Gallard"}
+	}
+
+	dynasty_names = { #TODO
+{"dynn_Gallard"}
+	}
+
+	male_names = {
+		5 = {
+			克厄尔伊姆翁
+			厄尔尔恩
+			弗阿吉
+			吉厄尔德恩 吉厄斯安恩 
+			赫乌翁
+			特奥姆沃伊斯 
+		}
+	}
+
+	female_names = {
+		5 = {
+			阿尔伊埃尔 阿斯恩尔伊尔
+			什厄尔 克奥尔阿
+			德厄尔阿
+			克阿特耶尔阿
+			尔亚
+			恩伊斯阿
+			弗伊尔奥姆厄尔阿
+			尔伊布阿
+			斯阿布伊恩阿 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+
+	}
+}
+
+name_list_nevarran_elvish = {
+
+	cadet_dynasty_names = { #TODO
+		{ "dynnp_di" "dynn_Ladia" }
+	}
+
+	dynasty_names = { #TODO
+		{ "dynnp_di" "dynn_Ladia" }
+	}
+
+	male_names = {
+		5 = {
+			克伊尔奥斯 
+		}
+	}
+
+	female_names = {
+		5 = {
+			沃恩恩阿 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_orlesian_elvish = {
+
+	cadet_dynasty_names = { #TODO
+		"dynn_Andras"
+		"dynn_Boyet"
+		"dynn_Calder"
+		"dynn_Caravu"
+	}
+
+	dynasty_names = { #TODO
+		"dynn_Andras"
+		"dynn_Boyet"
+		"dynn_Calder"
+		"dynn_Caravu"
+	}
+
+	male_names = {
+		5 = { #Canon names
+			安特奥伊恩 阿尔夫因
+			厄尔伊翁 
+			弗阿尔伊斯 
+			格阿尔阿赫厄尔 格阿尔伊斯 
+			尔阿兹阿尔奥 尔厄姆厄特 尔恩恩安 
+			姆伊尔德尔奥姆厄尔 
+			弗阿尔阿姆奥恩德 
+			斯耶尔伊格 
+			斯阿尔 特赫尔恩
+			夫伊克特奥尔 
+		}
+	}
+
+	female_names = {
+		5 = { #Canon names
+			阿尔伊德阿 
+			布里亚拉 
+			克奥尔埃特 
+			德伊斯伊尔埃尔
+			厄尔尔伊恩阿 
+			弗约恩阿
+			格厄斯安 
+			伊斯厄伊阿 
+			吉因埃特
+			克阿特耶尔
+			姆厄尔 
+			姆厄利伊斯
+			斯伊德奥恩阿 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_night_elves" }
+	}
+}
+
+name_list_tevene_elvish = {
+
+	cadet_dynasty_names = { #TODO
+{"dynn_Cestes"
+"dynn_Varvel"}
+	}
+
+	dynasty_names = { #TODO
+{"dynn_Cestes"
+"dynn_Varvel"}
+	}
+
+	male_names = {
+		5 = {
+			阿尔阿尔伊斯
+			赫阿尔奥斯
+			尔厄特奥
+			恩厄布
+			夫厄斯 
+		}
+	}
+
+	female_names = {
+		5 = {
+			德厄夫厄尔阿
+			弗奥尔阿
+			伊尔伊安
+			吉厄斯
+			克阿斯
+			姆伊尔亚姆 
+			奥尔阿恩阿
+			夫阿尔阿恩伊阿 
+		}
+	}
+
+	# Chance of male children being named after their paternal or maternal grandfather, or their father. Sum must not exceed 100.
+	pat_grf_name_chance = 0
+	mat_grf_name_chance = 0
+	father_name_chance = 0
+	
+	# Chance of female children being named after their paternal or maternal grandmother, or their mother. Sum must not exceed 100.
+	pat_grm_name_chance = 0
+	mat_grm_name_chance = 0
+	mother_name_chance = 0
+
+	mercenary_names = {
+		{ name = "mercenary_company_masterless" }
+	}
+}

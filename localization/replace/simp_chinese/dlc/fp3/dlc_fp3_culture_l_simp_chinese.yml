@@ -1,0 +1,5 @@
+﻿l_simp_chinese:
+ tradition_fp3_beacon_of_learning_name:0 "学术灯塔"
+ tradition_fp3_beacon_of_learning_desc:0 "作为安提瓦、奥莱与泰温特学术的交汇点，此文化以科学进步为傲。"
+ culture_parameter_can_appoint_court_scholar:0 "可任命#high $court_scholar_court_position$#! [court_position|E]"
+ culture_parameter_guardian_education_better_outcomes:0 "此文化的[guardians|E]更可能向他们的[wards|E]提供更好的[education_traits|E]"
