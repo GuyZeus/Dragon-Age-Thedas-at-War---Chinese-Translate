@@ -32,9 +32,12 @@
  doctrine_unlanded_sages_desc:0 "[Concept('mage','Mages')|E]被接纳甚至被尊为能向凡庶展露智慧、通连[fade|E]的贤者或顾问。然其持有[land|E]之[titles|E]为禁，盖因[dataw_magic|E]不容于王座。"
  doctrine_persecution_name:0 "迫害"
  doctrine_persecution_desc:0 "[Concept('mage','Mages')|E]沦为迫害之标，被迫藏匿其能。"
+  doctrine_unregulated_magic_name: "不受管控的魔法"
+  doctrine_unregulated_magic_desc: "此信仰认为[dataw_magic|E]应可自由使用，不受任何限制。"
  court_enchanter_allowed_name:0 "准许宫廷法师"
  court_enchanter_disallowed_name:0 "禁绝宫廷法师"
  doctrine_parameter_circle_system_active:0 "[circle|E] 政体现行。"
  doctrine_parameter_persecution_active:0 "法师将遭迫害，并会伺机逃离。"
  doctrine_parameter_tranquil_solution_active:0 "法师将被迫与[fade|E]断绝往来。"
+  tranquil_solution_active_name: "法师将被强制切断与[fade|E]的联系"
 

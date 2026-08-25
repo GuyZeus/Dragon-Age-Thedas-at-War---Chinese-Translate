@@ -1,0 +1,13 @@
+{
+ "dlc/ce1/legends_l_english.yml||legend_trefir_desc": "安德拉丝特将赫萨里安之刃赐予卑微的奴隶特雷菲尔。她对他说：\"拿起这把剑，将我的审判带给世间。\"他接过剑，从此成为她正义的工具。",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamation": "费罗登收复",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclaiming": "费罗登收复中",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamations": "费罗登收复行动",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamation_desc": "这是[fereldan_struggle|E]的[struggle_involved|E][rulers|E]可用的一种特殊[war|E]。\\n\\n进攻方旨在征服一座[duchy|E]，其中包含由[struggle_interloper|E]或[struggle_uninvolved|E][ruler|E]持有的任意[struggle_involved|E][counties|E]；若他们在该公国之外不持有土地，则可将其[vassalize|E]。",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||outsider_test_60": "你[hold|E]至少60%的[GetGeographicalRegion('custom_fereldan_struggle').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||struggle_secure_fereldan_foothold_empire_held_effect_tt": "你将创建[GetTitleByKey('e_ferelden').GetName]，并可自由将其授予一位忠诚的封臣",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||struggle_secure_fereldan_foothold_ends_the_struggle_tt": "你将终结[GetGeographicalRegion('custom_fereldan_struggle').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||orlais_hegemony_poggers": "你将改革[GetTitleByKey('h_orlais').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||subdue_the_dog_lords_decision_confirm": "安德拉丝特的故乡如今已托付良人",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||subdue_the_dog_lords_decision_tooltip": "让犬领们俯首听命！"
+}

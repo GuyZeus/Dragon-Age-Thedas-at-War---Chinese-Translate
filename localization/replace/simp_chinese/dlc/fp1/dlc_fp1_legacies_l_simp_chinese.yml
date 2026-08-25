@@ -7,6 +7,7 @@
  fp1_adventure_legacy_4_name:0 "老练的探险家"
  fp1_adventure_legacy_5_name:0 "分散统治"
  fp1_pillage_legacy_track_name:0 "劫掠"
+ fp1_pillage_legacy_track_desc:0 "常言道：“战利品归于[GetPlayer.GetDynasty.GetBaseNameNoTooltip]宗族！”"to the [GetPlayer.GetDynasty.GetBaseNameNoTooltip] Family go the spoils!""
  fp1_pillage_legacy_1_name:0 "海上群狼"
  fp1_pillage_legacy_2_name:0 "货舱常有余位"
  fp1_pillage_legacy_3_name:0 "惯于绑架者"

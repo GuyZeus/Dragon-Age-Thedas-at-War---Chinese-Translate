@@ -1,5 +1,6 @@
 ﻿l_simp_chinese:
  yearly.9020.t:0 "猛犬"
+ yearly.9020.desc:1 "[marshal.Custom2('MyCharacterIntroduction', ROOT.Char)|U]向我走来，[marshal.GetHerHis]脸上还挂着一丝笑意。[marshal.GetSheHe|U]解释说，[county.GetNameNoTooltip]的一位监督送我一份真正让人印象深刻的礼物，请我和[marshal.GetHerHim]一起去看看。\n\n确实让人印象深刻！我走出去，看到一只#emphasis 巨大的#!象。比我以前见过的任何一只都大。这只野兽一定能给敌人带来毁灭。"The pup has yet to imprint on a master," my [marshal.GetCouncilTitle] tells me. "With some training, we can find an ideal partner for her.""
  yearly.9020.a:0 "我要与这猛兽缔结羁绊，亲自带她上战场。"
  yearly.9020.b:1 "[marshal.GetCouncilTitle]。这畜生归你了。"
  yearly.9020.c:2 "我的$knight_culture_player_no_tooltip_lowercase$[knight.GetTitledFirstNameNoTooltip]定能善加利用。"

@@ -1,5 +1,6 @@
 ﻿l_simp_chinese:
  court.4750.t:0 "我需一位英雄"
+ court.4750.desc:0 "最近，一位新宾客来到了我的宫廷，是一位在地方上享有盛誉的能言善辩的诗人。\n\n“[ROOT.GetCharacter.GetLadyLord]，过去的说书人都会投靠军阀，因此我[poet.GetFirstName]，希望能得到你的工作。请允许我证明我的价值！也许我可以将下一部作品献给你！”\n\n“我专攻大史诗，伟大的[ROOT.Char.GetTitleAsName]：你想让我唱哪位英雄？”"Cross not my path unless you are a descending muse! Oh-" the poet's face lights up in elation. "You may have the inspiration I crave. My [ROOT.GetCharacter.GetLadyLord], I am seeking a theme for my next work."\n\n"Could you tell me who your favorite hero is?""
  court.4750.a:0 "编一段神圣者约翰治世的故事！"
  court.4750.b:0 "安德拉丝特！一首吟咏她驰骋的歌谣！"
  court.4750.c:0 "韦雷纳斯真是个果敢的人物！"
@@ -18,6 +19,7 @@
  court.4751.topic.ruler_hero:0 "我英勇的一生，"
  court.4751.topic.unexpected:0 "却非如我所期。"
  court.4751.ruler_character:0 "\n\n匆匆翻过那些彩饰手抄本，竟见我与那英雄并列，成了书中人物！\n\n"
+ court.4701.pope_joan_desc:0 "\n\n我匆匆扫了一眼插图，意识到彩饰中琼安的面容用了我的相貌特征，感觉就像我本人一样！\n\n[poet.GetTitledFirstNameNoTooltip|U]朝我斜过身来。“您的魅力远超我们的女教宗。说到约安纳的情人说服她穿上男装，在雅典从事研究时，我向你献上这段文字，希望这个我#EMP 应当#!崇拜的人物就是您。”"Your charms far exceed that of our Divine. As John's lover convinced him to dress as a woman and undertake study in Val Royaux, I grant you this text wishing the figure I am supposed to worship were you.""
  court.4701.ruler_hero_desc:0 "这诗写的是我端坐王座、碌碌无为却何等荣耀。毕竟，若御臀挪得太远，那些欲亲吻它的人该往何处寻？"
  court.4751.topic.lady_godiva_desc:0 "在此诗中，你与安德拉丝特并辔而行。一般美丽——却也一般赤裸！"
  court.4751.topic.sinbad_desc:0 "我是韦雷纳斯在冒险中屡屡相遇的神秘人物。我是从那巨硕的污秽之卵中孵出的生灵。我是博里克海洋的老友，多年攀附韦雷纳斯肩头。我是那食人巨人的囚徒。"

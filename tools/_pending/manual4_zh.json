@@ -1,0 +1,6 @@
+{
+ "event_localization/historical_characters_l_english.yml||historical_character.flemeth": "弗莱梅斯以\"荒野女巫\"与\"复仇之母\"之名著称。她本是一位美丽的女子，嫁给了吟游诗人奥塞恩，后来自愿被卖给科诺巴尔领主。当科诺巴尔背叛这对年轻夫妇时，弗莱梅斯召唤了一个灵体来助她复仇。数个世纪以来，她生活在科卡里荒野，诞下了众多女儿——正是这些女儿被她用来延续自己的生命。多年来，弗莱梅斯曾相助费罗登的诸多显赫人物，其中包括卡伦哈德、戴恩与马里克·瑟林。",
+ "event_localization/historical_characters_l_english.yml||historical_character.flemeth.dalish": "弗莱梅斯以\"荒野女巫\"与[Glossary('Asha-Bellanar','Asha_bellanar_GLOSS')]之名著称。她本是一位美丽的女子，嫁给了吟游诗人奥塞恩，后来自愿被卖给科诺巴尔领主。当科诺巴尔背叛这对年轻夫妇时，弗莱梅斯召唤了一个灵体来助她复仇。数个世纪以来，她生活在科卡里荒野，诞下了众多女儿——正是这些女儿被她用来延续自己的生命。多年来，弗莱梅斯曾相助费罗登的诸多显赫人物，其中包括卡伦哈德、戴恩与马里克·瑟林。",
+ "event_localization/historical_characters_l_english.yml||historical_character.flemeth_job": "一位神秘的女巫",
+ "event_localization/historical_characters_l_english.yml||Asha_bellanar_GLOSS": "年长的女子"
+}

@@ -1,5 +1,6 @@
 ﻿l_simp_chinese:
  court.9100.t:0 "安提瓦娱乐"
+ court.9100.desc: "“噢，非常棒！[food_lover_1.Custom('GetExpensiveMeal')|U]，我的最爱！”[food_lover_1.GetFirstName]兴高采烈地呼喊道，不断地往[food_lover_1.GetHerselfHimself]自己嘴里塞食物。身旁的仆从马不停蹄地往餐盘里装新的餐点。\n\n“啊，我亲爱的[food_lover_2.Custom('GetExpensiveDessert')]，你怎么能这么美味！”[food_lover_2.GetFirstName]像歌唱一般地说道。\n\n“就现在，这就是生活的全部真谛！仆人，更多的[food_lover_1.Custom('GetExpensiveDrink')]，搞快一点！”[food_lover_3.GetFirstName]这么要求道。\n\n看来，我的廷臣们都非常的尽兴！"Ah, excellent! [food_lover_1.Custom('GetExpensiveMeal')|U], my favorite!" [food_lover_1.GetFirstName] bellows merrily, gorging [food_lover_1.GetHerselfHimself] as the servant desperately steadies the serving tray.\n\n"Oh, my beloved [food_lover_2.Custom('GetExpensiveDessert')], you truly are delectable!" [food_lover_2.GetFirstName] says with a singing voice.\n\n"Now, this is what life is all about! Servants, more [food_lover_1.Custom('GetExpensiveDrink')], now!" [food_lover_3.GetFirstName] demands.\n\nIt would appear that my courtiers are enjoying themselves!"
  court.9100.a:0 "少饕餮，多劳作！"
  court.9100.b:0 "你们皆当享尽上乘！"
  court.9100.c:0 "替我留些酒，[food_lover_3.GetFirstNameNoTooltip]——与友共饮方为上佳！"

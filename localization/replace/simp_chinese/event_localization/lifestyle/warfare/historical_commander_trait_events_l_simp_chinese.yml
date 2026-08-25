@@ -1,5 +1,7 @@
 ﻿l_simp_chinese:
  historical_commander_trait.reject.tt:1 "#F 你当另寻灵感#!"
+ historical_commander_trait.0001.t:0 "“罗马之敌”"The Shield of Orzammar""
+ historical_commander_trait.0001.desc:1 "在研究古代将领的战术时，我了解了汉尼拔·巴卡在第二次布匿战争中的勇猛壮举，我分外[ROOT.Char.Custom('surprised_reaction')]。\n\n#F 汉尼拔被誉为“罗马之敌”，他最杰出的战绩便是坎尼会战，这场会战中他以大约50000兵力包围了罗马86000人的军队。被围困的罗马军队难以撤离，仅有3000人在屠杀中幸免。#!"The Shield of Orzammar", Aeducan's crowning achievement was the defense of the city, where his army of roughly 50,000 outmaneuvered and encircled the larger 86,000 darkspawn horde. Surrounded and unable to retreat, only 3,000 darkspawn survived the massacre.#!"
  historical_commander_trait.0001.a:0 "如阿杜卡恩一般，我将歼灭我的敌人！"
  historical_commander_trait.0001.b:0 "阿杜卡恩堪称消耗战之真正大师。"
  historical_commander_trait.0001.c:0 "多变不拘，正是阿杜卡恩最大的长处。"

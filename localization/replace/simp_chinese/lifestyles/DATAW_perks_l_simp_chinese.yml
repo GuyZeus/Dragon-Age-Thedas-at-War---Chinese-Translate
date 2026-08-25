@@ -32,6 +32,7 @@
  heroic_offense_perk_effect:0 "赋予目标一个增加阵亡的修正。"
  haste_perk_name:0 "疾速"
  haste_perk_effect:0 "赋予目标更迅捷的移动与行军速度。"
+ debug_testttt: "[spell_caster.GetFirstName]对[spell_target.GetFirstName]施放了[spell_caster.Char.MakeScope.Var( 'spell_selected' ).GetFlagName]"
  life_ward_perk_name:0 "生命守御"
  life_ward_perk_effect:0 "为目标施下护盾，使其在五年内不因任何缘由殒命。此术每名目标仅可施放一次。"
  spell_wisp_perk_name:0 "法术精魄"

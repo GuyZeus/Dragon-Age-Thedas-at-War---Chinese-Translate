@@ -1,0 +1,777 @@
+{
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6000.a": {
+  "en": "\"I swear it now — #EMP the Confederation, forever!#!\"",
+  "zh": "“我在此发誓——#EMP 联盟，永不解散！#!”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6000.b": {
+  "en": "\"Come, family: be known to your sworn kin!\"",
+  "zh": "“来吧，亲族们：向你们的结义兄弟亮相！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6001.desc": {
+  "en": "#EMP \"First among the chieftains! [ROOT.Char.GetTitleAsName] by sacred oath and the tribes' acclaim!\"#!\\n\\n[loyal_vassal.GetTitledFirstName] swings [loyal_vassal.GetHerHis] sword in my direction, hand on heart. [loyal_vassal.GetSheHe|U] ceases shouting, and speaks a grave promise.\\n\\n\"We do not know the [old_de_jure.GetBaseName] in [loyal_vassal.GetPrimaryTitle.GetBaseNameNoTier]: we love [ROOT.Char.GetPrimaryTitle.GetDefinitiveName], and my people swear to honor it forever! #EMP Forever!#!\"",
+  "zh": "#EMP “酋长之首！[ROOT.Char.GetTitleAsName]，由神圣誓言与各部族拥立！”#!\\n\\n[loyal_vassal.GetTitledFirstName]手持利剑，[loyal_vassal.GetHerHis]向我举剑致意，另一手放在胸口。[loyal_vassal.GetSheHe|U]停止了高声呐喊，郑重地许下誓言：\\n\\n“在[loyal_vassal.GetPrimaryTitle.GetBaseNameNoTier]，我们不承认那老旧的[old_de_jure.GetBaseName]，我们只爱[ROOT.Char.GetPrimaryTitle.GetDefinitiveName]，我的族人发誓将永远效忠于它！#EMP 永远！#!”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6001.a": {
+  "en": "\"Heed me well. I will build us a future.\"",
+  "zh": "“听我说，我会为我们建设未来。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6001.b": {
+  "en": "\"This fellowship must live on and on!\"",
+  "zh": "“这份同盟必须永续不灭！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6010.desc": {
+  "en": "A settlement on the outskirts of [location.GetTitle.GetBaseNameNoTier] burns.\\n\\n\"Raiders,\" explains a [host.GetPrimaryTitle.GetAdjective] [host.Custom('KnightCultureNoTooltipLowercase')]. \"Outcasts from the tribes. The [assailer.GetTitleAsName] of [assailer.GetPrimaryTitle.GetNameNoTier] sends them riding here. Pays the scum to slight our Confederation's [host.GetTitleAsName].\"\\n\\n\"[host.GetTitledFirstNameNoTooltip] takes the throne #EMP alone#!,\" mutters a chieftain. \"We will long, I fear, for when our peoples faced evils together...\"",
+  "zh": "[location.GetTitle.GetBaseNameNoTier]外围的一个定居点正在燃烧。\\n\\n“劫匪，”一名[host.GetPrimaryTitle.GetAdjective]的[host.Custom('KnightCultureNoTooltipLowercase')]解释道，“是被逐出的部落败类。[assailer.GetTitleAsName]派他们来，[assailer.GetPrimaryTitle.GetNameNoTier]给这些渣滓钱，羞辱我们的联盟[host.GetTitleAsName]。”\\n\\n“[host.GetTitledFirstNameNoTooltip]是#EMP 独自#!坐上王座的，”一名酋长低声道，“我怕是会怀念我们曾并肩抵御邪恶的岁月……”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6010.a": {
+  "en": "#EMP \"My warriors still fight for us all!\"#!",
+  "zh": "#EMP “我的战士们仍为我们所有人而战！”#!",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6010.b": {
+  "en": "\"Our throne is no sacred thing...\"",
+  "zh": "“我们的宝座并不神圣……”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6010.c": {
+  "en": "\"If #EMP I#! were heeded, these humiliations would end!\"",
+  "zh": "“若是#EMP 我#!掌权，这种羞辱早已结束！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.desc": {
+  "en": "\"[assailer.GetName] brings fire! To scorn your crowning, our foul neighbor sent pillagers traveling far!\" cries my [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('loyal_vassal'))], [loyal_vassal.GetName], having brought me to this place of [assailer.GetTitledFirstNamePossessiveNoTooltip] insult.\\n\\nA scrubby little clutch of huts outside [location.GetName] is all that burns, yet [loyal_vassal.GetTitledFirstNameNoTooltip] shakes with rage.\\n\\n\"[ROOT.Char.GetPrimaryTitle.GetDefinitiveName] still #EMP means something,#!\" [loyal_vassal.GetSheHe] swears, \"and I still stand ready to defend it! Accept my warrior's oath! The [assailer.GetPrimaryTitle.GetAdjective] filth — and all others — will face my warbands when they darken our lands!\"",
+  "zh": "“[assailer.GetName]带来了烈火！我们渣滓邻居远道而来，玷污你这神圣的加冕！”我的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('loyal_vassal'))][loyal_vassal.GetName]怒吼道。\\n\\n不过是[location.GetName]外的一片简陋小屋被焚，但[loyal_vassal.GetTitledFirstNameNoTooltip]硬是把我带到了这受辱之地[assailer.GetTitledFirstNamePossessiveNoTooltip]，浑身颤抖，满腔愤怒。\\n\\n“[ROOT.Char.GetPrimaryTitle.GetDefinitiveName]仍然#EMP 意义非凡#!，”[loyal_vassal.GetSheHe]发誓道，“我仍准备好为它而战！接受我的战士誓言！不论是[assailer.GetPrimaryTitle.GetAdjective]的败类，还是其他来犯之敌，都会倒在我的战团脚下！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.a": {
+  "en": "\"Put down your arms. Have faith in [ROOT.Char.GetFaith.HighGodNamePossessive] peace.\"",
+  "zh": "“放下武器，相信[ROOT.Char.GetFaith.HighGodNamePossessive]的和平。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.b": {
+  "en": "\"Young and old: let no warrior be idle.\"",
+  "zh": "“老少皆兵，全员待命！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.c": {
+  "en": "\"Fight with me, bravest of the [loyal_vassal.GetCulture.GetCollectiveNounNoTooltip]!\"",
+  "zh": "“最勇敢的[loyal_vassal.GetCulture.GetCollectiveNounNoTooltip]，随我而战！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.d_house": {
+  "en": "\"[ROOT.Char.GetHouse.GetName|U] defends this realm.\"",
+  "zh": "“[ROOT.Char.GetHouse.GetName|U]捍卫这片土地。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6011.d": {
+  "en": "\"Rest. Vigil is your [ROOT.Char.GetTitleAsNamePossessiveNoTooltip] duty.\"",
+  "zh": "“休息吧。守夜是你们[ROOT.Char.GetTitleAsNamePossessiveNoTooltip]的责任。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.desc": {
+  "en": "\"How can we be expected to smile?\" growls my [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('supporter'))], [supporter.GetName]. \"Swish [ROOT.Char.Custom('RegionalDrink')], praise peace, hope for the future of the realm...\"\\n\\n[supporter.GetSheHe|U] glares into a dubious nest of [foe.GetPrimaryTitle.GetAdjective] nobles.\\n\\n\"...while #EMP vermin#! eye us evilly and plot your downfall, my [ROOT.Char.GetTitleAsName]!\" [supporter.GetSheHe] spits. \"Give me leave to sound my warhorn! I'll thrash [foe.GetName], make no mistake!\"",
+  "zh": "“我们怎能笑得出来？”我的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('supporter'))][supporter.GetName]低声咆哮道，“让我们举杯赞美和平，共饮美好的[ROOT.Char.Custom('RegionalDrink')]，期盼领地的未来……”\\n\\n[supporter.GetSheHe|U]怒视着那群可疑的[foe.GetPrimaryTitle.GetAdjective]贵族。\\n\\n“而#EMP 鼠辈#!却邪恶地盯着我们，密谋你的覆灭，我的[ROOT.Char.GetTitleAsName]！”[supporter.GetSheHe]啐了一口，“我一旦有机会吹响战争号角！我定让[foe.GetName]吃不了兜着走！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.a": {
+  "en": "\"Empty your lands into your armies, and strike!\"",
+  "zh": "“倾尽国土，扩充军队，出击！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.b": {
+  "en": "\"Bend all [supporter.GetPrimaryTitle.GetNameNoTierNoTooltip] to [foe_2.GetTitledFirstNamePossessiveNoTooltip] defeat!\"",
+  "zh": "“令[foe_2.GetTitledFirstNamePossessiveNoTooltip]惨败，[supporter.GetPrimaryTitle.GetNameNoTierNoTooltip]尽归王权！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.c": {
+  "en": "\"Crush [foe.GetTitledFirstNameNoTooltip], with my leave.\"",
+  "zh": "“给我许可，我就能碾碎[foe.GetTitledFirstNameNoTooltip]！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.d": {
+  "en": "\"[foe_2.GetTitledFirstNameNoTooltip] is your foe!\"",
+  "zh": "“[foe_2.GetTitledFirstNameNoTooltip]才是你的敌人！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6020.e": {
+  "en": "\"Come, come. Such passion belongs at my dining-table.\"",
+  "zh": "“别激动，这般激情留到我餐桌上去用！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6030.desc": {
+  "en": "\"Oh yes, [ROOT.Char.GetFirstName],\" mutters [host.GetTitledFirstName], slyly, \"it is #EMP good#! being [host.GetTitleAsNameNoTooltip]...\"\\n\\nBefore us, a chamber flush with naked flesh. Courtesans blush invitingly, as [host.GetFirstNameNoTooltip] turns to me with a smutty smile. \"A [host.GetTitleAsNameNoTooltip] must be generous. Any of these [fearsome_courtesan.GetWomenMen], these celebrants... can be yours. Yours for the night, for many nights... these [fearsome_courtesan.Custom('GirlBoyPlural')] are eager to share their #EMP talents#! with you.\"",
+  "zh": "“哦，是的，[ROOT.Char.GetFirstName]，”[host.GetTitledFirstName]狡黠地喃喃自语，“成为[host.GetTitleAsNameNoTooltip]可真是#EMP 美妙极了#!……”\\n\\n在我们面前，是一间布满赤裸肌肤的房间。交际花们面带羞涩、含情脉脉，而[host.GetFirstNameNoTooltip]则带着猥亵的笑容转向我。“[host.GetTitleAsNameNoTooltip]必须慷慨。你可随意选择——这些[fearsome_courtesan.GetWomenMen]，这些参加庆典的人……都属于你。今晚、亦或许多夜晚……这些[fearsome_courtesan.Custom('GirlBoyPlural')]，渴望与你#EMP 分享他们的天赋#!。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6100.desc_byzantine": {
+  "en": "The purple [Glossary( 'chlamys', 'CHLAMYS_GLOSS' )] — in the light of a thousand candles, resplendent — is swathed over my shoulders. #EMP \"Glory to God in the highest!\"#! cry those assembled. #EMP \"And on earth, peace!#!\" The prelate intones: \"In the name of the Father, the Christ [Glossary( 'Pantokrator', 'PANTOKRATOR_GLOSS')], and of the Holy Ghost, I charge you, [host.GetFirstNameRegnal], to rule as [Glossary( 'Augoustos', 'AUGOUSTOS_GLOSS')] of the [Glossary( 'Romaioi', 'ROMAIOS_GLOSS' )], and shepherd of God's faithful.\"",
+  "zh": "紫色的[Glossary( '短氅', 'CHLAMYS_GLOSS' )]——在千烛辉映下璀璨夺目——披覆于我的双肩。#EMP “在至高之处荣耀归于上帝！”#!众人齐声高呼，#EMP “愿地上得享平安！”#!教长用特别的语调说道：“因父及基督[Glossary( '全能者', 'PANTOKRATOR_GLOSS')]及圣灵之名，我嘱咐你，[host.GetFirstNameRegnal]，作为[Glossary( '奥古斯都', 'AUGOUSTOS_GLOSS')]统治[Glossary( '罗迈伊', 'ROMAIOS_GLOSS' )]子民，成为上帝信众的牧者。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6100.desc_byzantine_femme": {
+  "en": "The purple [Glossary( 'chlamys', 'CHLAMYS_GLOSS' )] — in the light of a thousand candles, resplendent — is swathed over my shoulders. #EMP \"Glory to God in the highest!\"#! cry those assembled. #EMP \"And on earth, peace!#!\" The prelate intones: \"In the name of the Father, the Christ [Glossary( 'Pantokrator', 'PANTOKRATOR_GLOSS')], and of the Holy Ghost, I charge you, [host.GetFirstNameRegnal], to rule as [Glossary( 'Augousta', 'AUGOUSTOS_GLOSS')] of the [Glossary( 'Romaioi', 'ROMAIOS_GLOSS' )], and shepherd of God's faithful.\"",
+  "zh": "紫色的[Glossary( '短氅', 'CHLAMYS_GLOSS' )]——在千烛辉映下璀璨夺目——披覆于我的双肩。#EMP “在至高之处荣耀归于上帝！”#!众人齐声高呼。#EMP “愿地上得享平安！”#!教长用特别的语调说道：“因父及基督[Glossary( '全能者', 'PANTOKRATOR_GLOSS')]及圣灵之名，我嘱咐你，[host.GetFirstNameRegnal]，作为[Glossary( '奥古斯塔', 'AUGOUSTOS_GLOSS')]统治[Glossary( '罗迈伊', 'ROMAIOS_GLOSS' )]子民，成为上帝信众的牧者。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6100.desc_byzantine_guest": {
+  "en": "The purple [Glossary( 'chlamys', 'CHLAMYS_GLOSS' )] — in the light of a thousand candles, resplendent — is swathed over [host.GetFirstNamePossessiveRegnal] shoulders. #EMP \"Glory to God in the highest!\"#! cry those assembled. #EMP \"And on earth, peace!#!\" The prelate intones: \"In the name of the Father, the Christ [Glossary( 'Pantokrator', 'PANTOKRATOR_GLOSS')], and of the Holy Ghost, I charge you, [host.GetFirstNameRegnal], to rule as [Glossary( 'Augoustos', 'AUGOUSTOS_GLOSS')] of the [Glossary( 'Romaioi', 'ROMAIOS_GLOSS' )], and shepherd of God's faithful.\"",
+  "zh": "紫色的[Glossary( '短氅', 'CHLAMYS_GLOSS' )]——在千烛辉映下璀璨夺目——披覆于[host.GetFirstNamePossessiveRegnal]肩头。#EMP “在至高之处荣耀归于上帝！”#!众人齐声高呼。#EMP “愿地上得享平安！”#!教长用特别的语调说道：“因父及基督[Glossary( '全能者', 'PANTOKRATOR_GLOSS')]及圣灵之名，我嘱咐你，[host.GetFirstNameRegnal]，作为[Glossary( '奥古斯都', 'AUGOUSTOS_GLOSS')]统治[Glossary( '罗迈伊', 'ROMAIOS_GLOSS' )]众民，成为上帝信众的牧者。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6100.desc_byzantine_femme_guest": {
+  "en": "The purple [Glossary( 'chlamys', 'CHLAMYS_GLOSS' )] — in the light of a thousand candles, resplendent — is swathed over [host.GetFirstNamePossessiveRegnal] shoulders. #EMP \"Glory to God in the highest!\"#! cry those assembled. #EMP \"And on earth, peace!#!\" And the prelate intones: \"In the name of the Father, the Christ [Glossary( 'Pantokrator', 'PANTOKRATOR_GLOSS')], and of the Holy Ghost, I charge you, [host.GetFirstNameRegnal], to rule as [Glossary( 'Augousta', 'AUGOUSTOS_GLOSS')] of the [Glossary( 'Romaioi', 'ROMAIOS_GLOSS' )], and shepherd of God's faithful.\"",
+  "zh": "紫色的[Glossary( '短氅', 'CHLAMYS_GLOSS' )]——在千烛辉映下璀璨夺目——披覆于[host.GetFirstNamePossessiveRegnal]肩头。#EMP “在至高之处荣耀归于上帝！”#!众人齐声高呼。#EMP “愿地上得享平安！”#!教长用特别的语调说道：“因父及基督[Glossary( '全能者', 'PANTOKRATOR_GLOSS')]及圣灵之名，我嘱咐你，[host.GetFirstNameRegnal]，作为[Glossary( '奥古斯塔', 'AUGOUSTOS_GLOSS')]统治[Glossary( '罗迈伊', 'ROMAIOS_GLOSS' )]众民，成为上帝信众的牧者。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6120.desc_low_clergy": {
+  "en": "I am held in contempt by these petty despots, who deliver their sacred request as a belittling insult.\\n\\n\"Servant of [ROOT.Char.GetFaith.HighGodName], do you repent your manifold sins? Do you pledge your mortal whims to preserving [ROOT.Char.GetFaith.HighGodNamePossessive] beloved [host.GetFaith.AltPriestTermPlural]?\"",
+  "zh": "这些可鄙的专制小人蔑视我，竟以嘲弄的口吻陈述神圣请求。\\n\\n“[ROOT.Char.GetFaith.HighGodName]的仆人，你是否忏悔你的罪过？你是否愿意将自己的凡俗意志献于守护[ROOT.Char.GetFaith.HighGodNamePossessive]所钟爱的[host.GetFaith.AltPriestTermPlural]？”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6120.desc_high_clergy": {
+  "en": "I am revered by these intercessors for the divine, and it is with worshipful deference that they beseech:\\n\\n\"Great [host.GetTitleAsName], will you safeguard the faithful and preserve the rights of [ROOT.Char.GetFaith.HighGodNamePossessive] [host.GetFaith.AltPriestTermPlural]?\"",
+  "zh": "这些神的话语人尊崇我，以虔敬的态度祈求：\\n\\n“伟大的[host.GetTitleAsName]，你是否愿意保卫信众，并维护[ROOT.Char.GetFaith.HighGodNamePossessive]所钟爱的[host.GetFaith.AltPriestTermPlural]的权利？”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6120.desc_mid_clergy": {
+  "en": "I am an uncertain figure to these clerics, and they deliver their customary request with true interest.\\n\\n\"Will you safeguard the faithful as their [ROOT.Char.GetTitleAsName]? Will you preserve the rights and privileges of [ROOT.Char.GetFaith.HighGodNamePossessive] [host.GetFaith.AltPriestTermPlural]?\"",
+  "zh": "我在这些教士眼中仍是未知之人，他们带着真挚的好奇提出传统的请求：\\n\\n“你是否愿意作为他们的[ROOT.Char.GetTitleAsName]守护信徒？你是否愿意维护[ROOT.Char.GetFaith.HighGodNamePossessive][host.GetFaith.AltPriestTermPlural]的权利与特权？”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6120.a": {
+  "en": "#EMP \"I shall be a hammer against the infidel!\"#!",
+  "zh": "#EMP “我将成为打击异教徒的铁锤！”#!",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6120.c": {
+  "en": "\"I shall defend [ROOT.Char.GetFaith.HighGodNamePossessive] faithful.\"",
+  "zh": "“我将捍卫[ROOT.Char.GetFaith.HighGodNamePossessive]的信众。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6121.desc_mid_approval": {
+  "en": "\\n\\nAs they come, I ponder... on the breaths bearing the word \"[ROOT.Char.GetTitleAsName]\" I feel neither the strain of love, nor the tinge of loyalty...",
+  "zh": "\\n\\n当他们走来，我思索着……在那一个个呼唤“[ROOT.Char.GetTitleAsName]”的气息中，我感受不到爱的重负，也察觉不到忠诚的痕迹……",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6121.a": {
+  "en": "\"These dissenters are puppets to foreign powers!\"",
+  "zh": "“这些异议者不过是境外势力的傀儡！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6121.d": {
+  "en": "\"Behold, traitors! #EMP Your [ROOT.Char.GetTitleAsNamePossessiveNoTooltip] might!#!\"",
+  "zh": "“叛徒！瞧瞧#EMP 你们的[ROOT.Char.GetTitleAsNamePossessiveNoTooltip]的力量！#!”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.desc": {
+  "en": "\"O [ROOT.Char.Custom('FormalComplimentAdjective')] [ROOT.Char.GetTitleAsName], yours is the face to be gazed upon, yours is the voice of these sacred rites!\" lavishes [advisor.GetTitledFirstName], my [advisor.GetCouncilTitle]. \"Great sovereigns and many [ROOT.Char.Custom('GetLowOfficialPlural')] have come to consider your reign... and where they will stand before [ROOT.Char.GetPrimaryTitle.GetNameNoTierPossessive] new [ROOT.Char.GetTitleAsNameNoTooltip].\"\\n\\n\"While you are busied by formal words, with official matters... #EMP I#! am free to work in quiet corners, and impress your will on those such as... [neighbor.GetName], perhaps?\"",
+  "zh": "“哦，[ROOT.Char.Custom('FormalComplimentAdjective')][ROOT.Char.GetTitleAsName]，您的容颜要收人瞻仰，您的声音将在圣礼中发出！”我的[advisor.GetCouncilTitle][advisor.GetTitledFirstName]吹捧道。“伟大的君主们，以及众多[ROOT.Char.Custom('GetLowOfficialPlural')]，都前来关照您的统治……以及他们将在[ROOT.Char.GetPrimaryTitle.GetNameNoTierPossessive]新的[ROOT.Char.GetTitleAsNameNoTooltip]面前站在何处。”\\n\\n“而当您忙于辞令与政务之时……#EMP 我#!却得以在幽暗角落中自由行事，将您的意志施加于那些人，比如……[neighbor.GetName]？”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.a": {
+  "en": "\"Plead for [disobedient_vassal.GetFirstNamePossessiveNoTooltip] loyalty on my behalf.\"",
+  "zh": "“替我恳求[disobedient_vassal.GetFirstNamePossessiveNoTooltip]效忠。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.b": {
+  "en": "\"Give our fine visitors an informal tour!\"",
+  "zh": "“带我的贵客们去非正式游览！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.c": {
+  "en": "\"The [confederation.GetName] vexes me...\"",
+  "zh": "“[confederation.GetName]让我恼火……”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.supp": {
+  "en": "\"Turn [neighbor.GetFirstNamePossessiveNoTooltip] esteem to submission!\"",
+  "zh": "“将[neighbor.GetFirstNamePossessiveNoTooltip]的尊敬变为服从！”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.d": {
+  "en": "\"Convince [neighbor.GetTitledFirstNameNoTooltip] to give tribute.\"",
+  "zh": "“说服[neighbor.GetTitledFirstNameNoTooltip]纳贡。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ach/dlc_ach_coronation_events_6_l_english.yml||coronation_events.6150.e": {
+  "en": "\"Gather my council, and unite their minds.\"",
+  "zh": "“召集内阁，统一思想。”",
+  "src": "dlc\\ach\\dlc_ach_coronation_events_6_l_simp_chinese.yml"
+ },
+ "dlc/ce1/ce1_epidemic_events_l_english.yml||epidemic_events.1030.desc": {
+  "en": "Some learned members of the [ROOT.Char.Custom('GetCourt')] tell me that the administration of leeches is a definite and sure treatment for imbalanced humors and corruption. However, as [leeched_courtier.GetFirstName] approaches with a ghostly grin, fistful of leeches outstretched, I can't help but doubt if this has all gone too far.\\n\\n\"Leeches! Leeches are the only way to keep [epidemic_scope.GetName] at bay!\"\\n\\nIt contradicts the received wisdom to only use leeches under the guidance of a trained physic — but in these desperate times, can we really afford to wait?",
+  "zh": "[leeched_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)|U]两眼通红闯了进来，手里攥着一袋水蛭。\\n\\n“水蛭是阻止[epidemic_scope.GetName]的唯一方法！”[leeched_courtier.GetSheHe]叫道。\\n\\n按照传统，水蛭疗法只能在专家指导下进行——但现在是危急时刻。我们真的等得起吗？",
+  "src": "dlc\\ce1\\ce1_epidemic_events_l_simp_chinese.yml"
+ },
+ "dlc/ce1/ce1_epidemic_events_l_english.yml||epidemic_events.5900.christian": {
+  "en": "\"Our Father, who art in heaven, hallowed be thy name...\"",
+  "zh": "“我们的天父，愿祢的名受显扬……”",
+  "src": "dlc\\ce1\\ce1_epidemic_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_01": {
+  "en": "#EMP \"...and Elgar’nan, filled with unending rage, finally overthrew the sun by casting him into a great abyss.\"#!",
+  "zh": "#EMP “……渴望摆脱持续不断锤击般的头痛，宙斯的头被劈为两半，从中蹦出了雅典娜，众神之中最睿智者。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_02": {
+  "en": "#EMP \"...and Hessarian, filled with remorse and renewed fervor, adopted the [chant_of_light|E] and brought forward’s Maferath’s treachery for all to see.\"#!",
+  "zh": "#EMP “……于是荷鲁斯与塞特成为死敌，争夺空缺的王位。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_03": {
+  "en": "#EMP \"...and there, the shackles were broken. Shartan lifted his sword, and marched forward, for he would march alongside [andraste|E] in her liberation of all.\"#!",
+  "zh": "#EMP “……自那日起，鲁哈被逐出光明世界，流放到了黑暗世界。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_04": {
+  "en": "#EMP \"...and with the great Emperor’s death, Orlais left behind its first and perhaps greatest ruler, who not only united most of [thedas|E] under one faith, but also saved them from the Second [blight|E].\"#!",
+  "zh": "#EMP “……于是利维坦第五次毁灭了世界，在此过程中死去。但从她身内涌现出了新的陆地、植物和动物。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_05": {
+  "en": "#EMP \"...and, with the dawn of the Thirtieth day came her first vision of the [maker|E], who made her his Bride.\"#!",
+  "zh": "#EMP “……于是他成了森林的阿图阿，坦加罗阿继承了大海，鲁奥莫科继承了颤动的大地，塔菲里马泰亚则继承了变幻莫测的风。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_06": {
+  "en": "#EMP \"...and Francis left the Abyssal Rift, having lost his friends, his fortune and soon, his life, as he didn’t knew, but the [blight|E] had taken hold of him as well.\"#!",
+  "zh": "#EMP “……然后蛋跌落了；各部分形成了宇宙——蛋黄变成了温暖的太阳，蛋白变成了美丽的月亮。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_07": {
+  "en": "#EMP \"...and, when she entered the great tomb, she could not see an urn. She saw a dry, old corpse watching her every move, for the Grand Necropolis is filled with the bodies of the dead, preserved and possessed.\"#!",
+  "zh": "#EMP “……接着古达尔用金色的纱线纺出了一件华丽的长袍；宽阔如夜空，漫长如永恒。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_08": {
+  "en": "#EMP \"...and at the end of what we would later call the Long Walk, Ashalle laughed, for the ones that turned back to Tevinter would never see the newly built, greatest beauty of the Dales: Halamshiral.\"#!",
+  "zh": "#EMP “……然后，当她意识到诱奸她的竟是自己的哥哥古勒沃时，她便从悬崖上跌落，进入了来生。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_09": {
+  "en": "#EMP \"...and the ptarmigan succeeded. With the heart of Korth freed and bound to the god once again, the bird was elevated has the greatest amongst all for its deed.\"#!",
+  "zh": "#EMP “……然后，愤怒中的芬恩化为了石头。他的毁灭梦想从未实现，因此，大教堂至今仍屹立不倒。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_10": {
+  "en": "#EMP \"...and at this moment as he prepared to leave Tombigbee for the last time, Conrad learned of one last thing from his Chasind lover: the brutality of The Wolf-Queen, She of All and War, and what the tribes do to those who shamefully fled from battle. To this day, his ashes have never been recovered, perhaps still deep in the Korcari Wilds.\"#!",
+  "zh": "#EMP “……不顾卡昂的警告，人类在越来越暗的夜色下生了火，动物们都逃进了山里。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_11": {
+  "en": "#EMP \"...and with the slaying of what lurked below Lavendel, the [grey_warden|E]s saved the fledgling town from the [darkspawn|E].\"#!",
+  "zh": "#EMP “……然后捏好的泥巴被覆上了皮肤，注入了血液，托雷为他取名巴齐。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_12": {
+  "en": "#EMP \"...and the amount of wine spilled that night surprised even the Orlesian ambassador, for the Minanter ran red with the revelry of Wycome’s celebration.\"#!",
+  "zh": "#EMP “……于是，女性营地战胜了男性营地，让他们再次可以互相#EMP 交往#!。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_13": {
+  "en": "#EMP \"...and seeing this elderly woman jerk as a willing possession happened before my eyes for the first time, I understood what made Rivain so unique.\"#!",
+  "zh": "#EMP “……他们称她为特里耶尔，第一头狮子。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_14": {
+  "en": "#EMP \"...and with the death of Beregrand, Antiva lost the one that gave the skill to forge the nation of Antiva, and is still remembered as a hero by them, as well as a traitor to the dwarves.\"#!",
+  "zh": "#EMP “……苏摩酒被赐予了诸神，但四滴滴落到大地上，从这些滴落的地方涌现出了圣城。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_15": {
+  "en": "#EMP \"...and, with the blood of the last master spilled, Emerius broke their chains, and transformed into the city of Kirkwall.\"#!",
+  "zh": "#EMP “……库埃莱夫雷一口气就吞下了它的牛，连同蹄子，全身都给吞了。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_16": {
+  "en": "#EMP \"...and, by turning their back on the [maker|E] to accept the [old_god|E]s, the Planasene watered their fields with the blood of Neromenian, until the Pnemoix itself turned red.\"#!",
+  "zh": "#EMP “……然后托拉诺斯接受了牺牲；鲜血沿着他的躯干流淌，使他充满活力，从而创造了新的春天。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_17": {
+  "en": "#EMP \"...and, when [andraste|E] landed near today’s Ostwick, masters and slaves alike in Hercinia broke their chains and followed the prophetess in her [exalted_march|E], for they considered themselves no longer Tevinter, but an entirely new culture, born from their mingling through the centuries.\"#!",
+  "zh": "#EMP “……然后谢尔瓦带着火焰来到这座岛屿，使得岛屿不再每晚沉入海浪中。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_18": {
+  "en": "#EMP \"...and, when Lord Vael refused the title of King, Starkhaven named him Prince, and ended the rule of King Ironfist.\"#!",
+  "zh": "#EMP “……于是雨水于非洲倾盆而下，伴随着歌唱、舞蹈和欢乐。”#!",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/ep3/ep3_laamp_decision_events_l_english.yml||ep3_laamp_decision_event.1031.desc_outro": {
+  "en": "\\n\\n\"But that story is for another time.\" The storyteller gives me a mysterious smile, leans back in [laamp_storyteller.GetHerHis] fireplace-seat and takes another sip of [laamp_storyteller.Custom('RegionalDrink')].",
+  "zh": "\\n\\n“但那个故事就下次再讲了。”说书人给我一个神秘的微笑，[laamp_storyteller.GetHerHis]在壁炉旁的座位上向后靠去，又啜了一口[laamp_storyteller.Custom('RegionalDrink')]。",
+  "src": "dlc\\ep3\\ep3_laamp_decision_events_l_simp_chinese.yml"
+ },
+ "dlc/fp1/dlc_fp1_legacies_l_english.yml||fp1_pillage_legacy_track_desc": {
+  "en": "As the saying goes, \"to the [GetPlayer.GetDynasty.GetBaseNameNoTooltip] Family go the spoils!\"",
+  "zh": "常言道：“战利品归于[GetPlayer.GetDynasty.GetBaseNameNoTooltip]宗族！”",
+  "src": "dlc\\fp1\\dlc_fp1_legacies_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_yearly.1006.desc": {
+  "en": "I stop at a roadside stall selling some simple foods. The trader, [cheese_trader.GetName], plies me with different wares before reaching below the stall and bringing out a carved wooden box.\\n\\n\"For you my liege, this is the finest cheese in all the realm. [cheese_trader.GetSheHe|U] pushes the small block into my hand, leans in and whispers conspiratorially, \"It was crafted by cheese-making Vikings here in Ferelden.\"\\n\\nDespite the bizarre comment, the cheese is incredibly good.",
+  "zh": "我在一个卖简单食品的路边摊前停了下来。摊主[cheese_trader.GetName]向我展示了各类商品，然后把手伸到货摊下面，拿出了一个雕花木盒。\\n\\n“献给你，大人，这是全国最好的奶酪。”[cheese_trader.GetSheHe|U]将一小块奶酪塞进我手里，贴过来鬼鬼祟祟地悄声说道，“这是在伊比利亚的维京奶酪工做的。”\\n\\n尽管听起来很古怪，但这奶酪真好吃。",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_struggle.1010.desc": {
+  "en": "A [great_swordsmith.GetWomanMan] called [great_swordsmith.GetName] has arrived at my court, claiming to be a master smith who has traveled far and wide.\\n\\n\"My [ROOT.Char.GetLadyLord]\", [great_swordsmith.GetSheHe] says, \"my family has been swordmakers in [toledo_holding.GetNameNoTierNoTooltip] since ancient times, and once made #italic falcatas#! for the armies of Carthage. No alloy is as strong as that which is made in Ferelden, and I can perfect it. I can make the world's finest weapons, but in return, you must give me command of the blacksmiths' guild in [blacksmith_county.GetNameNoTierNoTooltip]. Then they will see that I was better than them all along!\"",
+  "zh": "一位名叫[great_swordsmith.GetName]的[great_swordsmith.GetWomanMan]来到了我的宫廷，声称自己是一名曾游历天下的铸剑大师。\\n\\n“[ROOT.Char.Custom('FormOfAddressForLiege')|U]，”[great_swordsmith.GetSheHe]说道，“我的家族在古代就是[toledo_holding.GetNameNoTierNoTooltip]的铸剑师，曾为迦太基的军队铸造#italic 弧刃剑#!。没有合金的强韧度能比得上在伊比利亚制造的，而我可以使其臻于完美。我可以打造出伊比利亚最精良的武器，但是作为交换，你必须让我执掌[blacksmith_county.GetNameNoTierNoTooltip]的铁匠行会。然后他们就会知道我一直都要比他们来得优秀！”",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_struggle.1012.desc": {
+  "en": "\"\"It is finished\", [great_swordsmith.GetName] says.\\n\\n\"This is the sword I promised you, one of my best works. Its blade is of the finest alloy imaginable, such as only could be made in Ferelden. It truly has, as they say, #italic a soul of iron#!. A blade fit for a [Select_CString(ROOT.Char.IsFemale,'noble lady','great lord')] like you.\"",
+  "zh": "“完成了。”[great_swordsmith.GetName]说道。\\n\\n“这是我许给你的剑，我最杰出的作品之一，由能想象得到的最棒的合金制成，这种合金只能在伊比利亚制作。正如人们所说，它真的拥有#italic 铁之精魂#!。这把剑配上你这样[Select_CString(ROOT.Char.IsFemale,'高贵的女士','伟大的领主')]真是天作之合。”",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_struggle.1050.desc_no_love_and_warmth_ending": {
+  "en": "\"Dear [ROOT.Char.GetWifeHusband], please listen. It is no ordinary sickness that assails me. I fear that my dreams are true, that these things might come to pass. Please, do not let them. You must save Ferelden.\"",
+  "zh": "“亲爱的[ROOT.Char.GetWifeHusband]，请听好。困扰我的并不是普通的疾病。我担心我的梦是真的，担心这一切都可能会成真。请不要让那些发生。你一定要拯救伊比利亚。”",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_yearly.8000.desc_muslim_opening": {
+  "en": "The fine wine made in Ferelden has long been enjoyed by the faithful who settled here. Yet the [vinoclast_caliph.GetTitleTierName] [vinoclast_caliph.GetFirstName] has now decided that this shall come to an end.\\n\\n\"Wine\", [vinoclast_caliph.GetHerHis] envoy [hof_emissary.GetTitledFirstName] declares, \"is certainly #italic haram#!, and neither its production nor consumption can be tolerated any longer. You must therefore put the vineyards in the [vineyard_county.GetName] to the torch.",
+  "zh": "伊比利亚出产的优质葡萄酒一直深受此地信徒的喜爱。然而，现在[vinoclast_caliph.GetTitleTierName][vinoclast_caliph.GetFirstName]决定为这种情况画上句号。\\n\\n“葡萄酒，”[vinoclast_caliph.GetHerHis]的特使[hof_emissary.GetTitledFirstName]宣布道，“当然是#italic 不清真#!的，也不能再容忍生产和饮用了。因此，你必须把[vineyard_county.GetName]的葡萄园全部烧掉。",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_yearly.8000.desc_jewish_opening": {
+  "en": "The fine wine made in Ferelden has long been enjoyed by our ancestors who settled here. Yet the [vinoclast_caliph.GetTitleTierName] [vinoclast_caliph.GetFirstName] has now decided that this shall come to an end.\\n\\n\"Wine\", [vinoclast_caliph.GetHerHis] envoy [hof_emissary.GetTitledFirstName] declares, \"is certainly not kosher, and neither its production nor consumption can be tolerated any longer. You must therefore put the vineyards in the [vineyard_county.GetName] to the torch.",
+  "zh": "从我们的祖先来此定居起，伊比利亚出产的优质葡萄酒就世世代代受到我们的喜爱。然而，现在[vinoclast_caliph.GetTitleTierName][vinoclast_caliph.GetFirstName]决定为这种情况画上句号。\\n\\n“葡萄酒，”[vinoclast_caliph.GetHerHis]的特使[hof_emissary.GetTitledFirstName]宣布道，“当然不是洁食，也不能再容忍生产和饮用了。因此，你必须把[vineyard_county.GetName]的葡萄园全部烧掉。",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_yearly.8000.desc_jerez": {
+  "en": "But since your city of [jerez_vineyards.GetNameNoTier] has the greatest vineyards in all of Ferelden, we do understand the gravity of your sacrifice, and the [vinoclast_caliph.GetTitleTierName] will not forget it. Still, the vineyards must burn!\"",
+  "zh": "但因为[jerez_vineyards.GetNameNoTier]拥有整个伊比利亚最大的葡萄园，我们很明白你要付出多大牺牲，[vinoclast_caliph.GetTitleTierName]不会忘记的。尽管如此，葡萄园必须烧掉！”",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp2/dlc_fp2_events_amalgamated_l_english.yml||fp2_yearly.4005.desc": {
+  "en": "It is unusual, then, to see one of their local merchants ask for an audience with me.\\n\\n\"We [mozarab_merchant.GetFaith.GetAdherentNamePlural] tend to deal with a certain degree of extra... difficulty when living our lives.\" [mozarab_merchant.GetSheHe|U] speaks evenly and without rancor, but there's clearly some steel to [mozarab_merchant.GetHerHis] words.\\n\\n\"All we want is for a small section of the cities in the [mozarab_quarter.GetName] to call our own and live among our people. I have come here to petition you, my [ROOT.Char.GetLadyLord], to see whether you might magnanimously grant us this.\"",
+  "zh": "所以，实在难得看到他们的一名当地商人请求觐见。\\n\\n“我们[mozarab_merchant.GetFaith.GetAdherentNamePlural]在过自己的生活时总是要处理一定程度的额外……困难。”[mozarab_merchant.GetSheHe|U]说话平静，并不暗含仇恨，但[mozarab_merchant.GetHerHis]的话语中有一股坚强的力量。\\n\\n“我们全部的愿望不过是在[mozarab_quarter.GetName]的城市中拥有自己的一块小区域，与自己的民族住在一起。我来此向您请愿，[ROOT.Char.Custom('FormOfAddressForLiege')]，不知您会否宽宏大量赏赐我们。”",
+  "src": "dlc\\fp2\\dlc_fp2_events_amalgamated_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_clan_events_l_english.yml||fp3_clan.8015.desc": {
+  "en": "[concerned_parent.GetName] enters my hall, dragging along [concerned_parent.GetHerHis] [scandalous_scion.Custom('GetDaughterSon')], [scandalous_scion.GetFirstName], who looks less than happy.\\n\\n\"My [ROOT.Char.GetTitleTierName]\", [concerned_parent.GetFirstNameNoTooltip] says, \"you might have heard how this [scandalous_scion.Custom('GetDaughterSon')] of mine have been behaving - fraternizing in the #EMP guildhalls#! with the vagabond warriors who congregate there, drinking with them at shady taverns and roaming about town.\" [concerned_parent.GetSheHe|U] sighs deeply.\\n\\n\"We need to safeguard [scandalous_scion.GetHerHis] reputation, lest this becomes a public scandal. I was thinking [scandalous_scion.GetSheHe] could stay here, to learn some manners at your court.\"",
+  "zh": "[concerned_parent.GetName]拽着[concerned_parent.GetHerHis]的[scandalous_scion.Custom('GetDaughterSon')][scandalous_scion.GetFirstName]走进我的大厅，后者看起来不太高兴。\\n\\n“[ROOT.Char.GetTitleTierName]，”[concerned_parent.GetFirstNameNoTooltip]说，“你可能听说过我这[scandalous_scion.Custom('GetDaughterSon')]的行为——在#EMP 游侠结社#!里与聚集在那里的流浪战士结交，和他们一起在不正当的酒馆里喝酒，在城里游荡。”[concerned_parent.GetSheHe|U]深深地叹了口气。\\n\\n“我们需要维护[scandalous_scion.GetHerHis]的声誉，以免这成为公共丑闻。我希望[scandalous_scion.GetSheHe]能留在这里，在你的宫廷里学习一些礼仪。”",
+  "src": "dlc\\fp3\\dlc_fp3_clan_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2000.desc_warning": {
+  "en": "[cautious_vassal.GetTitledFirstName] pulls me aside in my giddiness:\\n\\n\"If [prudish_liege.GetTitledFirstNamePossessive] #italic muhtasib#! see you like this in the bazaar, [prudish_liege.GetSheHe] will arrest you and give you the lash. Rest here indoors until the #italic dhuhr#! prayer in the afternoon and then go when you are sober.\"",
+  "zh": "[cautious_vassal.GetTitledFirstName]将头晕目眩的我拉到一边：\\n\\n“如果[prudish_liege.GetTitledFirstNamePossessive]的#italic 穆哈台斯布#!在集市上看到你这个样子，[prudish_liege.GetSheHe]会把你抓起来让你吃鞭子。留在室内休息到下午的#italic 晌礼#!吧，等你清醒后再离开。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2010.desc": {
+  "en": "No news of droughts or famine have reached my ears, yet still the people of [bakers_county.GetNameNoTier] complain of bread becoming unreasonably expensive.\\n\\n\"It is your royal baker [greedy_baker.GetFirstName],\" [random_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)] tells me. \"[greedy_baker.GetSheHe|U] has bought every load of wheat and flour that enters the city and does not allow us to buy even a single #italic maund#! for ourselves.\"",
+  "zh": "我并没有收到有关干旱或饥荒的消息，但[bakers_county.GetNameNoTier]的人们仍然抱怨面包变得贵得离谱。\\n\\n“你的御用面包师[greedy_baker.GetFirstName]，”[random_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)]对我说。“[greedy_baker.GetSheHe|U]把进入城市的所有小麦和面粉全买走了，但不允许我们为自己购买哪怕一#italic 莫恩德#!。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2021.desc_greedy": {
+  "en": "\"[sinful_tax_collector.GetTitledFirstNameNoTooltip] is entirely self-interested, driven by love of money rather than justice. [sinful_tax_collector.GetSheHe|U] commonly collects more than what is due and gives nothing to the alms-tax.\"",
+  "zh": "“[sinful_tax_collector.GetTitledFirstNameNoTooltip]完全只为自己着想，被对金钱的热爱驱使而不是法律。[sinful_tax_collector.GetSheHe|U]收上来的钱经常多于应缴的钱，并且从未交过天课。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2021.desc_arbitrary": {
+  "en": "\"[sinful_tax_collector.GetTitledFirstNameNoTooltip] rarely heeds any laws or regulations, instead collecting taxes based on [sinful_tax_collector.GetHerHis] whims. The peasants are often troubled by [sinful_tax_collector.GetHerHis] inconsistent collections.\"",
+  "zh": "“[sinful_tax_collector.GetTitledFirstNameNoTooltip]很少遵从任何法律或法规，而是根据[sinful_tax_collector.GetHerHis]的一时兴起收税。农民经常因[sinful_tax_collector.GetHerHis]不一致的收税而苦恼。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2021.desc_cynical": {
+  "en": "\"[sinful_tax_collector.GetTitledFirstNameNoTooltip] is not fearful of [ROOT.Char.GetFaith.HighGodName], frequently sleeps through the expected prayers and can be found eating morsels reserved for the chantry offertory. All of us fear [ROOT.Char.GetFaith.HighGodNamePossessive] justice on [sinful_tax_collector.GetHerHis] account.\"",
+  "zh": "“[sinful_tax_collector.GetTitledFirstNameNoTooltip]不敬畏[ROOT.Char.GetFaith.HighGodName]，经常在晨礼祈祷中睡觉，并在斋月期间偷吃东西。我们所有人都害怕[ROOT.Char.GetFaith.HighGodNamePossessive]对[sinful_tax_collector.GetHerHis]这种人降下的审判。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2021.desc_contrite": {
+  "en": "\"[sinful_tax_collector.GetTitledFirstNameNoTooltip] cannot be trusted with discretion; [sinful_tax_collector.GetSheHe] will share the realm's finances with anyone who will only listen. It is only a matter of time until this information lands in the hands of the enemy.\"",
+  "zh": "“[sinful_tax_collector.GetTitledFirstNameNoTooltip]的谨慎不能被信任；只要有人听，不管那人是谁，[sinful_tax_collector.GetSheHe]就会分享领地的财政情况。这些信息落入敌人手中只是时间问题。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.2030.desc_outro": {
+  "en": "I worry that my people will hate me due to my unpleasant appearance. It is then that [reassuring_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)] offers [reassuring_courtier.GetHerHis] wisdom:\\n\\n\"If you only take gold as your enemy, then all [ROOT.Char.GetWomenMen] will regard you as their friend.\"",
+  "zh": "我担心我的人民会因为我不好看的外表而讨厌我。就在这时，[reassuring_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)]提出了[reassuring_courtier.GetHerHis]过人的见解：\\n\\n“如果你只把黄金当作敌人，那么所有的[ROOT.Char.GetWomenMen]都会把你当作朋友。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8000.desc": {
+  "en": "\"This [raging_ghazi.GetWomanMan] must be punished severely\", my upstanding [righteous_marshal.GetCouncilTitle] [righteous_marshal.GetFirstName] says, \"to appease the good townsfolk of [murder_barony.GetNameNoTierNoTooltip].\"\\n\\n\"No\", [raging_ghazi.GetFirstNameNoTooltip] begs, hanging from chains in my dungeon, \"you must allow me to go to the frontier, for that is [ROOT.Char.GetFaith.HighGodNameAlternatePossessive] purpose.\"",
+  "zh": "“这个[raging_ghazi.GetWomanMan]必须受到严厉的惩罚，”我正直的[righteous_marshal.GetCouncilTitle][righteous_marshal.GetFirstName]说，“以此安抚[murder_barony.GetNameNoTierNoTooltip]的好市民。”\\n\\n“不，”[raging_ghazi.GetFirstNameNoTooltip]被挂在我的地牢里，恳求道，“你必须允许我去边疆，因为那是[ROOT.Char.GetFaith.HighGodNameAlternatePossessive]的旨意。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8001.desc": {
+  "en": "My vigilant [concerned_councillor.GetCouncilTitle] [concerned_councillor.GetFirstName] has lately grown concerned over the state of our frontier defenses.\\n\\n\"You must at once make a visit to the fortresses in the [frontier_fort_county.GetName], my [ROOT.Char.GetLadyLord]. It would greatly improve the morale of your soldiers, who have otherwise grown quite forlorn.\"\\n\\n[concerned_councillor.GetSheHe|U] pauses. \"But I should mention that there has been rumors, completely unfounded, about a minor disease outbreak...\"",
+  "zh": "我警惕的[concerned_councillor.GetCouncilTitle][concerned_councillor.GetFirstName]最近对我们边境防御的状况越来越担心。\\n\\n“[ROOT.Char.Custom('FormOfAddressForLiege')]，你必须立即前往[frontier_fort_county.GetName]的要塞进行视察。这将极大地提高你士兵的士气，否则他们将变得心灰意懒。”\\n\\n[concerned_councillor.GetSheHe|U]停顿了一下。“但我应该提一下，有一些关于轻微疾病爆发的谣言，完全没有根据……”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8002.desc": {
+  "en": "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('concerned_person'))] [concerned_person.GetFirstName] has learnt concerning news about the soldiers manning the forts in the [frontier_fort_county.GetName].\\n\\n\"They have surreptitiously converted to the vile heresy of [regional_heresy.GetName]\", [concerned_person.GetSheHe] tells me in a quavering voice. \"Though I do not know who their leader is, I fear if something is not done, they might soon take up the arms #italic you#! have paid for, and try to overthrow you.\"",
+  "zh": "我[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('concerned_person'))][concerned_person.GetFirstName]得知了有关守卫[frontier_fort_county.GetName]堡垒的士兵的消息。\\n\\n“他们偷偷地皈依了邪恶的[regional_heresy.GetName]异端，”[concerned_person.GetSheHe]用颤抖的声音告诉我。“虽然我不知道他们的领袖是谁，但我担心如果不采取行动，他们可能很快就会拿起#italic 你#!花钱买来的武器，并试图推翻你。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8003.desc": {
+  "en": "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('superstitious_consort'))] [superstitious_consort.GetFirstName] has the habit of burning #italic espand#! seeds to ward off evil forces. But now [superstitious_consort.GetSheHe] claims that my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('cruel_consort'))] [cruel_consort.GetFirstName] has cursed [superstitious_consort.GetHerHim] with the Evil Eye, and stolen [superstitious_consort.GetHerHis] supply of espand. [cruel_consort.GetFirstNameNoTooltip], of course, denies all knowledge in this matter. But [superstitious_consort.GetFirstNameNoTooltip] seems completely focused on acquiring new espand, to rid [superstitious_consort.GetHerselfHimself] of this supposed curse.\\n\\n\"Please, my [ROOT.Char.GetLadyLord]\", [superstitious_consort.GetSheHe] begs, \"A Magi told me about a sacred mountain in the [espad_mountain_province.GetName], only there does the best espand flowers bloom. You must send for them, for me.\"",
+  "zh": "我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('superstitious_consort'))][superstitious_consort.GetFirstName]有烧#italic 骆驼蓬#!籽以抵御邪恶力量的习惯。但现在[superstitious_consort.GetSheHe]声称我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('cruel_consort'))][cruel_consort.GetFirstName]用邪眼诅咒了[superstitious_consort.GetHerHim]，而且还偷走了[superstitious_consort.GetHerHis]的骆驼蓬存货。当然，[cruel_consort.GetFirstNameNoTooltip]声称对此事一无所知。但是[superstitious_consort.GetFirstNameNoTooltip]似乎完全专注于弄到新的骆驼蓬，以让[superstitious_consort.GetHerselfHimself]自己摆脱这个所谓的诅咒。\\n\\n“[ROOT.Char.Custom('FormOfAddressForLiege')]，求你了，”[superstitious_consort.GetSheHe]恳求道，“一位穆护告诉我，在[espad_mountain_province.GetName]有一座圣山，只有那里才会开出最好的骆驼蓬花。为了我，你一定要派人去搞过来。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8004.desc": {
+  "en": "To some who dwell in the splendid cities of this land, the wailing winds of the northern steppes still echo in their hearts. For good or ill, my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('fp3_child_to_leave'))] [fp3_child_to_leave.GetFirstName] has begun to feel this call.\\n\\n\"[parent.GetMotherFather|U], you must let me leave. I want to hone my mind and my sword on the wild frontier, travel with caravans and mountain-folk, and perhaps even find the #italic Hara Berezaiti#! mountain of legend.\"\\n\\nBut [worried_relation.GetFirstName] loves [fp3_child_to_leave.GetFirstNameNoTooltip] dearly, and is begging me to refuse [fp3_child_to_leave.GetHerHis] request.",
+  "zh": "对于居住在这片土地上的辉煌城市的一些人来说，北方草原呼啸的风仍然在他们的心中回响。无论好坏，我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('fp3_child_to_leave'))][fp3_child_to_leave.GetFirstName]已经开始感受到这种召唤。\\n\\n“[parent.GetMotherFather|U]，你必须让我离开。我想在荒凉的边疆磨练我的思想和剑术，与商队和山民一起游历，甚至可能找到传说中的大山——#italic 哈拉·贝雷宰提#!。”\\n\\n但是[worried_relation.GetFirstName]非常宠溺[fp3_child_to_leave.GetFirstNameNoTooltip]，并乞求我拒绝[fp3_child_to_leave.GetHerHis]的请求。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8007.desc": {
+  "en": "\"I yield! I yield, [parent.GetMotherFather]! No more!\" My [fp3_child_to_leave.Custom('GetDaughterSon')] pulls back.\\n\\n\"If this is how much you want me to stay, I will do so. I shall be the obedient [fp3_child_to_leave.Custom('GetDaughterSon')] you want me to be. [ROOT.Char.GetFaith.HighGodNameAlternate] will judge you in the end.\"",
+  "zh": "“我认输！我认输，[parent.GetMotherFather]！不要再打了！”我的[fp3_child_to_leave.Custom('GetDaughterSon')]向后退去。\\n\\n“如果这就是你想要我留下的决心，那我就照办吧。我会成为你想让我成为的乖[fp3_child_to_leave.Custom('GetDaughterSon')]。最后[ROOT.Char.GetFaith.HighGodNameAlternate]会对你作出评判。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8008.desc": {
+  "en": "I stumble backwards, bloodied and exhausted, as [fp3_child_to_leave.GetFirstNameNoTooltip] approaches me with weapon in hand.\\n\\n\"I told you already, [parent.GetMotherFather], I #italic will#! leave. I will travel to the frontier, as my heart desired, far away along the Silk Road, and #italic you#! will pay for it.\"\\n\\nI can do nothing but watch as my [fp3_child_to_leave.Custom('GetDaughterSon')] leaves, head held high, with a bag of Kushan and Sasanian gold coins from my treasury.",
+  "zh": "[fp3_child_to_leave.GetFirstNameNoTooltip]手里拿着武器向我走来，我跌跌撞撞地向后退去，浑身是血，精疲力竭。\\n\\n“[parent.GetMotherFather]，我早就跟你说了，我#italic 要#!离开。我将如我所愿，沿着丝绸之路远行至边疆，而#italic 你#!将为此买单。”\\n\\n我什么也做不了，只能看着我的[fp3_child_to_leave.Custom('GetDaughterSon')]昂首阔步地离开，还带走了我金库里的一袋贵霜和萨珊金币。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8009.desc_beginning": {
+  "en": "The Eastern Frontier has long been a refuge for heathens and strange sects. Yet in [caliphal_location.GetName], the [righteous_caliph.GetTitleTierName] [righteous_caliph.GetFirstName] has grown increasingly concerned about this.\\n\\n\"We have heard about [very_heretic_county.GetCountyData.GetFaith.GetAdherentNamePlural] in the [very_heretic_county.GetName], who practice bizarre rituals.\" The [ROOT.Char.GetFaith.GetReligiousHeadTitle.GetAdjectiveNoTooltip] envoy [hof_emissary.GetName] pauses, as if gathering courage, before [hof_emissary.GetSheHe] continues in a low, scandalized voice. \"Some even speak, of rituals of a #italic carnal#! nature. Enough is enough.",
+  "zh": "东部边境长期以来一直是异教徒和奇怪教派的避难所。然而在[caliphal_location.GetName]，[righteous_caliph.GetTitleTierName][righteous_caliph.GetFirstName]对此越来越担心。\\n\\n“我们听说[very_heretic_county.GetCountyData.GetFaith.GetAdherentNamePlural]在[very_heretic_county.GetName]举行着怪诞的仪式。”[ROOT.Char.GetFaith.GetReligiousHeadTitle.GetAdjectiveNoTooltip]特使[hof_emissary.GetName]停顿了一下，仿佛在积攒勇气，然后[hof_emissary.GetSheHe]以低沉、震惊的声音继续说道。“有些人甚至谈到了#italic 肉欲#!性质的仪式。真是够了。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8009.desc_muslim_or_jewish_insult_ending": {
+  "en": "The [righteous_caliph.GetTitleTierName] wants you to deal with these miscreants.\"",
+  "zh": "[righteous_caliph.GetTitleTierName]希望你解决这些不法之徒。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8009.desc_other_insult_ending": {
+  "en": "The [righteous_caliph.GetTitleTierName] wants you to deal with these unwashed blasphemers.\"",
+  "zh": "[righteous_caliph.GetTitleTierName]希望你解决这些肮脏的亵渎者。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8010.desc_muslim": {
+  "en": "The scholars of Mesopotamia have divided the world into three parts. They speak of the #italic Dar al-Tawhid#! of the faithful, and the #italic Dar al-'Ahd#! of our allies, but also of the #italic Dar al-Harb#!, the frontier, the Abode of War. The [righteous_caliph.GetTitleTierName] [righteous_caliph.GetFirstName] is very much a believer in this worldview, and perpetually concerned about the Eastern threat.\\n\\n\"It is your duty as a [ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip] to bring the pagan frontier under our vigilance\", [righteous_caliph.GetSheHe] tells me. \"Too long have we tolerated the idolatrous practices of [pagan_ruler.GetTitledFirstName]. I shall send you loyal #italic ghazi#! troops and Turkic mercenaries, so you can liberate [pagan_county.GetNameNoTier] from [pagan_ruler.GetHerHis] rule.\"",
+  "zh": "美索不达米亚的学者将世界分为三部分，包括属于信众的#italic 达尔·伊斯兰#!、属于我们盟友的#italic 达尔·阿赫德#!，还有属于边疆之外的#italic 达尔·哈尔白#!，即战争地区。[righteous_caliph.GetTitleTierName][righteous_caliph.GetFirstName]非常相信这种世界观，并且始终担心来自东方的威胁。\\n\\n“作为一名[ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip]信徒，你有责任将异教边疆置于我们的守备之下”，[righteous_caliph.GetSheHe]对我说道。“我们容忍[pagan_ruler.GetTitledFirstName]的偶像崇拜已经太久了。我将派遣忠诚的#italic 加齐#!军队和突厥雇佣兵给你，这样你就可以将[pagan_county.GetNameNoTier]从[pagan_ruler.GetHerHis]的统治下解放出来。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8010.desc_not_muslim": {
+  "en": "The [righteous_caliph.GetTitleTierName] [righteous_caliph.GetFirstName] is very much a believer in a view of the world as an endless struggle between civilization and barbarism, and perpetually concerned about faithless enemies lurking and plotting in the untamed East.\\n\\n\"It is your duty as a [ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip]\", [righteous_caliph.GetSheHe] tells me, \"to bring the pagan frontier under our vigilance. Too long have we tolerated the idolatrous practices of [pagan_ruler.GetTitledFirstName]. I shall send you loyal #italic ghazi#! troops and Turkic mercenaries, so you can liberate [pagan_county.GetNameNoTier] from [pagan_ruler.GetHerHis] rule.\"",
+  "zh": "[righteous_caliph.GetTitleTierName][righteous_caliph.GetFirstName]坚信世界是文明与野蛮之间无休止的斗争，并且始终担心潜伏在未开化的东方密谋不轨的不信者敌人。\\n\\n“作为一个[ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip]信徒这是你的责任，”[righteous_caliph.GetSheHe]对我说道，“将异教边境置于我们的守备之下。我们容忍[pagan_ruler.GetTitledFirstName]的偶像崇拜行为太久了。我将派遣忠诚的#italic 加齐#!军队和突厥雇佣兵给你，这样你就可以将[pagan_county.GetNameNoTier]从[pagan_ruler.GetHerHis]的统治下解放出来。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8012.desc": {
+  "en": "\"It seems\", the [righteous_caliph.GetTitleTierName] [righteous_caliph.GetFirstName] declares, \"that you did not delay in fulfilling your pledge to conquer [pagan_county.GetNameNoTier] in the name of our faith. You have proven yourself to be a trustworthy ruler and a devout [ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip], and we shall not soon forget it.\"",
+  "zh": "“看来，”[righteous_caliph.GetTitleTierName][righteous_caliph.GetFirstName]断言道，“你毫不拖延地履行了以我们信仰的名义征服[pagan_county.GetNameNoTier]的承诺。你已经证明自己是一位值得信赖的统治者和虔诚的[ROOT.Char.GetFaith.GetReligion.GetAdjectiveNoTooltip]信徒，我们将铭记此事。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8013.desc": {
+  "en": "\"Five years ago\", the [righteous_caliph.GetTitleTierName] [righteous_caliph.GetFirstName] declares, \"you promised before us to deliver [pagan_county.GetNameNoTier] from the heathens. How can it then be, that this has not come to pass?\"",
+  "zh": "“五年前”，[righteous_caliph.GetTitleTierName][righteous_caliph.GetFirstName]断言道，“你曾在我们面前承诺将[pagan_county.GetNameNoTier]从异教徒手中解救出来。这事怎么还没有实现呢？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8014.desc": {
+  "en": "Long have I struggled to reconcile my love for intoxicating drinks with the pious [ROOT.Char.GetFaith.GetAdherentNameNoTooltip] view on such matters. Thankfully, my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('smart_courtier'))] [smart_courtier.GetFirstName] has come up with a solution.\\n\\n\"I learnt of old [ROOT.Char.Custom('LevyMenWomen')] in Osrushana\", [smart_courtier.GetSheHe] says, \"who need a certain amount of liquor to cope with the cold climate. And to enjoy themselves in general, of course. They have the habit of pouring their drinks into a copper pot, so that any overly zealous onlooker will assume that they are drinking tea, not wine. I have been doing so myself for quite a while, and it is quite convenient.\"",
+  "zh": "长期以来，我一直在努力调和我对酒精饮料的热爱与虔诚的[ROOT.Char.GetFaith.GetAdherentNameNoTooltip]对此类问题的看法。值得庆幸的是，我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('smart_courtier'))][smart_courtier.GetFirstName]想出了一个解决方案。\\n\\n“我了解到苏对沙那的老[ROOT.Char.Custom('LevyMenWomen')]，”[smart_courtier.GetSheHe]说道，“他们需要一定量的酒来应对寒冷的气候。当然，也是为了享受生活。他们有把饮料倒进铜壶的习惯，这样任何过分狂热的旁观者都会以为他们在喝茶，而不是酒。我自己也这样做了很长一段时间，真的非常方便。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8016.desc": {
+  "en": "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('hyrcanian_vassal'))] [hyrcanian_vassal.GetFirstName] has invited me to take a look at a triad of strange carved stones, deep in the Hyrcanian forest on his domain.\\n\\n\"They must have been erected by a lost expedition of the savage #italic Rusiyyah#!\", [hyrcanian_vassal.GetSheHe] tells me. \"Now, the local forest-dwellers have taken a liking to these stones, and believe that their unknown makers will descend upon them from the Caspian Sea with swift and bloody vengeance should the stones be destroyed. But I do not believe such tales. Though I cannot read the letters on these stones, they for sure are pagan idols, and must be smashed to pieces. Is it not so, my liege?\"",
+  "zh": "我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('hyrcanian_vassal'))][hyrcanian_vassal.GetFirstName]邀请我去其领地内看看位于希尔卡尼亚森林深处的一组奇怪的石雕。\\n\\n“它们一定是一支由野蛮的#italic 鲁西亚人#!组成的失踪探险队竖立起来的”，[hyrcanian_vassal.GetSheHe]告诉我。“如今，当地的森林居民已经喜欢上了这些石头，并相信，如果这些石头被毁掉，那些不知名的制造者将从里海降临到他们身上，进行迅速而血腥的复仇。但我不相信这样的故事。虽然我看不懂这些石头上的字母，但它们肯定是异教偶像，必须砸碎它们。是不是这样啊，大人？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8018.desc_eunuch": {
+  "en": "As I am training with [ROOT.Char.Custom('WarhorseStoryName')], a traveller from far way approaches me. He bows with subtle movements, carefully measured, hinting at a long career in splendid courts.\\n\\n\"I serve a great lady\", he says, \"in China, beyond these great mountains. My mistress is an avid #italic chovgan#! player, but also prone to boasts, and she told her friends that in the next game, she would ride the finest horse under heaven. My people have long treasured the #italic heavenly horses#! of your land, and it would seem, my [ROOT.Char.GetLadyLord], that you possess the greatest of them all. But I also happen to know that you have some #italic financial#! difficulties...\"\\n\\n\"So what do you say, may I buy this exquisite [ROOT.Char.Custom('HorseStoryMareStallion')]?\"",
+  "zh": "我与[ROOT.Char.Custom('WarhorseStoryName')]一同训练时，一位远方的旅行者向我走来。他鞠躬的动作微妙又仔细，这说明他在辉煌的宫廷中度过了漫长的职业生涯。\\n\\n“我为一位伟大的女士服务，”他说道，“在中国，在这些大山之外。我的这位主上非常热衷于#italic 波斯马球#!，但也很喜欢吹牛，她告诉她的朋友们，在下一场比赛中，她将骑着天下最好的马。我的族人早就将你土地上的#italic 天马#!视若珍宝了，而且，[ROOT.Char.Custom('FormOfAddressForLiege')]，似乎你拥有最好的天马。再者，我也碰巧知道你有一些#italic 经济上的#!困难……”\\n\\n“那你怎么说呢，我可以买下这匹赏心悦目的[ROOT.Char.Custom('HorseStoryMareStallion')]吗？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8018.desc_grand_old_lady": {
+  "en": "As I am training with [ROOT.Char.Custom('WarhorseStoryName')], a fine lady in exotic garb approaches me with her entourage.\\n\\n\"I have come\", she tells me, \"from the great courts of China. Of late I have taken an interest in #italic chovgan#!, the equestrian sport that is popular even in your little realm. But for the next game, I have pledged to ride a #italic heavenly horse#!, the blood-sweating steads from Ferghana that my people treasure above even the Pill of Immortality. Now, it has come to my knowledge that you, the petty [ROOT.Char.GetLadyLord] of these parts, have a [ROOT.Char.Custom('HorseStoryMareStallion')] finer than any other. It has also come to my knowledge that you are in debt...\"\\n\\nShe hands you a heavy bag of gold, and her intent is very clear.",
+  "zh": "我与[ROOT.Char.Custom('WarhorseStoryName')]一同训练时，一位穿着异域风情服装的漂亮女士带着她的随从走了过来。\\n\\n“我来自中国，”她告诉我，“中国的伟大朝廷。最近我对#italic 波斯马球#!产生了兴趣，即使在你们这种小地方也很流行这项马术运动。但在下一场比赛中，我发过誓要骑一匹#italic 天马#!，我的族人对于这种来自拔汗那的汗血宝马的珍视程度甚至胜过长生不老药。如今，我已知晓，你，这一带的一个小领主，拥有一匹比其他人更优质的[ROOT.Char.Custom('HorseStoryMareStallion')]。据我所知，你还欠着债……”\\n\\n她递给你一袋沉甸甸的金子，意图很明显。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8888.desc": {
+  "en": "[upset_vassal.GetName] seeks me out, visibly upset.\\n\\n\"My liege\", [upset_vassal.GetSheHe] declares, \"the [turkic_leader.GetCulture.GetName] tribe led by [turkic_leader.GetName] have been stealing all the grazing lands in [nomads_county.GetNameNoTier], and generally caused trouble for the good, settled folk. I have tried sending #italic ghazi#! warriors to drive them out, but they just retreat and hide in the unpeopled wastes, only to return a month later. You must help me evict these unwashed barbarians - once and for all.\"\\n\\n\"I can deal with them\", my [possibly_capable_marshal.GetCouncilTitle] [possibly_capable_marshal.GetFirstName] says, \"send me to [nomads_county.GetNameNoTierNoTooltip].\"",
+  "zh": "[upset_vassal.GetName]找到我，看起来十分烦恼。\\n\\n“大人，”[upset_vassal.GetSheHe]说道，“[turkic_leader.GetName]领导的[turkic_leader.GetCulture.GetName]部落一直在劫掠[nomads_county.GetNameNoTier]的牧场，这给善良、安定的民众带来了很多麻烦。我试过派遣#italic 加齐#!勇士，想把他们赶出去，但这些小偷只是撤退，躲在无人居住的荒地里，躲一个月后又回来。你必须帮我把这些不要脸的野蛮人一劳永逸地赶出去。”\\n\\n“我可以对付他们，”我的[possibly_capable_marshal.GetCouncilTitle][possibly_capable_marshal.GetFirstName]说道，“请把我派往[nomads_county.GetNameNoTierNoTooltip]。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8889.desc": {
+  "en": "[turkic_leader.GetName] receives me with all the hospitality my rank would entail, offering tea and dried horse meat, and fresh spring water. But [turkic_leader.GetSheHe] speaks of [upset_vassal.GetName] with disdain.\\n\\n\"[upset_vassal.GetTitledFirstNameNoTooltip] is lying,\" the nomad leader tells me, \"there is enough grass for everyone. Let my people stay in [nomads_county.GetNameNoTierNoTooltip], and we can lend our bows and swords to your armies. I will even come to your court, and serve as your [ROOT.Char.Custom('KnightCultureNoTooltipLowercase')].\"",
+  "zh": "[turkic_leader.GetName]奉上茶和干马肉，还有新鲜的泉水，以符合我身份的殷勤接待了我。但[turkic_leader.GetSheHe]一说起[upset_vassal.GetName]就嗤之以鼻。\\n\\n“[upset_vassal.GetTitledFirstNameNoTooltip]在撒谎，”这位游牧民领袖告诉我，“这里的牧草足够大家分的。让我的人留在[nomads_county.GetNameNoTierNoTooltip]，我们可以把弓和剑借给你的军队。我甚至会去你的宫廷，做你的[ROOT.Char.Custom('KnightCultureNoTooltipLowercase')]。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8890.desc_beginning": {
+  "en": "Dragged before me, the nomad chieftain [turkic_leader.GetName] looks quite forlorn. [turkic_leader.GetSheHe|U] has few allies here, if any.\\n\\n\"We managed to ambush the [turkic_leader.GetCulture.GetName]\", [possibly_capable_marshal.GetFirstName] explains, \"and capture this [turkic_leader.GetWomanMan] and some of [turkic_leader.GetHerHis] warriors.\"\\n\\n",
+  "zh": "被拖到我前面的游牧民首领[turkic_leader.GetName]看起来十分凄凉。[turkic_leader.GetSheHe|U]在这里几乎没有盟友，如果有的话。\\n\\n“我们设法伏击了[turkic_leader.GetCulture.GetName]人，”[possibly_capable_marshal.GetFirstName]解释说，“抓住了这个[turkic_leader.GetWomanMan]和[turkic_leader.GetHerHis]的一些战士。”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8890_brutal_demands": {
+  "en": "\"Take their heads\", [upset_vassal.GetName] insists, \"for these savages have killed many of my subjects.\"\\n\\n",
+  "zh": "“把他们都斩了，”[upset_vassal.GetName]坚持道，“这些野蛮人杀了我许多臣民。”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8890_nonbrutal_demands": {
+  "en": "\"Have them promise to leave my lands forever\", [upset_vassal.GetTitledFirstName] suggests, \"keep [turkic_leader.GetFirstNameNoTooltip] hostage to guarantee their compliance.\"\\n\\n",
+  "zh": "“让他们承诺永远离开我的土地，”[upset_vassal.GetTitledFirstName]建议道，“把[turkic_leader.GetFirstNameNoTooltip]扣为人质，保证他们遵守协议。”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8890.desc_ending": {
+  "en": "\"Indeed\", [turkic_leader.GetNameNoTooltip] says, \"I am not afraid of killing those who come with spears against me. But my sword and bow, and those of my warriors, could be in your service, great [ROOT.Char.GetTitleTierName], if you let me go.\"",
+  "zh": "“的确，”[turkic_leader.GetNameNoTooltip]说，“我不怕杀死那些拿着长矛来攻击我的人。但我的剑和弓，以及我的战士们，都可以为您效劳，伟大的[ROOT.Char.GetTitleTierName]，如果您放我走的话。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0003_beginning": {
+  "en": "My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('greedy_chaplain'))] [greedy_chaplain.GetFirstName] has, apparently, spent much time thinking about [turkic_leader.GetName] and [turkic_leader.GetHerHis] nomad tribe.\\n\\n\"Indeed, my [ROOT.Char.GetLadyLord]\", [greedy_chaplain.GetFirstNameNoTooltip] says, \"they have been in my prayers. For I have learnt that some of them still follow their pagan faith.",
+  "zh": "显然，我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('greedy_chaplain'))][greedy_chaplain.GetFirstName]花了很多时间思考[turkic_leader.GetName]和[turkic_leader.GetHerHis]的游牧部落。\\n\\n“的确，[ROOT.Char.Custom('FormOfAddressForLiege')]，”[greedy_chaplain.GetFirstNameNoTooltip]说，“我一直在为他们祈祷。据我所知，他们中间仍有信异教的。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0003_jizya": {
+  "en": "We should have them pay a #italic jizya#! tax for the privilege of keeping their idolatrous ways.\"\\n\\n",
+  "zh": "我们应该让他们缴纳#italic 吉兹亚#!税，以换取保留偶像崇拜的特权。”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0003_not_jizya": {
+  "en": "We should do as the Muslims are wont to do, and have them pay an extra tax, for surely, you have been generous enough towards them?\"\\n\\n",
+  "zh": "我们应该按照穆斯林的习惯去做，让他们付额外的税，毕竟你对他们可已经够慷慨了吧？”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0003_ending": {
+  "en": "\"This is not fair\", protests [turkic_leader.GetFirstNameNoTooltip]. \"I dedicated one hundred horse archers to your service, as well as myself. If you refrain from taxing us in this way, I promise not to forget the favor.\"",
+  "zh": "“这不公平，”[turkic_leader.GetFirstNameNoTooltip]抗议道。“我派了一百名弓骑兵加上我本人一起为你效力。如果你不以这种方式向我们征税，我保证不会忘记你的恩惠。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0004.desc": {
+  "en": "[orphan_girl.GetName] looks wretched indeed, as does her small brother [orphan_boy.GetName], who seems afflicted by all sorts of misfortune.\\n\\n\"Please, my [ROOT.Char.GetTitleTierName]\", she says in a quavering voice, \"we haven't eaten in a week. May I just ask for some bread? It doesn't matter if it's moldy, as long as you can spare it...\"\\n\\nUpon further inquiry, she doesn't seem to know exactly who is to blame for her family's misfortune. \"Horsemen came and rode down our crops, and stole our sheep... then they vanished. Now I don't know what'll happen to us, but I'm so terribly sorry that [upset_vassal.GetTitledFirstName] troubled you with this trifling matter.\"",
+  "zh": "[orphan_girl.GetName]看起来确实很悲惨，她的弟弟[orphan_boy.GetName]也是一样，他似乎被各种不幸折磨。\\n\\n“求求你，[ROOT.Char.GetTitleTierName]，”她用颤抖的声音说，“我们已经一个星期没吃东西了。我可以要点面包吗？即使发霉了也没关系，只要你能让给我吃……”\\n\\n经过进一步的询问，她似乎不知道谁应该为她家庭的不幸负责。“骑手们骑着马践踏了我们的庄稼，偷走了我们的羊……然后他们消失了。现在我不知道我们以后要面对什么，但是我非常抱歉[upset_vassal.GetTitledFirstName]用这件小事来麻烦你。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0005.desc": {
+  "en": "As I ponder strategy and battles, [turkic_leader.GetName] arrives with hundreds of riders in tow.\\n\\n\"My [ROOT.Char.GetTitleTierName]\", [turkic_leader.GetSheHe] says, bowing, \"I did promise to support you, as did all of my tribe. Now that you are at war, we can offer you an additional two hundred skilled horse archers, but can only spare them for the ongoing conflict. When things have calmed down, they will head back to their yurts and their families. All we would ask in return is that you don't forget this favor.\"",
+  "zh": "正当我思考战略和战斗时，[turkic_leader.GetName]带着数百名骑士来了。\\n\\n“我的[ROOT.Char.GetTitleTierName]，”[turkic_leader.GetSheHe]鞠躬说道，“我答应过支持你，我的部落也都答应过。既然你现在在打仗，我们可以再给你提供两百名熟练的弓骑兵，但只能让他们打这场仗。等事态平息后，他们要回到自己的毡包和家人身边。我们唯一要求的回报就是你不要忘记这个忙。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0006_has_court_physician": {
+  "en": "\"[one_eyed_child.GetSheHe|U] will be fine, I believe\", my physician [scoped_physician.GetFirstName] says, \"but alas, will walk through life with one eye less. May I humbly caution you to have less arrows flying over the courtyard in the future?\"\\n\\n",
+  "zh": "“我想[one_eyed_child.GetSheHe|U]会好起来的，”我的医生[scoped_physician.GetFirstName]说，“但是，唉，余生会少一只眼睛。请允许我谦卑地提醒你，以后院子上空的箭要少一些。”\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0006_ending": {
+  "en": "\"It was an accident\", [turkic_leader.GetFirstName] pleads. \"Do not be too eager to punish me, my [ROOT.Char.GetLadyLord]. If we don't practice, how are we to defend your lands?\"",
+  "zh": "“这是个意外。”[turkic_leader.GetFirstName]辩解道。“请不要急于惩罚我，[ROOT.Char.Custom('FormOfAddressForLiege')]。如果我们不操练，怎么保卫你的土地呢？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0007.desc": {
+  "en": "\"Oh [ROOT.Char.GetTitleTierName]\", my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('warmonger_councillor'))] [warmonger_councillor.GetFirstName] says, \"merchants in the [bandits_county.GetName] speak of raids by bandits on horseback. Now the caravans make detours from that land, hurting our trade on the Silk Road. I pray you send me to investigate this matter.\"\\n\\n\"No\", [turkic_leader.GetName] interjects fiercely, \"I can send my warriors to safeguard the caravan ways permanently - if we may graze our horses in [bandits_county.GetNameNoTierNoTooltip] henceforth. Surely that would be a better course of action?\"\\n\\nBut [warmonger_councillor.GetFirstNameNoTooltip] protests. \"Beware, my [ROOT.Char.GetLadyLord] - the farmers loathe when you let nomads roam freely.\"",
+  "zh": "“哦，[ROOT.Char.GetTitleTierName]，”我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('warmonger_councillor'))][warmonger_councillor.GetFirstName]说，“[bandits_county.GetName]的商人说遭到了马匪的袭击。现在商队都选择绕开那片土地，这破坏了我们在丝绸之路上的贸易。请你派我去调查这件事。”\\n\\n“不，”[turkic_leader.GetName]激烈地插嘴说，“我可以派我的战士们永远保护商路——只要我们以后可以在[bandits_county.GetNameNoTierNoTooltip]放牧。这办法肯定更好吧？”\\n\\n但是[warmonger_councillor.GetFirstNameNoTooltip]表示反对。“当心，[ROOT.Char.Custom('FormOfAddressForLiege')]——农民们讨厌你让游牧民随意游荡。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_frontier_story_cycle.0099.desc": {
+  "en": "\"Long have I served you loyally, my liege, and given much support to your cause, at great personal expense.\" [turkic_leader.GetName] looks like [turkic_leader.GetSheHe] has been biding [turkic_leader.GetHerHis] time for this moment, and one does not have to be a [Select_CString(turkic_leader.IsFemale,'seeress','seer')] to realize what is coming next.\\n\\n\"It is long overdue that you give me the reward, and the responsibility, that is my due. Grant me the [title_to_grant.GetName], to hold in perpetuity, and my tribe will serve the [ROOT.Char.GetDynastyHouseName] house for ages to come. It is far from your richest land, but in dire need of more direct governance. Honor me in this way, or I might take my warriors elsewhere.\"",
+  "zh": "“大人，我忠心耿耿地侍奉你很久了，为你的事业付出了巨大的个人代价。”[turkic_leader.GetName]似乎一直在等待这一刻的到来，即使不是[Select_CString(turkic_leader.IsFemale,'女先知','先知')]也能知道接下来会发生什么。\\n\\n“你早该给我报酬了，那是我应得的。把[title_to_grant.GetName]赏给我，让我永远掌权，我的部落就会世世代代侍奉[ROOT.Char.GetDynastyHouseName]家族。它远不是你们最富庶的土地，但迫切需要更直接的治理。请以这种方式尊重我，否则我可能会带我的勇士去别的地方。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8019.desc": {
+  "en": "[hateful_ruler.GetTitleTierName] [hateful_ruler.GetFirstName] has initiated a persecution of the remaining [manichean_leader.GetFaith.GetAdherentNamePlural] in [hateful_ruler.GetHerHis] lands. [manichean_leader.GetName], a leader of this beleaguered faith, now seeks me out, carrying a large pile of dusty books.\\n\\n\"Great [ROOT.Char.GetTitleTierName]\", [manichean_leader.GetSheHe] says, \"my faith is an old one, a contender to Christianity while it was still young. We possess much knowledge about this fallen world of matter, and even some humble insight into the higher world of light. Some of our compatriots have already settled in [refuge_of_light.GetNameNoTier] - might you allow my followers to do so too?\"\\n\\n\"In return, I can stay and serve you, and share with you this treasure trove of knowledge from our ancient libraries in Baghdad, and Ctesiphon before its fall.\"",
+  "zh": "[hateful_ruler.GetTitleTierName][hateful_ruler.GetFirstName]发起了对[hateful_ruler.GetHerHis]土地上残留的[manichean_leader.GetFaith.GetAdherentNamePlural]的迫害。[manichean_leader.GetName]，这个陷入困境信仰的领袖，现在带着一大堆满是灰尘的书来找我。\\n\\n“伟大的[ROOT.Char.GetTitleTierName]，”[manichean_leader.GetSheHe]说，“我的信仰十分古老，在基督教年轻时曾与之竞争。我们对这个堕落的物质世界有很多了解，甚至对更高的光之世界也有一些肤浅的见解。我们的一些同胞已经在[refuge_of_light.GetNameNoTier]定居了——你能允许我的追随者也这样做吗？”\\n\\n“作为回报，我可以留下来为你效力，与你分享我们在巴格达和泰西封沦陷前的古代图书馆的知识宝库。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8021.desc": {
+  "en": "A few days ago, [alchemy_enthusiast.GetName], the learned [alchemy_enthusiast.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))] of my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))] [upset_vassal.GetFirstName], took part in an experiment with oil of vitriol concocted by the celebrated alchemist [enthusiastic_alchemist.GetName]. Apparently, something went horribly wrong.\\n\\n\"You must punish [enthusiastic_alchemist.GetFirstNameNoTooltip] severely\", [upset_vassal.GetTitledFirstNameNoTooltip] tells me, \"behold the wretched state of my [alchemy_enthusiast.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))]!\"\\n\\n\"No, my [ROOT.Char.GetTitleTierName]\", [enthusiastic_alchemist.GetFirstNameNoTooltip] begs, \"I have merely perfected a formula long sought by the wise. It is not my fault that [alchemy_enthusiast.GetTitledFirstNameNoTooltip] were careless with a whole #italic uqiyyah#! of the most corrosive substance yet seen on earth.\"",
+  "zh": "几天前，我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))][upset_vassal.GetFirstName]博学的[alchemy_enthusiast.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))][alchemy_enthusiast.GetName]，参加了一个用著名炼金术士[enthusiastic_alchemist.GetName]配制的矾油进行的实验。显然，有些地方出了严重的问题。\\n\\n“你必须严惩[enthusiastic_alchemist.GetFirstNameNoTooltip]，”[upset_vassal.GetTitledFirstNameNoTooltip]告诉我，“看看我[alchemy_enthusiast.Custom2('RelationToMe', SCOPE.sC('upset_vassal'))]的悲惨处境!”\\n\\n“不，我的[ROOT.Char.GetTitleTierName]，”[enthusiastic_alchemist.GetFirstNameNoTooltip]恳求道，“我只是完善了一个智者长期寻求的配方。这不能怪我，[alchemy_enthusiast.GetTitledFirstNameNoTooltip]居然对整整一#italic 欧基亚#!的矾油粗心大意，这是世上迄今为止能见到的最具腐蚀性的物质。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8022.desc": {
+  "en": "\"What I have invented is derived from a glassy mineral the Babylonians and Greeks of old called #italic vitriol#!\", [enthusiastic_alchemist.GetName] explains. \"By meticulously roasting green vitriol in an iron retort, I created this corrosive substance. I could see both scholarly and medicinal uses for it, but beware my [ROOT.Char.GetLadyLord], it is not to be trifled with, as [alchemy_enthusiast.GetTitledFirstName] has learnt. Perhaps you might sponsor my further research?\"",
+  "zh": "“我发明的东西来自于一种玻璃状的矿物，巴比伦人和古希腊人把它叫做#italic 矾#!，”[enthusiastic_alchemist.GetName]解释道，“我在坩埚里小心翼翼地烘烤绿色矾矿，创造了这种腐蚀性物质。我认为它有学术和医学上的双重用途，但[ROOT.Char.GetLadyLord]，你要小心，正如[alchemy_enthusiast.GetTitledFirstName]这前车之鉴，这可不是儿戏。也许你可以资助我进一步的研究？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8023.desc": {
+  "en": "As I gently pour ominously sizzling liquids from bottle to bottle, [enthusiastic_alchemist.GetName] looks at me with trepidation.\\n\\n\"Oh [ROOT.Char.GetTitleTierName]\", [enthusiastic_alchemist.GetSheHe] says, \"I am chiefly a scholar of history and theology, compared to you, I am but a dabbler in alchemy it would seem. Yet my experience tells we cannot learn anything further for now. We should stop experimenting with this oil of vitriol that I created, or I fear [ROOT.GetCharacter.GetFaith.HighGodNameAlternate] will punish us for our vanity. It may be that such acid should not have been put on this earth.\"",
+  "zh": "我轻轻地把咝咝作响的液体从一个瓶子倒入另一个瓶子，[enthusiastic_alchemist.GetName]惊恐地看着我。\\n\\n“哦，[ROOT.Char.GetTitleTierName]，”[enthusiastic_alchemist.GetSheHe]说道，“我主攻历史和神学，与你相比，我似乎只是炼金术方面的半吊子。然而，我的经验告诉我，目前我们无法进一步研究出任何东西。我们应该停止用我制造的矾油做实验，否则我担心[ROOT.GetCharacter.GetFaith.HighGodNameAlternate]会因为我们的虚荣惩罚我们。也许这样的酸是不应该存在于这个世上的。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8024.desc": {
+  "en": "As the fever and shivers abate for a brief moment, [dying_consort.GetFirstName] looks at me with a pale smile. \"My good [ROOT.Char.GetWifeHusband], I do not have much time left in this world. Even the best of doctors could only forestall the inevitable, I can feel it.\" It seems to take great effort for [dying_consort.GetHerHim] to remain conscious for yet a while.\\n\\n\"Listen\", [dying_consort.GetSheHe] says with a fading voice, \"for this is my dying wish. I want my body to be given to the carrion birds, in the fashion of my ancestors, so that my soul can be carried back to its abode in heaven. No burial or burning, please, I beg you. I have glimpsed the world beyond in my fever dreams...I want to end in the old way, as a true [dying_consort.Custom('GetDaughterSon')] of Persia.\"",
+  "zh": "发烧和哆嗦暂时消退，[dying_consort.GetFirstName]带着苍白的微笑看着我。“我的好[ROOT.Char.GetWifeHusband]，我在这个世界上剩下的时间不多了。我能感觉到，即使是最好的医生也无法阻止不可避免的事情的到来。”[dying_consort.GetHerHim]似乎要费很大的劲才能暂时保持清醒。\\n\\n“听着，”[dying_consort.GetSheHe]用微弱的声音说，“这是我的遗愿。我要把我的身体交给食腐的鸟，像我祖先那样，这样我的灵魂就可以被带回天堂的住所。不要埋葬或焚烧，我求你了。我在狂热的梦中瞥见了远方的世界……我想以一个真正的波斯[dying_consort.Custom('GetDaughterSon')]的身份，以古老的方式结束我的生命。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8027.desc": {
+  "en": "The celebrated writer [snubbed_poet.GetName] has had a falling out with his long-time patron, [former_employer.GetName].\\n\\n\"[former_employer.GetSheHe|U] promised me nine hundred and ninety talents of gold\", [snubbed_poet.GetFirstNameNoTooltip] tells me, \"one for every chapter in the epic poem I have long prepared on [former_employer.GetHerHis] behalf. I had planned to use it to restore the collapsed #italic qanats#! in my home village. But when I was in the bathhouse, a courier came with my promised reward - but the coins were of #italic silver#!! Upset by this betrayal, I gave it all to the courier, the bathhouse host, and a juice peddler. Now I need a new employer, while I finish the last chapters, and I hear you have enough gold to match the previous offer...\"",
+  "zh": "著名作家[snubbed_poet.GetName]和他长时间的赞助人[former_employer.GetName]闹翻了。\\n\\n“[former_employer.GetSheHe|U]答应给我九百九十他连得金子，”[snubbed_poet.GetFirstNameNoTooltip]告诉我，“我为[former_employer.GetHerHis]准备了很长时间的史诗，每章算一他连得金子。我本计划用这笔钱来修复我家乡坍塌的#italic 坎儿井#!。但我在澡堂时，一名信使送来了那曾允诺给我的报酬——钱币却都是#italic 银子#!做的。我被这种背叛弄得心烦意乱，把钱都给了信使、澡堂主人和一个卖果汁的小贩。现在我需要一位新雇主，让我完成最后的几章，我听说你有足够的金子能配得上之前的报价……”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8028.desc": {
+  "en": "It is completed\", [snubbed_poet.GetName] declares, \"as I promised, all 990 chapters, epic tales of Persian heroism and wonders in ages long ago. I poured my soul into this work, and never again shall I make its like. I am but a humble mortal lifestyle_poet. Yet, thanks to your patronage, perhaps my book can last through the ages, and become beacon of resurgent pride for Persia.\"\\n\\n\"Now...you had promised me 495 talents of gold?\"",
+  "zh": "“完成了，”[snubbed_poet.GetName]宣布道，“就像我所承诺的那样，总共九百九十章，都是很久以前波斯的英雄主义和奇迹的史诗传奇。我把自己的灵魂倾注到这项工作上，我再也不会做类似这样的事了。我只不过是一介卑微的凡人诗人。不过，多亏了你的赞助，也许我的书能流传千古，成为让波斯重燃自豪的明灯。”\\n\\n“现在……你答应给我的四百九十五他连得的金子呢？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8029.desc": {
+  "en": "[snubbed_poet.GetName] hands me his script, and many pages already decorated with fine miniatures drawn with a skilled hand. \"Here is the book that I promised you\", [snubbed_poet.GetSheHe] declares triumphantly. \"And with what humble skill I may possess, I promise you will not find it lacking. It tells of heroes like Arash the Archer, Fereydun the Dragon-Slayer, beautiful princesses and Persia's ancient glory. I even made a couplet tying your great dynasty to it all...\"\\n\\n\"Now, we said something about 495 talents of gold?\"",
+  "zh": "[snubbed_poet.GetName]将他的手稿递给我，许多书页上已经用熟练的技法画上了精美的彩饰。“这是我答应过你的那本书，”[snubbed_poet.GetSheHe]得意地宣布道，“不管我的本领有多么卑微，我都保证你找不到它的不足。这本书既讲述了像弓箭手阿拉什、屠龙者法里东这样的英雄，也讲述了美丽的公主和波斯古老的荣光。我甚至还创作了一联对句，把你伟大的宗族与这一切联系在一起……”\\n\\n“嗯，我们有聊过四百九十五他连得的金子吧？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8032.desc": {
+  "en": "As the end of the old Persian calendar year approaches, it is time for the #italic Frawardigan#!, an ancient festival commemorating the souls of the dead. My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('death_enthusiast'))] [death_enthusiast.GetTitledFirstName] has become noticeably silent and almost despondent, putting out food offerings for ancestral spirits by the doors.\\n\\n\"You should go lit the lamps\", [death_enthusiast.GetSheHe] tells me, \"to welcome the #italic fravashi#! spirits, for surely your ancestors are watching us now, beyond the thin walls of this material world. Think of [ancestor_1.GetName] and other mighty forebears of your house.\"",
+  "zh": "随着波斯旧历的年关将至，又到了纪念亡灵的古老节日#italic “弗拉瓦尔迪甘”#!的时日了。我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('death_enthusiast'))][death_enthusiast.GetTitledFirstName]明显变得沉默寡言了，近乎有些沮丧，在门边摆出祭奠祖灵的供品。\\n\\n“你应该去点灯，”[death_enthusiast.GetSheHe]嘱咐我，“要迎接#italic 弗拉瓦希#!的灵体，因为你的祖先现在必定正在这个物质世界的薄壁外看着我们。想想你家族的[ancestor_1.GetName]和其他伟大的先祖。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8033.desc": {
+  "en": "Before anyone else, my keen-eyed and sweet-toothed [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sorbet_enthusiast'))] [sorbet_enthusiast.GetTitledFirstName] has noticed a conspicuous deficiency at the dinner tables.\\n\\n\"There is no #italic faloodeh#!!\", [sorbet_enthusiast.GetSheHe] exclaims, referring to that cold dessert with noodles, syrup and rose water that is every Persian's delight. \"I sent for the purveyor\", [sorbet_enthusiast.GetSheHe] continues, \"and was told that the #italic yakhchal#! ice houses in [yakhchal_county.GetNameNoTier] have collapsed in an earthquake. We must do something at once, lest the whole court will suffer and become so haggard one could mistake us for Eastern mystics!\"",
+  "zh": "当着别人的面，我那眼尖又嗜甜的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('sorbet_enthusiast'))][sorbet_enthusiast.GetTitledFirstName]注意到饭桌上明显缺了点什么。\\n\\n“这里没有#italic 果子冻#!！”[sorbet_enthusiast.GetSheHe]惊呼道，提到了一种用面条、糖水和玫瑰清露制成的冷甜点，是所有波斯人的心头好。“我去请供应商，”[sorbet_enthusiast.GetSheHe]继续说道，“被告知在[yakhchal_county.GetNameNoTier]的#italic 亚赫恰勒#!冰窖被地震给震塌了。我们必须马上做点什么，免得整个宫廷都要受罪，变得憔悴不堪，那样别人会把我们错当成东方的神秘主义者的！”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8034.desc": {
+  "en": "\"Listen, my [ROOT.Char.GetTitleTierName]\", [wronged_vassal.GetName] begs before me. \"A month ago, I was surveying lands next to a river in [hephthalite_hoard_province.GetNameNoTier], when I came upon a magnificent golden treasure. I could see from the elongated skull shapes of the kings depicted on the coins, that the treasure must have been hidden by a Hunnic people, perhaps the Imperial Hephthalites, who ruled my lands not too long ago. Now, being descended from their stock, I think it is within my right to claim this treasure. But my liege [greedy_vassal.GetTitledFirstName] is contesting this. [greedy_vassal.GetSheHe|U] is trying to take the treasure from me, claiming it [greedy_vassal.GetHerHis] right as the successor to the Hephthalite overlordship of those lands. Please support me.\"",
+  "zh": "“听着，我的[ROOT.Char.GetTitleTierName]，”[wronged_vassal.GetName]在我面前恳求道，“一个月前，我在[hephthalite_hoard_province.GetNameNoTier]的一条河边勘测土地时，偶然发现了一批华丽的黄金宝藏。我能从钱币上刻画的国王那细长的头骨形状中看出，这批宝藏一定为匈人所藏，也许就是不久前统治过我这片土地的嚈哒帝国的人。现在，我作为他们的后裔，认为自己有权认领这批宝藏。但我的领主[greedy_vassal.GetTitledFirstName]对此提出异议。[greedy_vassal.GetSheHe|U]试图从我手中夺走宝藏，声称作为嚈哒领主在那片土地上的继承人，这是[greedy_vassal.GetHerHis]的权利。请支持我。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8035.desc": {
+  "en": "As I walk restlessly in the moonlit night, [sufi_mystic.GetTitledFirstName] joins me.\\n\\n\"My [ROOT.Char.GetLadyLord]\", [sufi_mystic.GetSheHe] says solemnly, \"would you like to come closer to  [ROOT.GetCharacter.GetFaith.HighGodNameAlternate]? I met a Sufi mystic from Khorasan, who taught me #italic muraqabah#! meditation. The path is not easy, but through it, you can purge your base mortal instincts, unveil hidden knowledge and ascend to blissful states of oneness with the [ROOT.Char.GetFaith.ReligiousText] and the universe. Will you let me guide you?\"",
+  "zh": "我在月光下不安地行走，[sufi_mystic.GetTitledFirstName]走来并与我同行。\\n\\n“[ROOT.Char.Custom('FormOfAddressForLiege')|U]，”[sufi_mystic.GetSheHe]严肃地说，“你想更接近[ROOT.GetCharacter.GetFaith.HighGodNameAlternate]吗？我遇到了一位来自呼罗珊的苏菲派神秘主义者，这人教了我#italic 穆拉加巴#!冥想。这条道路并不容易，但通过它，你可以净化你基本的凡人本能，揭示隐藏的知识，并提升到与[ROOT.Char.GetFaith.ReligiousText]和宇宙合一的幸福状态。你愿意让我引导你吗？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8036.desc": {
+  "en": "The sun has set as I ride through the wilderness outside [spooky_county.GetNameNoTier], with my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('superstitious_councillor'))] [superstitious_councillor.GetTitledFirstName] in tow.\\n\\nIn the gloomy light of the moon, we come upon a place I have heard of before. A vast maze of standing stones — jagged and ajar — a burial place or holy site for a forgotten people from long ago. But into the stones has been carved the likeness of humans, except for the lack of mouths. These withered idols stare coldly at us as we try to pass and almost seem to move.\\n\\n\"Let us not tarry here\", [superstitious_councillor.GetFirstNameNoTooltip] says, shivering. Yet, I cannot help but wonder — who were these people? Are there really ghosts?",
+  "zh": "太阳已经落山了，我带着我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('superstitious_councillor'))][superstitious_councillor.GetTitledFirstName]骑行穿过[spooky_county.GetNameNoTier]郊外的荒野。\\n\\n在昏暗的月光下，我们来到了一个我以前听说过的地方。一个由竖起的石头组成的巨大迷宫——参差不齐，微微露出一条道——这是很久以前一个被遗忘民族的墓地或圣地。但石头上却刻着人类的模样，除了没有嘴巴。我们试图通过时，这些干瘪的偶像冷冷地盯着我们，似乎在移动。\\n\\n“我们不要在这儿耽搁了。”[superstitious_councillor.GetFirstNameNoTooltip]颤抖着说。然而，我忍不住好奇起来——这些人是谁？真的有鬼吗？",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8037.desc": {
+  "en": "As I meander listlessly in a moonlit corridor, my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('court_physician'))] [court_physician.GetTitledFirstName] approaches.\\n\\n \"Great [ROOT.Char.GetTitleTierName]\", [court_physician.GetSheHe] says, \"Of late you have seemed quite forlorn. I could not help but attempt a diagnosis... I believe that you suffer from acedia, that wretched state of ennui that commonly afflicts hermits and wise [Select_CString(ROOT.Char.IsFemale,'women','men')]. But there is the scholar [persian_polymath.GetName], a far greater physician than I am. [persian_polymath.GetSheHe|U] has recently written a book about afflictions of the mind, and might be able to treat you.\"",
+  "zh": "我无精打采地漫步在月光下，我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('court_physician'))][court_physician.GetTitledFirstName]走过来。\\n\\n“我的[ROOT.Char.GetTitleAsNameNoTooltip]，”[court_physician.GetSheHe]说道，“最近你显得十分孤苦伶仃。我忍不住想试着诊断一下……我相信你患的是淡漠忧郁症，那种可怜的倦怠状态，通常会折磨隐士和[Select_CString(ROOT.Char.IsFemale,'女智者','智者')]。但有一位叫[persian_polymath.GetName]的学者，是一位比我伟大得多的医生。[persian_polymath.GetSheHe|U]最近写了一本关于内心苦痛的书，也许能治得了你。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8038.desc": {
+  "en": "Having observed me intently since arriving at court, [persian_polymath.GetFirstName] now has a diagnosis.\\n\\n\"It is a surplus of black bile in the brain, my [ROOT.Char.GetTitleTierName]. Even the ancients understood the basics of this condition, but my fellow scholars of Khorasan and Khwarezm have long studied it. #italic Malikhulia#! we call it, and it makes you joyless and despondent. Some patients become inappetetic or mimick the behavior of animals, but may also become prone to innovation and intelligence, which is perhaps not as unfortunate.\"\\n\\n\"But I digress... will you try a diet of salted fish and celery stalks? Experience has shown that it might be effective.\"",
+  "zh": "[persian_polymath.GetFirstName]自来到我的[ROOT.Char.Custom('GetCourt')]，就专心观察我，现在有了诊断结果。\\n\\n“我的[ROOT.Char.GetTitleTierName]，病因是脑中的黑胆汁过剩。即使是古人也明了这种病情的基本原理，不过我在呼罗珊和花剌子模的同行学者对它有着长久的研究。我们称其为#italic “马利胡利亚”#!，它会让你不快，让你沮丧。有的患者会变得食欲不振或模仿起动物的行为，但也可能容易变聪明、能创新，后者可能并没有那么不幸。”\\n\\n“我离题了……你愿意试试咸鱼和芹菜茎的饮食吗？经验表明，这可能有效。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8039.desc": {
+  "en": "[persian_polymath.GetFirstName] is deep in thought. \"The diet I prescribed seems not to have had an effect, my [ROOT.Char.GetLadyLord]. Yet you must refrain from seeking consolation in the moon and stars, amulets and such primitive remedies, for they have no effect. I would suggests a daily consumption of certain medicinal herbs, such as fennel stalks, cucumbers, and frankincense. It can counteract the black bile, re-balance your humors, and improve your spiritual potency, which would certainly benefit your rule.\"",
+  "zh": "[persian_polymath.GetFirstName]陷入了沉思：“我开的食谱似乎没起到效果，[ROOT.Char.Custom('FormOfAddressForLiege')]。然而，你一定要克制住自己，别在月亮、星星和护身符这种原始疗法中寻求安慰，因为它们没有任何效果。我建议每日服用某些草药，比如茴香茎、黄瓜和乳香。这能够中和黑胆汁，重新平衡你的体液，提升你的灵力，肯定会让你受益。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8040.desc": {
+  "en": "\"Alas, my [ROOT.Char.GetLadyLord]\", [persian_polymath.GetFirstName] says. \"While I do think we have seen some improvement in your mood and your bodily condition, I have not yet cured your melancholia. Diseases of the mind are stubborn foes. Yet, there are still remedies to attempt. In my book, I stipulated that the human psyche is an independent system, that influences [persian_polymath.GetHerHis] physical aspect. We must improve your psychic potency, by proving to your subconscious that the spirit is eternal, unmarred by death. Simply put - you must reaffirm your faith in [ROOT.GetCharacter.GetFaith.HighGodNameAlternate].\"",
+  "zh": "“唉，[ROOT.Char.Custom('FormOfAddressForLiege')]。”[persian_polymath.GetFirstName]说道。“虽然我确实认为你的情绪和身体状况有所改善，但我还没有治愈你的忧郁症。精神疾病是顽固的敌人。然而，仍有可以尝试的疗法。在我的书中，我将人类的心灵视作一个独立的系统，它影响着[persian_polymath.GetHerHis]的身体方面。我们必须提高你的精神力量，向你的潜意识证明灵魂是永恒的，不会被死亡破坏。简单地说，你必须重申你对[ROOT.GetCharacter.GetFaith.HighGodNameAlternate]的信仰。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8040.d": {
+  "en": "This is pointless, go and peddle your \"remedies\" elsewhere.",
+  "zh": "这毫无意义，去别处兜售你的“疗法”吧。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8041.desc": {
+  "en": "\"This would be a difficult path\", [sufi_mystic.GetName] declares after having been told about my troubles.\\n\\n\"The ways of the #italic tariqa#! Sufi orders can bring great understanding about the self and the universe, but it takes tremendous discipline to attain it. I am but an initiate on the path, myself. Nevertheless, my [ROOT.Char.GetTitleTierName], we could try to achieve #italic fana#!, that state of meditation when you, being just a small drop of water in [ROOT.GetCharacter.GetFaith.HighGodNameAlternatePossessive] dream, become aware of the ocean around you. I think it could bring you a new perspective on this brief life.\"",
+  "zh": "“这将是一条艰难的道路。”[sufi_mystic.GetName]在得知我的烦恼后说。\\n\\n“苏菲派要求履行的#italic 塔里卡#!道乘可以带来对自我和宇宙的深刻理解，但它需要极大的自律才能达到。我只是这条路上的新手。然而，我的[ROOT.Char.GetTitleTierName]，我们可以尝试达到称为#italic 法纳#!的冥想，在那种状态中，你只是[ROOT.GetCharacter.GetFaith.HighGodNameAlternatePossessive]梦中的一滴水，意识到你周围的海洋。我想它会让你对这短暂的一生有一个新的看法。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8042.desc": {
+  "en": "\"Indeed\", my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('court_chaplain'))] [court_chaplain.GetFirstName] says, \"our travails and vexations in this earthly life are but fleeting things, but your spirit will endure. Though I understand, my [ROOT.Char.GetLadyLord], if that statement alone is not enough to console you.\"\\n\\n[court_chaplain.GetSheHe|U] rolls out a scroll. \"This is a part of the [ROOT.Char.GetFaith.ReligiousText2], transcribed by holy [ROOT.Char.Custom('LevyMenWomen')] much wiser than us. It contains vivid descriptions of the hereafter, and verses that may contain some clues as to the meaning of it all. I suggest you study it, many times if necessary, until your soul is at peace. But if reading is not to your liking, you might visit the [ROOT.Char.GetFaith.HouseOfWorship], for an inner dialogue with [ROOT.GetCharacter.GetFaith.HighGodName].\"",
+  "zh": "“确实，”我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('court_chaplain'))][court_chaplain.GetFirstName]说，“我们在尘世生活中的痛苦和烦恼不过是稍纵即逝的事情，但你的精神将永存。[ROOT.Char.Custom('FormOfAddressForLiege')]，虽然我明白，但光靠这句话不足以安慰你。”\\n\\n[court_chaplain.GetSheHe|U]展开了一张卷轴。“这是[ROOT.Char.GetFaith.ReligiousText2]的一部分，是由比我们聪明得多的神圣[ROOT.Char.Custom('LevyMenWomen')]抄录的。它包含了对后世的生动描述，以及可能包含一些线索的诗句，作为这一切的意义。我建议你多读几遍，直到你的灵魂得到平静。但如果你不喜欢读书，你可以去[ROOT.Char.GetFaith.HouseOfWorship]，与[ROOT.GetCharacter.GetFaith.HighGodName]进行内心的对话。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8043.desc": {
+  "en": "[persian_polymath.GetFirstName] has observed me for many weeks, deep in thought.\\n\\n\"Unfortunately, I am at my wit's end, great [ROOT.Char.GetTitleTierName]. I have employed all the knowledge and skill I possess, but as I said before, diseases of the mind are very hard to cure. Nonetheless, I think we have made progress, for your humors seem to be better balanced, and your spirit has grown stronger. If you are patient, and continue to consume healthy amounts of fish as well as some of the herbs I prescribed, I think, if [ROOT.GetCharacter.GetFaith.HighGodNameAlternate] wills it, you may yet conquer the #italic malikhulia#!.\"\\n\\n\"But I must leave, for I have knowledge to pursue elsewhere.\"",
+  "zh": "[persian_polymath.GetFirstName]观察我好几个星期了，陷入了沉思。\\n\\n“伟大的[ROOT.Char.GetTitleTierName]，很不幸，我已经无计可施了。我已经运用了我所拥有的所有知识和技能，但正如我之前所说，精神疾病是很难治愈的。尽管如此，我认为我们已经取得了一些进展，你的体液似乎更平衡了，你的精神也变得更坚强了。如果你有耐心，继续食用健康数量的鱼类和我所开的草药，我想，如果[ROOT.GetCharacter.GetFaith.HighGodNameAlternate]开恩，你仍有可能征服#italic 马利胡利亚#!。”\\n\\n“但是我必须走了，我要去别处追求知识。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8045.desc": {
+  "en": "During a moonlit stroll, I encounter my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('buzina_enthusiast'))], [buzina_enthusiast.GetName], cradling a bundle the size of an infant. But looks can be deceiving — odd sounds emanate from the wrappings and [buzina_enthusiast.GetNamePossessiveNoTooltip] face bears myriad scratches.\\n\\n\"This is not a child, my [ROOT.Char.GetLadyLord], but a monkey,\" [buzina_enthusiast.GetSheHe] whispers. \"While collecting taxes for the [ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip], I accepted her as payment in lieu of gold. It is said that she previously belonged to a great Eastern king who taught her to play chess. But alas, she has fallen ill and become somewhat... aggressive.\"\\n\\n[buzina_enthusiast.GetSheHe|U] hands me the bundle and continues. \"Yet assuredly, under your care, she shall soon regain her health.\"",
+  "zh": "在月光下散步时，我遇到了我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('buzina_enthusiast'))][buzina_enthusiast.GetName]，后者抱着一个婴儿大小的包裹。但外表有时是会骗人的——包裹里发出了奇怪的声音，而[buzina_enthusiast.GetNamePossessiveNoTooltip]的脸上有无数的抓痕。\\n\\n“[ROOT.Char.Custom('FormOfAddressForLiege')]，这不是一个孩子，而是一只猴子，”[buzina_enthusiast.GetSheHe]低声说。“在为[ROOT.Char.GetPrimaryTitle.GetTierAsNameNoTooltip]收税时，有人用这个来抵偿税款。据说她以前属于一位伟大的东方国王，那位国王教会了她下棋。但是，唉，她病了，变得有点……凶。”\\n\\n[buzina_enthusiast.GetSheHe|U]把包递给我，继续说道。“但可以肯定的是，有你的照顾，她很快就会恢复健康的。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8046.desc": {
+  "en": "\"As far as I know\", [court_physician.GetName] says, \"monkeys are the spawn of Gayōmart, the first man. Their bodily condition is similar to our own, and perhaps their spiritual condition too. Some, I've heard, can even talk!\"\\n\\n\"I should be able to cure this little one of her ailment, but the best method would be a concoction of herbs that is expensive to procure. The alternative would be a diet of salted fish and frankincense...\"\\n\\n[court_physician.GetSheHe|U] eyes the monkey's razor-like claws with great concern.",
+  "zh": "“据我所知，”[court_physician.GetName]说，“猴子是原人伽玉玛特的后代。它们的身体状况与我们类似，或许它们的精神状况也是。我听说有些猴子甚至会说话！”\\n\\n“我应该能治好她这只小家伙的病，不过最好的办法是用一种草药调制剂，售价昂贵。替代方案就是喂咸鱼和乳香……”\\n\\n[court_physician.GetSheHe|U]非常关切地注视着这只猴子剃刀般的爪子。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8047.desc": {
+  "en": "My physician comes to me holding the sickly monkey that my [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('buzina_enthusiast'))], [buzina_enthusiast.GetName] previously brought home.\\n\\n\"My liege, I'm happy to report that the monkey has regained her zest for life and her temper has mellowed. While she does not seem to be a #EMP master#! of chess, she has certainly been trained to play the game in some regard.\"\\n\\nEven if this monkey is no master at the game, people will come from far and wide to witness such a marvel of training...",
+  "zh": "医生抱着我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('buzina_enthusiast'))][buzina_enthusiast.GetName]之前带回家的那只病猴来找我。\\n\\n“大人，我很高兴向你报告，猴子已经恢复了对生活的热情，脾气也变温和了。虽然她似乎不是下棋#EMP 大师#!，但她肯定多少受过这方面的训练。”\\n\\n即使这只猴子不是下棋高手，人们也会从四面八方来见证这样的训练奇迹……",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8050_early_period.desc": {
+  "en": "\\n\\n\"In the past, my wise [ROOT.Char.GetTitleTierName]\", [dakhma_enthusiast.GetSheHe] begins, \"the custom has been to leave the bodies of the dead for exposure in the wilderness, where they cannot pollute the three sacred elements.\"\\n\\n\"But as settlements have grown in [dakhma_county.GetNameNoTierNoTooltip], there is no longer enough space, and people have begun to accidentally disturb the dead. We should build a #italic dakhma#!, a Tower of Silence, where the dead can be securely housed, exposed to dogs and carrion birds, until only dust remains.\"",
+  "zh": "\\n\\n“我明智的[ROOT.Char.GetTitleTierName]，在过去，”[dakhma_enthusiast.GetSheHe]开口道，“习俗是把死者的尸体曝露在荒野，在那里尸体不会污染神圣的三元素。”\\n\\n“但是随着在[dakhma_county.GetNameNoTierNoTooltip]的定居点逐渐扩大，已经没有足够的空间了，人们开始一不小心就惊扰到死者。我们应该建造一座#italic 达赫马#!，就是寂静之塔，死者可以被安全地安置在那里，任由狗和食腐鸟取食，直到仅余尘埃。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8050_late_period.desc": {
+  "en": "\\n\\n\"Long ago, my wise [ROOT.Char.GetTitleTierName]\", [dakhma_enthusiast.GetSheHe] says, \"a small #italic dakhma#! was built in [dakhma_county.GetNameNoTierNoTooltip], where dead bodies could be exposed to the elements and the carrion birds. But this tower is old and crumbling, and there is concern that corpse matter has been seeping out, polluting the three sacred elements.\"\\n\\n\"The local people would very much appreciate if we helped them construct a new tower, where their dead can dwell secure.\"",
+  "zh": "\\n\\n“很久以前，我明智的[ROOT.Char.GetTitleTierName]，”[dakhma_enthusiast.GetSheHe]说道，“在[dakhma_county.GetNameNoTierNoTooltip]建有一座小型#italic 达赫马#!，尸体可以在那里暴露在风雨和食腐鸟的环境中。但这座塔老了，已经开始坍塌，而且人们担心尸体中的物质已经渗出，污染了神圣的三元素。”\\n\\n“如果我们能帮助他们建造一座新塔，让尸体可以安全地存放在那里，当地人会非常感激的。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_yearly.8051_ending.desc": {
+  "en": "Despite this bad omen, [magi.GetName] does not seem to despair.\\n\\n\"We must re-ignite the fire\", [magi.GetSheHe] declares. \"The purest and greatest of all flames would be #italic Atash Behram#!, the Fire of Victory, born from lightning among the clouds. But since this is a smaller temple, perhaps we should settle for #italic Atash Adaran#!, the Fire of Fires, that a goldsmith's hearth could give us. Or even the lowest grade, the #italic Atash Dadgah#!, that can be consecrated from any household flame...\"",
+  "zh": "尽管有这种不祥的预兆，[magi.GetName]似乎并没有绝望。\\n\\n“我们必须重新点燃火焰，”[magi.GetSheHe]宣称。“最纯净、最伟大的火焰是#italic 阿塔什贝赫兰#!，那是胜利之火，它从云层中的闪电中诞生。但既然这是一座较小的神庙，也许我们应该供奉#italic 阿塔什阿达兰#!，它是万火之火，我们可以去金匠的壁炉寻得。甚至是最低级的#italic 阿塔什达德伽#!，它可以从任何家庭的火焰圣化而成……”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.1010.desc_dying_faith": {
+  "en": "\"We merely wish to practice our faith in peace to the last of our days. Should you promise us this, I personally will serve you until my heart beats no more.\"\\n\\nThough the [magus_faith.GetName] faith is surely dying, still the errant worshipers seem to persist in the abandoned fire temples of [magus_county.GetProvince.GetCounty.GetName]. This priest has now thrown himself before my [ROOT.Char.Custom('KnightCultureNoTooltipLowercase')], begging for my mercy.\\n\\n",
+  "zh": "“我们只是希望在和平中践行我们的信仰，直到我们生命的最后一天。如果你答应我们，我将亲自侍奉你，直到我的心脏停止跳动为止。”\\n\\n虽然[magus_faith.GetName]信仰无疑正在消亡，但那些误入歧途的信徒似乎仍在[magus_county.GetProvince.GetCounty.GetName]被遗弃的祆祠里坚持。这位祭司现在在我的[ROOT.Char.Custom('KnightCultureNoTooltipLowercase')]面前俯身求饶。\\n\\n",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.1010.desc_living_faith": {
+  "en": "\"Have mercy! We merely wish to honor our ancestors. Should you grant us protection, then I promise to personally serve you until my dying day.\"\\n\\nThe [magus_faith.GetName] faith remains a thorn in my side, it seems the fire temples of [magus_county.GetProvince.GetCounty.GetName] grow hot once more under the cover of night. My [ROOT.Char.Custom('KnightCultureNoTooltipLowercase')] and I seem to have caught a renegade magus in his inscrutable rituals, but rather than flee he bravely throws himself before me.",
+  "zh": "“可怜可怜我们吧！我们只是想尊敬我们的祖先。如果您同意保护我们，那么我保证亲自为您效力，直到我死去的那一天。”\\n\\n[magus_faith.GetName]信仰仍然是我的眼中钉，看来[magus_county.GetProvince.GetCounty.GetName]的祆祠在夜幕的掩护下再次变得火热起来。我和我的[ROOT.Char.Custom('KnightCultureNoTooltipLowercase')]抓住了一个正在举行神秘仪式的变节穆护，但他没有逃跑，而是勇敢地拜倒在我面前。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.2000.desc": {
+  "en": "The supply of paper from the East has all but dried up, with some lesser poets resorting to palm leaves and bark to record their musings. Soon even my Court Scholar [court_scholar.GetTitledFirstName] cannot reliably acquire the golden leaves.\\n\\n\"I could go back to parchment, I suppose, but it's terribly rare to acquire these days. More paper would certainly be a better solution...\"",
+  "zh": "来自东方的纸张供应几乎枯竭，一些二流的诗人只能用棕榈叶和树皮来记录他们的灵思。很快，就连我的宫廷学者[court_scholar.GetTitledFirstName]也无法稳定地获得稀有如金箔一般的纸张。\\n\\n“我想我可以再用回羊皮纸，但现在很难买到。得到更多的纸张当然是更好的办法……”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.2020.desc": {
+  "en": "\"My studies have hit an impasse,\" my Court Scholar [court_scholar.GetTitledFirstNameNoTooltip] tells me [ROOT.Char.Custom2('QuirkAdverbPosOrNeg', court_scholar)]. \"There is only so much to be gleaned from books. But if you only lend me [specimen.GetTitledFirstName] for a short while, then I'm sure that we can reach a breakthrough together.\"\\n\\n[court_scholar.GetSheHe|U] cannot guarantee [specimen.GetTitledFirstNamePossessiveNoTooltip] safety.",
+  "zh": "“我的研究陷入了僵局，”我的宫廷学者[court_scholar.GetTitledFirstNameNoTooltip][ROOT.Char.Custom2('QuirkAdverbPosOrNeg', court_scholar)]跟我说道。“从书中可以学到的东西只有这么多。但如果你能把[specimen.GetTitledFirstName]借给我一段时间，那么我相信我们可以共同取得突破。”\\n\\n[court_scholar.GetSheHe|U]不能保证[specimen.GetTitledFirstNamePossessiveNoTooltip]的安全。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.2030.desc": {
+  "en": "\"...and so it is with great pleasure that I can report on my steady progress in understanding [ROOT.Char.Custom('education_conversation_subject')].\"\\n\\nSometimes it can be hard to justify keeping scholars on our payroll. Their work so rarely directly benefits the realm.\\nNo doubt this is something my Court Scholar [court_scholar.GetName] is quite aware of [court_scholar.GetHerselfHimself]. Today's detailed progress report is delivered with such enthusiasm that it borders on the insincere.",
+  "zh": "“……因此，我非常高兴能向大家报告我在[ROOT.Char.Custom('education_conversation_subject')]方面取得的稳定进展。”\\n\\n有时候，我们很难证明一直支付工资给这些学者是合理的。他们的工作很少直接惠及国家。\\n毫无疑问，我的宫廷学者[court_scholar.GetName]自己也很清楚这一点。[court_scholar.GetHerselfHimself]今天的详细进度报告是如此热情洋溢，近乎虚伪。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.8000.desc": {
+  "en": "My Court Scholar [court_scholar.GetName] rushes to me with several servants in tow, all of them carrying books, scrolls, or ancient parchments.\\n\\n\"I believe I can reach a breakthrough, if only given enough time, ample funds, and enough ink to color the Indus black.",
+  "zh": "我的宫廷学者[court_scholar.GetName]带着几名仆人怀里向我冲来，他们全都抱着书籍、卷轴或是古老的羊皮书。\\n\\n“我相信我能取得突破！我只需要足够的时间，足够的资金，和足够的、能把印度河染成黑色的墨水。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.8500.desc": {
+  "en": "\"I am certain that I can uncover the secrets of creation itself, if you will only supply me with the right tools and assistants!\"\\n\\n[court_scholar.GetName], my Court Scholar, has been talking for some time now. [court_scholar.GetSheHe|U] is imploring me to let [court_scholar.GetHerHim] spend #EMP my gold and silver#!, on trying to uncover the secrets of how elements, such as #EMP gold#! and #EMP silver#!, are made.\\n\\n[court_scholar.GetFirstNameNoTooltip] is clearly very excited, and it is very impressive that he has managed to make any sense of such cryptic notes as the ones he has deciphered on this subject, but it is not clear if this will be a profitable endeavor",
+  "zh": "“我敢肯定，只要你给我合适的工具和助手，我就能揭开造物的秘密！”\\n\\n我的宫廷学者[court_scholar.GetName]已经讲了一段时间了。[court_scholar.GetSheHe|U]恳求我让[court_scholar.GetHerHim]把#EMP 我的金银#!用在揭开元素，例如#EMP 黄金#!和#EMP 白银#!，是如何形成的奥秘上。\\n\\n[court_scholar.GetFirstNameNoTooltip]显然非常兴奋，令人印象深刻的是，[court_scholar.GetSheHe]想方设法弄清楚了[court_scholar.GetSheHe]在这个问题上所破译的那些晦涩难懂的笔记，但还不清楚这一尝试是否能有所收获。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.8600.desc": {
+  "en": "\"Your continued support is very noble and selfless as it is, but brilliant observations that are not written down risk being forgotten! Who will know of my thoughts when I am dead and can no longer speak of them? The world would be a poor place if they were not preserved.\"\\n\\n[court_scholar.GetName], my Court Scholar has a new project. [court_scholar.GetSheHe|U] wants to convince me to fund the creation of a new book. A lavish manuscript which [court_scholar.GetSheHe] claims will make my rivals pale with envy.\\nPerhaps this idea is as much for [court_scholar.GetHerHis] prestige as it is for mine, but that does not mean it is necessarily a bad idea...",
+  "zh": "“你的持续支持是非常高尚和无私的，但没有写下来的精彩观察有被遗忘的风险！等我死后，谁又能知道我的想法？如果不保存它们，世界将是一个贫瘠之地。”\\n\\n我的宫廷学者[court_scholar.GetName]有个新项目。[court_scholar.GetSheHe|U]想说服我资助一本新书的创作。[court_scholar.GetSheHe]声称一份奢华的手稿会让我的对手嫉妒得脸色发白。\\n也许这个想法对[court_scholar.GetHerHis]的声望非常重要，就和对我的一样，但这并不意味着它一定是一个坏主意……",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.8100.desc": {
+  "en": "[inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)|U] has complained endlessly about the state of the royal library, bringing before me a piles of yellowed scrolls and withering books.\\n\\n\"Some of these texts are hundreds of years behind, or even more. How am I to conduct the latest research with such archaic tomes?\"",
+  "zh": "[inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)|U]没完没了地抱怨宫廷图书馆的状况，把一堆发黄的卷轴和腐烂的书带到我面前。\\n\\n“这些文本中有一些已经落后了好几百年，甚至更久。我怎么能用这么古老的书来进行最新的研究呢？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.9000.desc": {
+  "en": "\"It's no use!\" [inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)] cries out to me. [inspiration_owner.GetHerHis|U] eyes are dark from countless sleepless nights.\\n\\n\"I can't see beyond the seas of numbers. I'll have to abandon this project, at least for the time being.\"",
+  "zh": "“一点用都没有！”[inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)]向我叫喊。[inspiration_owner.GetHerHis|U]因无数个不眠之夜而眼圈发黑。\\n\\n“我无法理解这一大堆数字。我必须放弃这个项目，至少目前是这样。”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.9100.desc": {
+  "en": "\"[ROOT.Char.Custom2('RelationToMeAddress', inspiration_owner)|U]! My work is done.\"\\n\\n[inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)|U] goes at length about their discoveries, and how it might affect our realm. I try to get a word in edge-wise, but to no avail.\\n\\nWhen [inspiration_owner.GetSheHe] finally sits down, I  can see my own confusion reflected in the eyes of my courtiers, but I still give the only answer I can think of.",
+  "zh": "“[ROOT.Char.Custom2('RelationToMeAddress', inspiration_owner)|U]！我的工作完成了。”\\n\\n[inspiration_owner.Custom2('MyCharacterIntroduction', ROOT.Char)|U]详细讲述了他们的发现，以及这些发现将如何影响我们的领地。我想插句话，但没有用。\\n\\n[inspiration_owner.GetSheHe]终于坐下后，我可以从我的侍臣们的眼中看到我自己的困惑，但我仍然给出了我能想到的唯一答案。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_scholarship.9200.desc": {
+  "en": "\"[ROOT.Char.Custom2('RelationToMeAddress', inspiration_owner)|U]!\" cries out to me. I turn and find [inspiration_owner.GetHerHis] eyes weary with joy and arms full with scrawlings; [inspiration_owner.GetHerHis] work is done.\\n\\nI will only understand later the significance of [inspiration_owner.GetHerHis] discovery, and I will not live long enough to see them change all of history. But for now, it suffices for me to say:",
+  "zh": "“[ROOT.Char.Custom2('RelationToMeAddress', inspiration_owner)|U]！”我转过身来，发现[inspiration_owner.GetHerHis]疲惫的眼睛里充满喜悦，双臂满是墨痕；[inspiration_owner.GetHerHis]的工作完成了。\\n\\n我以后才会明白[inspiration_owner.GetHerHis]的发现的意义，我不会活到看到它们改变所有历史的时候。但现在，我只想说：",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_h_yearly.0001.desc.main": {
+  "en": "As I am relaxing in a quiet corner of my [ROOT.Char.Custom( 'FortifiedBuilding' )] in [ROOT.GetCharacter.GetCurrentLocation.GetTitle.GetNameNoTierNoTooltip], a glass of [ROOT.Char.Custom('RegionalAlcoholicDrink')] in hand, my [ROOT.Char.Custom2('RelationToMe', ulema_member)] [ulema_member.GetName] approaches with a stern expression.\\n\\n\\\"Your obsession with #italic al-khul#! is shameful!\\nHalf of the people in this court have lost their respect for you and the other half have lost their own sense of morality! In the streets malcontents are openly flouting the rules of our faith, a reflection of the sins of their masters in this very palace!\"\\n\\n[ulema_member.GetNameNoTooltip|U] is now fuming, [ulema_member.GetSheHe] is shouting and attracting attention. Some courtiers quietly put down their own glasses, eager to not attract the attention of the enraged cleric.",
+  "zh": "我在我位于[ROOT.GetCharacter.GetCurrentLocation.GetTitle.GetNameNoTierNoTooltip]的[ROOT.Char.Custom( 'FortifiedBuilding' )]里一处安静的角落放松着，手里正拿着一杯[ROOT.Char.Custom('RegionalAlcoholicDrink')]，我的[ROOT.Char.Custom2('RelationToMe', ulema_member)][ulema_member.GetName]带着一脸严厉的表情走了过来。\\n\\n“你对#italic 库赫勒#!的痴迷是可耻的！\\n宫里有一半人已经失去了对你的尊重，而另一半则失去了自己的道德感！不满者在大街上公然藐视我们信仰的规则，这反映出他们的主人就在这宫殿里所犯下的罪恶！”\\n\\n[ulema_member.GetNameNoTooltip|U]现在怒气正盛，[ulema_member.GetSheHe]大喊大叫着引起人的注意。一些廷臣悄悄放下了自己的酒杯，很不想吸引这位愤怒的神职人员注意。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_story_cycle_seljuks_invasion_events.0001.desc_vassal": {
+  "en": " as my subjects, offering their loyalty and expertise in battle in exchange for \"resting in my great shadow.\"\\n\\nTheir desperation is obvious. With nowhere else for them to go, refusing to grant their request will inevitably lead to conflict.",
+  "zh": "作为我的臣民，他们要在战斗中奉献他们的忠诚和技能以换取“安歇在我伟大的庇护之下”。\\n\\n他们的绝望是显而易见的。由于他们无处可去，拒绝他们的请求将不可避免地导致冲突。",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ },
+ "dlc/fp3/dlc_fp3_yearly_events_l_english.yml||fp3_story_cycle_zanj_rebellion_events.0006.desc.c": {
+  "en": "\"My [ROOT.Char.GetTitleAsName], please, does [ROOT.Char.GetFaith.HighGodName] not value the dignified treatment of workers, regardless of their origin?\"",
+  "zh": "“我的[ROOT.Char.GetTitleAsName]，无论工人是何种出身，难道[ROOT.Char.GetFaith.HighGodName]就不重视他们是否得到有尊严的待遇吗？”",
+  "src": "dlc\\fp3\\dlc_fp3_yearly_events_l_simp_chinese.yml"
+ }
+}

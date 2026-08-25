@@ -1,0 +1,317 @@
+{
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1000.desc": {
+  "en": "In a quiet corner of the [host.GetFaith.HouseOfWorship], I overhear [random_attendee.GetName] chatting with a group of mourners. [random_attendee.GetSheHe|U] somberly gestures me over.\\n\\n\"We all have fond memories of [deceased.GetName], I was just talking about the time [attendee_memory.GetDescription]. Tell me, have you any memories to share?\"",
+  "zh": "在[host.GetFaith.HouseOfWorship]一处安静的角落里，我无意中听到[random_attendee.GetName]和一群吊唁者聊天。[random_attendee.GetSheHe|U]忧郁地示意我过去。\\n\\n“我们都对[deceased.GetName]有着美好的回忆，我刚刚正说到[attendee_memory.GetDescription]。跟我讲讲，你有什么回忆可以分享吗？”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1021.desc": {
+  "en": "I gaze upon [deceased.GetName] in quiet contemplation, interrupted only be the occasional well-wisher offering their sympathies.\\n\\n\"[ROOT.Char.Custom('InsultNoun')|U]! [ROOT.Char.Custom('InsultNoun')|U]! [ROOT.Char.Custom('InsultNoun')|U]! You dare call yourself [ROOT.Char.GetTitleAsNameNoTooltip|U]?\" [claimant.Custom2('MyCharacterIntroduction', ROOT.Char)|U] hurls [claimant.GetHerselfHimself] towards me, furious finger waving inches from my face. \"[deceased.GetNameNoTooltip|U] had designs for #EMP me#! to rule in [deceased.GetHerHis] place! Villain!\"",
+  "zh": "我凝视着[deceased.GetName]，静静地沉思着，偶尔会被慰唁的祝福者打断。\\n\\n“[ROOT.Char.Custom2('InsultNoun', SCOPE.sC('claimant'))|U]！[ROOT.Char.Custom2('InsultNoun', SCOPE.sC('claimant'))|U]！[ROOT.Char.Custom2('InsultNoun', SCOPE.sC('claimant'))|U]！你竟敢自称为[ROOT.Char.GetTitleAsNameNoTooltip|U]？”[claimant.Custom2('MyCharacterIntroduction', ROOT.Char)|U]扑向我，[claimant.GetHerselfHimself]愤怒的手指就在离我几寸的地方挥舞着。“[deceased.GetNameNoTooltip|U]安排#EMP 我#!代替[deceased.GetHerHis]统治领地！恶棍！”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1021.a": {
+  "en": "\"Get out!\"",
+  "zh": "“滚出去！”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1021.b": {
+  "en": "\"I don't care.\"",
+  "zh": "“我不在乎。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1030.a": {
+  "en": "\"Come then, be by my side in mourning.\"",
+  "zh": "“来吧，到我身边来哀悼吧。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1030.b": {
+  "en": "\"Remove yourself from your unmoving master!\"",
+  "zh": "“走开，离你那一动不动的主人远点！”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1071.desc": {
+  "en": "I feel a quiet calm wash over me, gazing around the room of mourners. Some eyes are stained red, others would see this as like any other cause for a gathering. One soul, however, looks to me with uncertainty as [confused_child.GetSheHe] tugs at my side.\\n\\n[confused_child.Custom2('MyCharacterIntroduction', ROOT.Char)|U] does not weep openly, but does not seem unmoved like many other children present. \"[ROOT.Char.GetNameNoTooltip], what happened to [deceased.GetFirstName]? Why is everybody sad?\"",
+  "zh": "环顾房间里的哀悼者，我感到一阵平静涌上心头。有些人染红了双眼，还有些人将此视为聚会的由头。然而，有一个人，[confused_child.GetSheHe]拽了拽我，同时不确定地看向我。\\n\\n[confused_child.Custom2('MyCharacterIntroduction', ROOT.Char)|U]没有公开哭泣，但也不像在场的其他孩子那样无动于衷。“[ROOT.Char.GetNameNoTooltip]，[deceased.GetFirstName]怎么了？为什么每个人都很难过？”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1071.a": {
+  "en": "\"Do not worry yourself child.\"",
+  "zh": "“别担心，孩子。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1071.b": {
+  "en": "\"[deceased.GetSheHe|U] is in [ROOT.Char.GetFaith.PositiveAfterLife] now.\"",
+  "zh": "“[deceased.GetSheHe|U]现在到[ROOT.Char.GetFaith.PositiveAfterLife]了。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1071.b.reincarnation": {
+  "en": "\"[deceased.GetSheHe|U] continues on [deceased.GetHerHis] journey of reincarnation.\"",
+  "zh": "“[deceased.GetSheHe|U]继续[deceased.GetHerHis]的轮回之旅。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1071.b.taoism": {
+  "en": "\"[deceased.GetSheHe|U] is now returned to the universe.\"",
+  "zh": "“[deceased.GetSheHe|U]现在回到了万物之中。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1080.desc": {
+  "en": "Hunched beside me, bereft of the pretense of propriety, the inconsolable [other_mourner.GetFirstName] gazes out into the nothingness before [other_mourner.GetHerHim]. Not a tear falls from [other_mourner.GetHerHis] eyes, not a word passes [other_mourner.GetHerHis] mouth, until [other_mourner.GetSheHe] turns to me.\\n\\n\"[other_mourner.GetFaith.HighGodName|U] can be cruel indeed. Why does the wind still yet blow? Why does the sea continue its push to the shore? Why does my body ache for food and thirst for water? [other_mourner.Custom('apocalypse_name')|U] is upon us, my [other_mourner.Custom2('RelationToMeShort',deceased)] is dead.\"",
+  "zh": "在我身旁，悲痛欲绝的[other_mourner.GetFirstName]脱去了礼节的伪装，[other_mourner.GetHerHis]弓着身子，凝视着[other_mourner.GetHerHim]面前的虚无。[other_mourner.GetHerHis]没有流一滴泪，也没有说一句话，直到[other_mourner.GetSheHe]转向我。\\n\\n“[other_mourner.GetFaith.HighGodName|U]确实是残酷的。为什么风还在吹？为什么海水继续冲刷着海岸？为什么我的身体渴望食物，渴望水？[other_mourner.Custom('apocalypse_name')|U]来了，我[other_mourner.Custom2('RelationToMeShort',deceased)]死了。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1080.a": {
+  "en": "\"My feelings exactly.\"",
+  "zh": "“这正是我的感受。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1080.b": {
+  "en": "\"Now, remember. We must not allow grief to overwhelm us.\"",
+  "zh": "“现在，记住。我们不能让悲伤压倒我们。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1080.c": {
+  "en": "\"While there's life, there's always hope.\"",
+  "zh": "“只要有生命，就有希望。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1090.c": {
+  "en": "\"I won, in the end.\"",
+  "zh": "“终于，我赢了。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1100.desc": {
+  "en": "Before me a feasting table stocked high with all manner of food and drink, as if [deceased.GetName] were trying to offer a final act of magnanimity before parting.\\n\\n[other_mourner.GetName|U] has so far refused to lay a finger on this banquet however, swilling [other_mourner.GetHerHis] goblet around in idle solace. [other_mourner.GetHerHis|U] middle-distance stare falls wearily upon me, and with a quiet nod, [other_mourner.GetSheHe] raises [other_mourner.GetHerHis] drink high.\\n\\n\"To [deceased.GetNameNoTooltip], truly one of the greats.\"",
+  "zh": "我面前的宴会桌上摆满了各式各样的食物和饮料，仿佛[deceased.GetName]想在离别前表现出最后的大方。\\n\\n然而，到目前为止，[other_mourner.GetName|U]根本没动眼前的宴席，[other_mourner.GetHerHis|U]只是痛饮着[other_mourner.GetHerHis]杯中的酒。[other_mourner.GetSheHe]用疲惫的目光盯着我，轻轻地点了点头，把[other_mourner.GetHerHis]的酒高高举起。\\n\\n“敬[deceased.GetNameNoTooltip]，真正的伟人之一。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1100.a": {
+  "en": "\"Great indeed, and I will be greater still.\"",
+  "zh": "“确实伟大，而且我会更伟大。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1100.b": {
+  "en": "\"To [deceased.GetNameNoTooltip]!\"",
+  "zh": "“敬[deceased.GetNameNoTooltip]！”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1100.c": {
+  "en": "\"Tell us what [deceased.GetSheHe] really meant to you.\"",
+  "zh": "“告诉我们[deceased.GetSheHe]对你来说到底意味着什么。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1120.desc": {
+  "en": "I and the other mourners take a reprieve from our grief to enjoy a great bounty of food. [other_mourner.GetName|U], usually the lifeblood of any feast, now sits across from me misty-eyed with an untouched goblet at [other_mourner.GetHerHis] side.\\n\\n\"How can we make ourselves fat and merry in times like these? Are we to satisfy our hedonistic desires while [deceased.GetFirstName] has none? Join me! Empty your goblets in libation!\"\\n\\nThe guests seem to agree, there is a wisdom in [other_mourner.GetFirstNamePossessiveNoTooltip] oafish lamentation.",
+  "zh": "我和其他悼念者暂缓了悲伤，开始大吃大喝起来。[other_mourner.GetName|U]，通常会是宴会的焦点，但[other_mourner.GetHerHis]现在坐在我对面，眼睛含泪，身旁放着没动过的杯子。\\n\\n“在这种时候，我们怎么能这样高兴地吃席？我们怎么能在[deceased.GetFirstName]一无所有时享受？加入我吧！干了这一杯！”\\n\\n客人们似乎都同意，[other_mourner.GetFirstNamePossessiveNoTooltip]无礼的哀恸中有一种智慧。",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1120.aniconist": {
+  "en": "\"You idolatrous oaf!\"",
+  "zh": "“你个崇拜偶像的白痴！”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1140.desc": {
+  "en": "I take a reprieve from grieving amidst all the many souls come to offer their presence to [deceased.GetName]. Beyond the range of the doleful din, I hear some unearthly caterwauling echoing through the emptiness of the halls.\\n\\nAt its source, I find [soulmate.GetName] alone in a darkened room, [soulmate.GetHerHis] weeping quickly growing silent as [soulmate.GetSheHe] looks upon me with unfeeling eyes. In [soulmate.GetHerHis] hand is some dreadful unmarked bottle.\\n\\n\"It shall not be long now until our wedding day.\"",
+  "zh": "看到这么多人前来祭拜死去的[deceased.GetName]，我的悲伤得到了些许缓解。在这凄凉的喧闹声之外，我听到在空荡荡的大厅里回荡着一些不寻常的哀诉。\\n\\n寻到声音的源头，我找到了一个人待在黑暗房间里的[soulmate.GetName]，[soulmate.GetHerHis]很快停止了哭泣，用[soulmate.GetSheHe]冰冷的双眼凝视着我。一个可怕的没有标记的瓶子正攥在[soulmate.GetHerHis]手中。\\n\\n“离我们的婚礼不会太久了。”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/funeral_events_l_english.yml||funeral.1140.a": {
+  "en": "\"Is this really what [deceased.GetSheHe] would have wanted?\"",
+  "zh": "“这真的是[deceased.GetSheHe]想要的吗？”",
+  "src": "event_localization\\activities\\funeral_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1000.desc": {
+  "en": "As I continue my holy journey, I encounter a [sad_peasant.GetWomanMan] by the roadside, caked in filth and wet with [sad_peasant.GetHerHis] tears.\\n\\n\"Are you happy now? You've taken everything from me! How am I to go on in a world ruled by a creature as cruel as [sad_peasant.GetFaith.HighGodName|U]?\"\\n\\nClearly, [sad_peasant.GetSheHe] is desperate and having a crisis of faith.",
+  "zh": "我继续我神圣的旅程，在路边遇到一个[sad_peasant.GetWomanMan]，[sad_peasant.GetHerHis]浑身污秽，泪流满面。\\n\\n“你现在快乐吗？你夺走了我的一切！在一个像[sad_peasant.GetFaith.HighGodName|U]一样残忍的家伙统治的世界里，我该如何继续生活？”\\n\\n很明显，[sad_peasant.GetSheHe]很绝望，信仰也陷入了危机。",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1000.a": {
+  "en": "\"There is an answer in [ROOT.Char.GetFaith.HealthGodName|U].\"",
+  "zh": "“[ROOT.Char.GetFaith.HealthGodName|U]自有答案。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1000.a.alternate": {
+  "en": "\"May I offer an alternative perspective?\"",
+  "zh": "“我可以提供另一种观点吗？”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1000.b": {
+  "en": "\"We are on a holy journey. Join us.\"",
+  "zh": "“我们正在进行神圣的旅程。加入我们吧。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1001.a": {
+  "en": "\"I shall teach you.\"",
+  "zh": "“我来教你。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1010.desc": {
+  "en": "We continue our journey through [ROOT.Char.GetCurrentLocation.GetName], our feet growing sore and weary.\\n\\nWe spy a noble from the local court just up ahead and [convertable_courtier.GetSheHe] rides up to meet our group.\\n\\n\"You're clearly lost, friend. What brings a lowly [ROOT.Char.GetFaith.GetAdherentNameNoTooltip] to [ROOT.Char.GetCurrentLocation.GetNameNoTooltip]?\"",
+  "zh": "我们继续穿越[ROOT.Char.GetCurrentLocation.GetName]的旅程，我们的脚越来越酸痛和疲倦。\\n\\n我们发现前方来了一名当地宫廷的贵族，[convertable_courtier.GetSheHe]骑马迎接我们的队伍。\\n\\n“你显然迷路了，朋友。是什么让一个卑微的[ROOT.Char.GetFaith.GetAdherentNameNoTooltip]来到[ROOT.Char.GetCurrentLocation.GetNameNoTooltip]？”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1010.a": {
+  "en": "\"We are on a sacred journey. Join us.\"",
+  "zh": "“我们正在进行神圣的旅程。加入我们吧。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1010.b": {
+  "en": "\"It is no business of yours!\"",
+  "zh": "“这不关你的事！”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1020.a": {
+  "en": "\"Only [ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip] may take this journey.\"",
+  "zh": "“只有[ROOT.Char.GetFaith.GetAdherentNamePluralNoTooltip]才能踏上这段旅程。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.1020.b": {
+  "en": "\"Tell me how you worship [pilgrim_character.GetFaith.HighGodName|U].\"",
+  "zh": "“跟我讲讲你们是怎么崇拜[pilgrim_character.GetFaith.HighGodName|U]的。”",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/activities/pilgrimage_intent_events_l_english.yml||pilgrimage_intent.9000.desc": {
+  "en": "In the markets of [background_market_scope.GetName] a familiar [smitten_heathen.GetWomanMan] makes an appearance. Like a puppy, [smitten_heathen.GetSheHe] has followed us for days.\\n\\nWith pleading eyes, [smitten_heathen.GetSheHe] exclaims: \"My [ROOT.Char.GetLadyLord|U] — your [ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('entourage_to_marry_2'))], [entourage_to_marry_2.GetFirstName], will [entourage_to_marry_2.GetSheHe] ever love me? For [entourage_to_marry_2.GetSheHe] is [entourage_to_marry_2.GetFaith.GetAdherentName], and I am of the [smitten_heathen.GetFaith.GetAdjective] faith... but, is there a chance?\"\\n\\n[smitten_heathen.GetSheHe|U] seems infatuated, but [entourage_to_marry_2.GetFirstNameNoTooltip] looks less certain. Would [ROOT.Char.GetFaith.HighGodName] approve of this union?",
+  "zh": "[background_market_scope.GetName]的集市上，一位熟悉的[smitten_heathen.GetWomanMan]出现了。[smitten_heathen.GetSheHe]像只小狗一样跟着我们好几天了。\\n\\n[smitten_heathen.GetSheHe]用恳求的眼神大声喊道：“[ROOT.Char.GetLadyLord|U]——你的[ROOT.Char.Custom2('RelationToMeShort', SCOPE.sC('entourage_to_marry_2'))][entourage_to_marry_2.GetFirstName]，[entourage_to_marry_2.GetSheHe]会永远爱我吗？因为[entourage_to_marry_2.GetSheHe]是[entourage_to_marry_2.GetFaith.GetAdherentName]，而我信[smitten_heathen.GetFaith.GetAdjective]……但是，会有机会吗？”\\n\\n[smitten_heathen.GetSheHe|U]似乎十分着迷，但[entourage_to_marry_2.GetFirstNameNoTooltip]看起来有些犹疑。[ROOT.Char.GetFaith.HighGodName]会赞成这种结合吗？",
+  "src": "event_localization\\activities\\pilgrimage_intent_events_l_simp_chinese.yml"
+ },
+ "event_localization/court_events/court_events_isabella_l_english.yml||court.4750.desc": {
+  "en": "I notice my poet pacing up and down my throne room. [poet.GetSheHe|U] has been yelling at anyone who crosses the line [poet.GetSheHe] treads.\\n\\nAs I approach, I am met with literary fury: \"Cross not my path unless you are a descending muse! Oh-\" the poet's face lights up in elation. \"You may have the inspiration I crave. My [ROOT.GetCharacter.GetLadyLord], I am seeking a theme for my next work.\"\\n\\n\"Could you tell me who your favorite hero is?\"",
+  "zh": "最近，一位新宾客来到了我的宫廷，是一位在地方上享有盛誉的能言善辩的诗人。\\n\\n“[ROOT.GetCharacter.GetLadyLord]，过去的说书人都会投靠军阀，因此我[poet.GetFirstName]，希望能得到你的工作。请允许我证明我的价值！也许我可以将下一部作品献给你！”\\n\\n“我专攻大史诗，伟大的[ROOT.Char.GetTitleAsName]：你想让我唱哪位英雄？”",
+  "src": "event_localization\\court_events\\court_events_isabella_l_simp_chinese.yml"
+ },
+ "event_localization/court_events/court_events_isabella_l_english.yml||court.4701.pope_joan_desc": {
+  "en": "As I glance at the illustrations, I realize the illuminations of John use my features for his face, as if it were my own! Your Poet leans towards me. \"Your charms far exceed that of our Divine. As John's lover convinced him to dress as a woman and undertake study in Val Royaux, I grant you this text wishing the figure I am supposed to worship were you.\"",
+  "zh": "\\n\\n我匆匆扫了一眼插图，意识到彩饰中琼安的面容用了我的相貌特征，感觉就像我本人一样！\\n\\n[poet.GetTitledFirstNameNoTooltip|U]朝我斜过身来。“您的魅力远超我们的女教宗。说到约安纳的情人说服她穿上男装，在雅典从事研究时，我向你献上这段文字，希望这个我#EMP 应当#!崇拜的人物就是您。”",
+  "src": "event_localization\\court_events\\court_events_isabella_l_simp_chinese.yml"
+ },
+ "event_localization/court_events/court_events_oltner_l_english.yml||court.9100.desc": {
+  "en": "\"Ah, excellent! [food_lover_1.Custom('GetExpensiveMeal')|U], my favorite!\" [food_lover_1.GetFirstName] bellows merrily, gorging [food_lover_1.GetHerselfHimself] as the servant desperately steadies the serving tray.\\n\\n\"Oh, my beloved [food_lover_2.Custom('GetExpensiveDessert')], you truly are delectable!\" [food_lover_2.GetFirstName] says with a singing voice.\\n\\n\"Now, this is what life is all about! Servants, more [food_lover_1.Custom('GetExpensiveDrink')], now!\" [food_lover_3.GetFirstName] demands.\\n\\nIt would appear that my courtiers are enjoying themselves!",
+  "zh": "“噢，非常棒！[food_lover_1.Custom('GetExpensiveMeal')|U]，我的最爱！”[food_lover_1.GetFirstName]兴高采烈地呼喊道，不断地往[food_lover_1.GetHerselfHimself]自己嘴里塞食物。身旁的仆从马不停蹄地往餐盘里装新的餐点。\\n\\n“啊，我亲爱的[food_lover_2.Custom('GetExpensiveDessert')]，你怎么能这么美味！”[food_lover_2.GetFirstName]像歌唱一般地说道。\\n\\n“就现在，这就是生活的全部真谛！仆人，更多的[food_lover_1.Custom('GetExpensiveDrink')]，搞快一点！”[food_lover_3.GetFirstName]这么要求道。\\n\\n看来，我的廷臣们都非常的尽兴！",
+  "src": "event_localization\\court_events\\court_events_oltner_l_simp_chinese.yml"
+ },
+ "event_localization/court_events/hold_court_events_claudia_l_english.yml||hold_court.6230.desc": {
+  "en": "\"My [ROOT.Char.GetLadyLord], a moment of your attention, if I may...\" [6230_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U] speaks up. \"[6230_province.GetName] has been suffering from quite a #EMP cumbersome#! problem in the last weeks...\\n\\n\"You see, a #EMP completely out-of-control#! herd of wolves has been going on a rampage throughout the county, leaving behind a trail of devastation and, on occasion, death! Their fearsome howling echoes in our ears night and day — I can still hear it even now!\" [6230_vassal.GetSheHe] proceeds to make unbecoming #EMP howling noises#!. \"Please, my [ROOT.Char.GetLadyLord], send help!\"",
+  "zh": "“[ROOT.Char.Custom('FormOfAddressForLiege')|U]，打扰您一下……”[6230_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U]开口说道，“[6230_province.GetName]最近几周遭遇了相当#EMP 大#!的问题……”\\n\\n“一群#EMP 完全失控#!的大象到处横冲直撞，只留下毁灭的痕迹，有时候甚至会死人！它们可怕的响鼻声在我们耳朵里日夜回响——甚至现在我都能听到！”[6230_vassal.GetSheHe]接着发出了不得体的#EMP 响鼻声#!，“[ROOT.Char.Custom('FormOfAddressForLiege')]，求求您帮帮我们吧！”",
+  "src": "event_localization\\court_events\\hold_court_events_claudia_l_simp_chinese.yml"
+ },
+ "event_localization/laamp_events_l_english.yml||ep3_laamps.5005.desc": {
+  "en": "The campfire crackles, illuminating a figure entering our circle. [priest.GetSheHe|U] moves with vigor despite the lateness of the hour, hand wrapped around a walking stick. Those standing guard are already intercepting, but I wave them away.\\n\\n\"Do you have a place for a [priest.GetWomanMan] of [priest.GetFaith.HighGodName]?\" [priest.GetSheHe|U] smiles at me hopefully, dirty clothes rustling in the stiff breeze. A wandering [ROOT.Char.GetFaith.PriestNeuter]!\\n\\n",
+  "zh": "篝火噼啪作响，照亮了一个走进我们圈子的身影。虽然时间已经晚了，但[priest.GetSheHe|U]握着手杖，精力充沛地走动着。站岗的卫兵已经在出手拦截了，但我挥挥手让他们退下。\\n\\n“你这里容得下一位[priest.GetFaith.HighGodName]的追随者吗？”[priest.GetSheHe|U]满怀希望地对我微笑，脏衣服在强风中沙沙作响。一个流浪的[ROOT.Char.GetFaith.PriestNeuter]！\\n\\n",
+  "src": "event_localization\\laamp_events_l_simp_chinese.yml"
+ },
+ "event_localization/laamp_events_l_english.yml||ep3_laamps.5005.b": {
+  "en": "\"Sit, stay a night, and tell us your stories!\"",
+  "zh": "“坐下吧，待一晚上，跟我们讲讲你的故事！”",
+  "src": "event_localization\\laamp_events_l_simp_chinese.yml"
+ },
+ "event_localization/laamp_events_l_english.yml||ep3_laamps.5005.c": {
+  "en": "\"I must ask you to leave.\"",
+  "zh": "“我必须请你离开。”",
+  "src": "event_localization\\laamp_events_l_simp_chinese.yml"
+ },
+ "event_localization/laamp_events_l_english.yml||ep3_laamps.5005.d": {
+  "en": "\"Begone! We don't want your type here!\"",
+  "zh": "“滚开！我们不想要你这样的人！”",
+  "src": "event_localization\\laamp_events_l_simp_chinese.yml"
+ },
+ "event_localization/lifestyle/warfare/historical_commander_trait_events_l_english.yml||historical_commander_trait.0001.t": {
+  "en": "\"The Shield of Orzammar\"",
+  "zh": "“罗马之敌”",
+  "src": "event_localization\\lifestyle\\warfare\\historical_commander_trait_events_l_simp_chinese.yml"
+ },
+ "event_localization/lifestyle/warfare/historical_commander_trait_events_l_english.yml||historical_commander_trait.0001.desc": {
+  "en": "While studying the tactics of ancient generals I was astonished to learn about the exploits of Paragon Aeducan during the First Blight:\\n\\n#F Known as \"The Shield of Orzammar\", Aeducan's crowning achievement was the defense of the city, where his army of roughly 50,000 outmaneuvered and encircled the larger 86,000 darkspawn horde. Surrounded and unable to retreat, only 3,000 darkspawn survived the massacre.#!",
+  "zh": "在研究古代将领的战术时，我了解了汉尼拔·巴卡在第二次布匿战争中的勇猛壮举，我分外[ROOT.Char.Custom('surprised_reaction')]。\\n\\n#F 汉尼拔被誉为“罗马之敌”，他最杰出的战绩便是坎尼会战，这场会战中他以大约50000兵力包围了罗马86000人的军队。被围困的罗马军队难以撤离，仅有3000人在屠杀中幸免。#!",
+  "src": "event_localization\\lifestyle\\warfare\\historical_commander_trait_events_l_simp_chinese.yml"
+ },
+ "event_localization/lifestyle/warfare/warhorse_events_l_english.yml||warhorse.1001.desc": {
+  "en": "A renowned trainer has approached me after hearing rumors of my mighty [ROOT.Char.Custom('HorseStoryMareStallion')] [ROOT.Char.Custom('WarhorseStoryName')], and offers [ROOT.Char.Custom('RandomHerHis')] services.\\n\\n\"All I ask in return is a small compensation.\"",
+  "zh": "听闻了我的那匹强健的[ROOT.Char.Custom('HorseStoryMareStallion')][ROOT.Char.Custom('WarhorseStoryName')]，一位著名的驯马师前来觐见，并表示[ROOT.Char.Custom('RandomHerHis')]想要向我效劳。\\n\\n“我所要求的只是一点小小的报偿。”",
+  "src": "event_localization\\lifestyle\\warfare\\warhorse_events_l_simp_chinese.yml"
+ },
+ "event_localization/lifestyle/warfare/warhorse_events_l_english.yml||warhorse.1001.e.tt": {
+  "en": "#F \"[THIS.Char.Custom('WarhorseStoryName')] needs no other trainer than me!\"#!",
+  "zh": "#F “[THIS.Char.Custom('WarhorseStoryName')]除了我以外不需要任何驯马人！”#!",
+  "src": "event_localization\\lifestyle\\warfare\\warhorse_events_l_simp_chinese.yml"
+ },
+ "event_localization/lifestyle/warfare/warhorse_events_l_english.yml||warhorse.1301.desc": {
+  "en": "[horse_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U] looks [ROOT.Char.Custom('WarhorseStoryName')] up and down, nodding approvingly.\\n\\n\"It is a mighty fine [ROOT.Char.Custom('HorseStoryMareStallion')] you have here, my [ROOT.Char.GetTitleTierName]! If you would allow me to take [ROOT.Char.Custom('HorseStoryHerHim')] for a ride I would be very grateful.\"",
+  "zh": "[horse_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U]上下打量着[ROOT.Char.Custom('WarhorseStoryName')]，并赞许地点点头。\\n\\n“这真是一匹好[ROOT.Char.Custom('HorseStoryMareStallion')]，尊敬的[ROOT.Char.GetTitleTierName]！如果您能允许我骑[ROOT.Char.Custom('HorseStoryHerHim')]溜一圈，那真是我的荣幸。”",
+  "src": "event_localization\\lifestyle\\warfare\\warhorse_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.1502.c": {
+  "en": "\"Why must you all be incompetent #EMP idiots#!!?\"",
+  "zh": "“为什么你们都得是没用的#EMP 蠢蛋#!？！”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.1601.confider.gain": {
+  "en": "\"[friend.GetFirstNameNoTooltip], my friend, help me sort my thoughts out!\"",
+  "zh": "“[friend.GetFirstNameNoTooltip]，我的朋友，帮我从我的思绪中解脱吧！”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.1601.confider.effect": {
+  "en": "\"[friend.GetFirstNameNoTooltip], please listen to me like you always do!\"",
+  "zh": "“[friend.GetFirstNameNoTooltip]，请一如往常地倾听我吧！”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc.insult_adventurer": {
+  "en": "\"You might be my [ROOT.Char.Custom('GetCourtier')], [character_to_yell_at.GetFirstName], but you are also [character_to_yell_at.Custom('InsultAdjectiveArticle')] [character_to_yell_at.Custom('InsultNoun')]!\"\\n\\n",
+  "zh": "“你或许是我的[ROOT.Char.Custom('GetCourtier')]，[character_to_yell_at.GetFirstName]，但你也是[character_to_yell_at.Custom2('InsultAdjectiveArticle', ROOT.Char)][character_to_yell_at.Custom2('InsultNoun', ROOT.Char)]！”\\n\\n",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc.insult": {
+  "en": "\"You might be a [character_to_yell_at.GetTitleAsName], [character_to_yell_at.GetFirstName], but you are also [character_to_yell_at.Custom('InsultAdjectiveArticle')] [character_to_yell_at.Custom('InsultNoun')]!\"\\n\\n",
+  "zh": "“你或许是个[character_to_yell_at.GetTitleAsName]，[character_to_yell_at.GetFirstName]，但你也是[character_to_yell_at.Custom2('InsultAdjectiveArticle', ROOT.Char)][character_to_yell_at.Custom2('InsultNoun', ROOT.Char)]！”\\n\\n",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc_liege": {
+  "en": "\"What has gotten into you, [ROOT.Char.GetTitledFirstNameNoTooltip]?! This behavior is unacceptable.",
+  "zh": "“[ROOT.Char.GetTitledFirstNameNoTooltip]，你脑子里进了什么鬼？！这种行为是不可接受的。",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc_vassal": {
+  "en": "\"My liege, what is the meaning of this behavior?!",
+  "zh": "“大人，这种行为有什么意义？！",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc.calm": {
+  "en": " And you're usually so calm...\"",
+  "zh": " 而且你往常都很冷静……”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2201.desc.ending": {
+  "en": "\"",
+  "zh": "”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.2202.a": {
+  "en": "I will give as good as I get. \"[stress_character.Custom('InsultNoun')|U]!\"",
+  "zh": "我会如数奉还，[stress_character.Custom2('InsultNoun', ROOT.Char)]！",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.3201.desc": {
+  "en": "It's all too much, why am I even trying?\\n\\nWe are in the middle of a dinner when it all just... falls apart. I have to go through the [ROOT.Char.Custom('GetCourt')|l] finances, I have to settle a dozen petty disputes, I have to–\\n\\n\"Are you alright, my [ROOT.Char.GetTitleAsNameNoTooltip]?\" My [ROOT.Char.Custom2('RelationToMe', SCOPE.sC('vassal'))], [vassal.GetTitledFirstName], cautiously voices [vassal.GetHerHis] concern.",
+  "zh": "实在太多了，我还努力干什么？\\n\\n在晚餐时，一切突然……崩塌。我不得不处理[ROOT.Char.Custom('GetCourt')|l]的财务，我不得不处理一打本地的争端，我不得不——\\n\\n“[ROOT.Char.GetTitleAsNameNoTooltip]，你还好吗？”我的[ROOT.Char.Custom2('RelationToMe', SCOPE.sC('vassal'))][vassal.GetTitledFirstName]小心翼翼地小声表示[vassal.GetHerHis]的担忧。",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.3201.help": {
+  "en": "\"[vassal.GetFirstNameNoTooltip]... Please help me.\"",
+  "zh": "“[vassal.GetFirstNameNoTooltip]……帮帮我。”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.3201.wrathful.gain": {
+  "en": "\"No you [vassal.Custom('InsultAdjective')] [vassal.Custom('InsultNoun')], I am #EMP not#! alright!\"",
+  "zh": "“不，你这个[vassal.Custom2('InsultAdjective', ROOT.Char)][vassal.Custom2('InsultNoun', ROOT.Char)]，我#EMP 一点儿也不#!好！”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/stress_events/stress_threshold_events_l_english.yml||stress_threshold.3201.wrathful.effect": {
+  "en": "\"I'll show you who is #EMP alright#!, you [vassal.Custom('InsultAdjective')] [vassal.Custom('InsultNoun')]!\"",
+  "zh": "“你这个[vassal.Custom2('InsultAdjective', ROOT.Char)][vassal.Custom2('InsultNoun', ROOT.Char)]，我会让你瞧瞧谁才是#EMP 还好#!！”",
+  "src": "event_localization\\stress_events\\stress_threshold_events_l_simp_chinese.yml"
+ },
+ "event_localization/yearly_events/yearly_events_5_l_english.yml||yearly.9020.desc": {
+  "en": "[marshal.Custom2('MyCharacterIntroduction', ROOT.Char)|U] approaches me with a smile on [marshal.GetHerHis] face. [marshal.GetSheHe|U] explains that I have received a truly impressive gift from an overseer in the [county.GetNameNoTooltip], and beckons me to come with [marshal.GetHerHim].\\n\\nAnd impressive it is! As I walk outside, I am greeted by a splendid young #emphasis mabari warhound#!. \"The pup has yet to imprint on a master,\" my [marshal.GetCouncilTitle] tells me. \"With some training, we can find an ideal partner for her.\"",
+  "zh": "[marshal.Custom2('MyCharacterIntroduction', ROOT.Char)|U]向我走来，[marshal.GetHerHis]脸上还挂着一丝笑意。[marshal.GetSheHe|U]解释说，[county.GetNameNoTooltip]的一位监督送我一份真正让人印象深刻的礼物，请我和[marshal.GetHerHim]一起去看看。\\n\\n确实让人印象深刻！我走出去，看到一只#emphasis 巨大的#!象。比我以前见过的任何一只都大。这只野兽一定能给敌人带来毁灭。",
+  "src": "event_localization\\yearly_events\\yearly_events_5_l_simp_chinese.yml"
+ }
+}

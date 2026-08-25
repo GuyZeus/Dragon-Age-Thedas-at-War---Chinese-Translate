@@ -1,0 +1,47 @@
+{
+ "artifacts/artifacts_l_english.yml||feature_blade_decoration_etched_motto": {
+  "en": "the blade is etched to display the words \"[Artifact.GetOwner.GetHouse.GetMotto]\"",
+  "zh": "剑身经过蚀刻，显示出文字“[Artifact.GetOwner.GetHouse.GetMotto]”",
+  "src": "artifacts\\artifacts_l_simp_chinese.yml"
+ },
+ "artifacts/artifacts_l_english.yml||feature_blade_decoration_etched_owner": {
+  "en": "on the blade, there's an inscription that reads \"Owned by [Artifact.GetOwner.GetTitledFirstName] of [Artifact.GetOwner.GetPrimaryTitle.GetNameNoTierNoTooltip]\"",
+  "zh": "在剑身上，有铭文写着“属于[Artifact.GetOwner.GetPrimaryTitle.GetNameNoTierNoTooltip][Artifact.GetOwner.GetTitledFirstName]”",
+  "src": "artifacts\\artifacts_l_simp_chinese.yml"
+ },
+ "artifacts/artifacts_l_english.yml||easteregg_artifact_jason_sword_description": {
+  "en": "Along the blade's fuller, someone has messily scraped the words \"I am that is.\"",
+  "zh": "沿着刃部的血槽，有人胡乱刻上了一段话：“我是这个。”",
+  "src": "artifacts\\artifacts_l_simp_chinese.yml"
+ },
+ "culture/DATAW_cultural_innovations_l_english.yml||innovation_catapult": {
+  "en": "Battering Rams",
+  "zh": "野驴炮",
+  "src": "culture\\cultural_innovations_l_simp_chinese.yml"
+ },
+ "culture/DATAW_cultural_innovations_l_english.yml||innovation_catapult_desc": {
+  "en": "When someone cannot afford the services of a mage in war, battering rams are used to tear down enemy gates, repeatedly ramming a great pillar until the door breaks.",
+  "zh": "虽然装载发射缓慢，但扭力驱动的投石机让我们得以攻破敌人的堡垒，同时躲在他们的弓箭手射程之外。",
+  "src": "culture\\cultural_innovations_l_simp_chinese.yml"
+ },
+ "culture/traditions/DATAW_cultural_traditions_l_english.yml||tradition_ep3_indomitable_azatani_desc": {
+  "en": "For this culture's fiercely proud nobles, riding down thunderously from their high strongholds, \"The wound of a dagger heals, but that of a tongue — never!\"",
+  "zh": "这个文化中极其骄傲的贵族骑马如雷鸣般从高处的据点上疾驰而下，对他们来说，“匕首造成的伤口可以愈合，舌头造成的伤口却永远不会！”",
+  "src": "culture\\traditions\\cultural_traditions_l_simp_chinese.yml"
+ },
+ "decisions_l_english.yml||islamic_vassals_will_convert": {
+  "en": "As I am Elvhen, my [tribal|E] vassals will change to [clan|E] government",
+  "zh": "因为我是伊斯兰教徒，我的[tribal|E]封臣会转变为[clan|E]",
+  "src": "decisions_l_simp_chinese.yml"
+ },
+ "regiment_l_english.yml||onager": {
+  "en": "Battering Rams",
+  "zh": "野驴炮",
+  "src": "regiment_l_simp_chinese.yml"
+ },
+ "regiment_l_english.yml||onager_flavor": {
+  "en": "#F These battering rams serve lords of all kinds, manned by many soldiers to charge directly at the door of great fortresses and buildings of all kinds. Relatively cheap, yet nowhere near the value of a mage.#!",
+  "zh": "#F 这些扭力驱动的小型投石机可以通过远距离投射石头炮弹，摧毁敌方的城防工事。#!",
+  "src": "regiment_l_simp_chinese.yml"
+ }
+}

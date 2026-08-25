@@ -4,6 +4,7 @@
  epidemic_events.1020.a:0 "值得一试。"
  epidemic_events.1020.b:0 "真是浪费金子。"
  epidemic_events.1030.t:0 "水蛭！"
+ epidemic_events.1030.desc: "[leeched_courtier.Custom2('MyCharacterIntroduction', ROOT.Char)|U]两眼通红闯了进来，手里攥着一袋水蛭。\n\n“水蛭是阻止[epidemic_scope.GetName]的唯一方法！”[leeched_courtier.GetSheHe]叫道。\n\n按照传统，水蛭疗法只能在专家指导下进行——但现在是危急时刻。我们真的等得起吗？"Leeches! Leeches are the only way to keep [epidemic_scope.GetName] at bay!"\n\nIt contradicts the received wisdom to only use leeches under the guidance of a trained physic — but in these desperate times, can we really afford to wait?"
  epidemic_events.1030.a:0 "给众人分发水蛭！"
  epidemic_events.1030.a.success:0 "水蛭确见成效"
  epidemic_events.1030.a.failure:0 "水蛭反成其害"
@@ -37,5 +38,6 @@
  epidemic_events.5900.t:0 "黑死病"
  epidemic_events.5900.t:0 "枯潮之疾"
  epidemic_events.5900.desc:0 "瘟疫蹑行于大地。\n\n可怖的、冒泡的腹股沟腺肿在受害者身上滋生，他们可怜的呼救渐被掐灭，如残烛般在充满脓液的喉间溺毙。\n\n从最卑微的顽童到最受颂扬的皇帝，皆畏惧这无情瘟疫无差别的镰刀。幸存者只能无助地看着周遭众生覆灭。\n\n虔诚者向神明祈求救主，权贵仗其财富，然无人能真正安枕。可怖的触须蔓延全境，扼之至其不复呼吸。\n\n黑死病已临吾等。[ROOT.Char.GetFaith.HighGodName]救救我们所有人。"
+ epidemic_events.5900.christian: "“我们的天父，愿祢的名受显扬……”"Our Father, who art in heaven, hallowed be thy name...""
  epidemic_events.5900.fallback:0 "愿吾等于这严酷时世中坚韧不屈。"
 

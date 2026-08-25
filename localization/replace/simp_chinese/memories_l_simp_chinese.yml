@@ -15,3 +15,7 @@
  survived_sack_of_great_city_desc:0 "我在[ROOT.Var('province').GetProvince.GetName]的洗劫中幸存"
  survived_sack_of_great_city_desc_second_perspective:0 "你在[ROOT.Var('province').GetProvince.GetName]的洗劫中幸存"
  survived_sack_of_great_city_desc_third_perspective:0 "[owner.GetTitledFirstName]在[ROOT.Var('province').GetProvince.GetName]的洗劫中幸存"
+ dataw_joined_circle_of_magi: "[circle|E]法师之环"
+ dataw_joined_circle_of_magi_desc: "我加入了[circle|E]法师之环"
+ dataw_joined_circle_of_magi_desc_second_perspective: "你加入了[circle|E]法师之环"
+ dataw_joined_circle_of_magi_desc_third_perspective: "[owner.GetTitledFirstName]加入了[circle|E]法师之环"

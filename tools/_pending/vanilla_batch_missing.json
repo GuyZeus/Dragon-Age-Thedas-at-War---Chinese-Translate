@@ -1,0 +1,13 @@
+{
+ "dlc/ce1/legends_l_english.yml||legend_trefir_desc": "Andraste did give unto Trefir, a lowly slave, the Blade of Hessarian. To him she said: \"Take this sword and with it bring my judgment to the world.\" He took the sword, and became an instrument of her justice ever after.",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamation": "Fereldan Reclamation",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclaiming": "Fereldan Reclaiming",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamations": "Fereldan Reclamations",
+ "dlc/fp2/dlc_fp2_game_concepts_l_english.yml||game_concept_fereldan_reclamation_desc": "This is a special type of [war|E] available to [struggle_involved|E] [rulers|E] of the [fereldan_struggle|E].\\n\\nThe attacker aims to conquer a [duchy|E] which contains any [struggle_involved|E] [counties|E] held by an [struggle_interloper|E] or [struggle_uninvolved|E] [ruler|E], or [vassalize|E] them if they hold no land outside that Duchy.",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||outsider_test_60": "You [hold|E] at least 60% of [GetGeographicalRegion('custom_fereldan_struggle').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||struggle_secure_fereldan_foothold_empire_held_effect_tt": "You will create the [GetTitleByKey('e_ferelden').GetName], free to give to a loyal vasssal",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||struggle_secure_fereldan_foothold_ends_the_struggle_tt": "You will end the [GetGeographicalRegion('custom_fereldan_struggle').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||orlais_hegemony_poggers": "You will reform the [GetTitleByKey('h_orlais').GetName]",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||subdue_the_dog_lords_decision_confirm": "Andraste's homeland is in good hands now",
+ "dlc/fp2/dlc_fp2_struggle_ending_decisions_l_english.yml||subdue_the_dog_lords_decision_tooltip": "Bring the dog lords to heel!"
+}

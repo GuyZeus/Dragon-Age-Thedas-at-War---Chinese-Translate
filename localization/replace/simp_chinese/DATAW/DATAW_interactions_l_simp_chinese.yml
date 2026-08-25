@@ -1,0 +1,7 @@
+﻿l_simp_chinese:
+ I_AM_A_GREY_WARDEN: "我是一名[grey_warden|E]: $VALUE|=+0$"
+ THEY_ARE_A_GREY_WARDEN: "[secondary_recipient.GetShortUINameNoTooltip]是一名[grey_warden|E]: $VALUE|=+0$"
+ I_AM_A_ELF: "我是一名[elvhen|E]: $VALUE|=+0$"
+ THEY_ARE_A_ELF: "[secondary_recipient.GetShortUINameNoTooltip]是一名[elvhen|E]: $VALUE|=+0$"
+ I_AM_A_HUMAN: "我是一名[human|E]: $VALUE|=+0$"
+ THEY_ARE_A_HUMAN: "[secondary_recipient.GetShortUINameNoTooltip]是一名[human|E]: $VALUE|=+0$"

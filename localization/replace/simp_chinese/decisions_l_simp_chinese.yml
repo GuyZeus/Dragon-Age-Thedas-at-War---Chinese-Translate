@@ -6,3 +6,4 @@
  embrace_english_culture_vassals_custom:1 "法理费罗登内的每个$clayne$或$wake$[vassal|E]"
  embrace_english_culture_counties_custom:1 "法理费罗登内的每个$clayne$[county|e]"
  decision_embrace_english_culture_get_innovations:1 "费罗登的[culture|E]获得克莱恩与韦克所有的[innovations|E]"
+ islamic_vassals_will_convert:1 "因为我是伊斯兰教徒，我的[tribal|E]封臣会转变为[clan|E]"

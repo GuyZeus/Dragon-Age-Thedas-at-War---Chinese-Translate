@@ -1,5 +1,6 @@
 ﻿l_simp_chinese:
  hold_court.6230.t:0 "一个#EMP巨大#!的麻烦"
+ hold_court.6230.desc:0 "“[ROOT.Char.Custom('FormOfAddressForLiege')|U]，打扰您一下……”[6230_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U]开口说道，“[6230_province.GetName]最近几周遭遇了相当#EMP 大#!的问题……”\n\n“一群#EMP 完全失控#!的大象到处横冲直撞，只留下毁灭的痕迹，有时候甚至会死人！它们可怕的响鼻声在我们耳朵里日夜回响——甚至现在我都能听到！”[6230_vassal.GetSheHe]接着发出了不得体的#EMP 响鼻声#!，“[ROOT.Char.Custom('FormOfAddressForLiege')]，求求您帮帮我们吧！”"My [ROOT.Char.GetLadyLord], a moment of your attention, if I may..." [6230_vassal.Custom2('MyCharacterIntroduction', ROOT.Char)|U] speaks up. "[6230_province.GetName] has been suffering from quite a #EMP cumbersome#! problem in the last weeks...\n\n"You see, a #EMP completely out-of-control#! herd of wolves has been going on a rampage throughout the county, leaving behind a trail of devastation and, on occasion, death! Their fearsome howling echoes in our ears night and day — I can still hear it even now!" [6230_vassal.GetSheHe] proceeds to make unbecoming #EMP howling noises#!. "Please, my [ROOT.Char.GetLadyLord], send help!""
  hold_court.6230.a:0 "取些金子重建吧。"
  hold_court.6230.b:0 "我会派人去制住那些野兽。"
  hold_court.6230.b.success:0 "你的猎手捕获了野狼"

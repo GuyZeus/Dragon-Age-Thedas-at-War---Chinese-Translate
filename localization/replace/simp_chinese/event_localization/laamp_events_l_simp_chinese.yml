@@ -1,9 +1,13 @@
 ﻿l_simp_chinese:
  ep3_laamps.5005.t:0 "一位虔诚的访客"
+ ep3_laamps.5005.desc: "篝火噼啪作响，照亮了一个走进我们圈子的身影。虽然时间已经晚了，但[priest.GetSheHe|U]握着手杖，精力充沛地走动着。站岗的卫兵已经在出手拦截了，但我挥挥手让他们退下。\n\n“你这里容得下一位[priest.GetFaith.HighGodName]的追随者吗？”[priest.GetSheHe|U]满怀希望地对我微笑，脏衣服在强风中沙沙作响。一个流浪的[ROOT.Char.GetFaith.PriestNeuter]！\n\n"Do you have a place for a [priest.GetWomanMan] of [priest.GetFaith.HighGodName]?" [priest.GetSheHe|U] smiles at me hopefully, dirty clothes rustling in the stiff breeze. A wandering [ROOT.Char.GetFaith.PriestNeuter]!\n\n"
  ep3_laamps.5005.samefaith:0 "此类人物在[ROOT.Char.GetFaith.GetAdjective]圈中广为人知。云游的布道者将[priest.GetFaith.HighGodName]的教诲传遍世界的每个角落。"
  ep3_laamps.5005.difffaith:0 "或许是[ROOT.Char.GetFaith.PriestNeuter]，却绝非[ROOT.Char.GetFaith.GetAdjective]信仰的[ROOT.Char.GetFaith.PriestNeuter]，这点我看得出来。几名同道信徒也幡然醒悟，不自在地挪着脚步。"
  ep3_laamps.5005.a:0 "我们正需要一位如此见多识广的[priest.GetWomanMan]……"
  ep3_laamps.5005.a.success:0 "[priest.GetSheHe|U]答应稍作停留"
  ep3_laamps.5005.a.failure:0 "[priest.GetSheHe|U]的谋划远不止营地于此"
+ ep3_laamps.5005.b: "“坐下吧，待一晚上，跟我们讲讲你的故事！”"Sit, stay a night, and tell us your stories!""
+ ep3_laamps.5005.c: "“我必须请你离开。”"I must ask you to leave.""
  ep3_laamps.5005.c.tt:0 "实在是没有足够的地方：我绝不会要我的随从为陌生者让出床榻！"
+ ep3_laamps.5005.d: "“滚开！我们不想要你这样的人！”"Begone! We don't want your type here!""
  every_non_faith_follower:0 "每一个非[priest.GetFaith.GetAdjective]的[follower|E]"
