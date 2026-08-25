@@ -1,2 +1,6 @@
 ﻿l_simp_chinese:
- clan_government_vassals_external_war_tooltip:0 "身为[GetGovernment('clan_government').GetName]的[vassals|E]不得宣告对外[wars|E]，除非其[vassal_contract|E]中握有[GetSubjectContractType( 'ghazi_special_rights' ).GetObligationName('ghazi_special_rights_granted')]，或其[liege|E]上载有[strong_hook|E]"
+ clan_government_vassals_external_war_tooltip: "身为[GetGovernment('clan_government').GetName]的[vassals|E]不得宣告对外[wars|E]，除非其[vassal_contract|E]中握有[GetSubjectContractType( 'ghazi_special_rights' ).GetObligationName('ghazi_special_rights_granted')]，或其[liege|E]上载有[strong_hook|E]"
+ MAGIC_ACTIONS: "魔法行动"
+ interaction_category_magic: "魔法互动"
+ interaction_debug_dataw: "@dataw_icon! #D 调试: #BER DATAW#!#!"
+

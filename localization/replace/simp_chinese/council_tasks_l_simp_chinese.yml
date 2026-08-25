@@ -1,4 +1,5 @@
-﻿l_english:
+﻿l_simp_chinese:
+l_english:
  ACTIVE_COUNCIL_TASK_TT:2 "我的[ActiveCouncilTask.GetPositionType.GetNameForPlayer][ActiveCouncilTask.GetCouncillor.GetFirstName|V]被指派去[ActiveCouncilTask.GetTaskType.GetName|V]"
  ACTIVE_COUNCIL_TASK_FROZEN_TT:1 "#T [ActiveCouncilTask.GetTaskType.GetName|V]#!\n@warning_icon! #X 指派一名角色担任此内阁职位以继续任务进度#!"
  POTENTIAL_COUNCIL_TASK_TT:2 "[ActiveCouncilTask.GetCouncillor.GetUIName]会被指派去[ActiveCouncilTask.GetTaskType.GetName|V]"
@@ -733,3 +734,4 @@
  # TGP
 
  STEWARD_PROMOTE_CULTURE_DEFIANT_AMBUSHERS:  "[county.GetProvince.GetCounty.GetCulture.GetName][culture_traditions|E]"
+
