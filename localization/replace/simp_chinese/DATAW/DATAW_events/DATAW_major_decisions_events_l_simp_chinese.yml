@@ -29,8 +29,8 @@
  DATAW_major_decision.00051.tit:0 "民心所向"
  DATAW_major_decision.00051.opt.a:0 "我们将遵从吾民所愿之道。"
  DATAW_major_decision.00051.opt.b:0 "你说得对，我们须引领吾民走出孤立。"
- DATAW_fortifying_for_the_coming_storm:0 "加固[GetGeographicalRegion('f_region_brecilian_forest').GetName]"
- DATAW_opening_the_forest:0 "开放[GetGeographicalRegion('f_region_brecilian_forest').GetName]"
+ DATAW_fortifying_for_the_coming_storm:0 "加固[GetGeographicalRegion('world_ferelden_brecilian_forest').GetName]"
+ DATAW_opening_the_forest:0 "开放[GetGeographicalRegion('world_ferelden_brecilian_forest').GetName]"
  DATAW_major_decision.00052.tit:0 "森林之造物主"
  DATAW_major_decision.00052.desc:0 "当我在都城散步，见吾民往来交易各色货物，统一于一旗、一密格滕之下。时而可见异客初受猜疑，旋即被礼遇，许其相对安稳地交易言谈。布瑞西连人不再视外人为入侵者，尚需时日，尤其因他们对「造物主」的热忱，但毕竟是个开端。\n\n我行得更远，见一广场上一群人聚拢于一名女子，诵念信仰之词。她继续其宣讲与祈祷，令其众欣喜，亦令远处旁观者厌弃，我渐明其所言，而所闻令我错愕。她所祈非如我们所受教数世纪的精魂，却亦非他们那「造物主」。\n\n倒不如说，她将二者合而为一地祈拜。\n\n她察觉我，急下讲坛来见我，其众相随。欣喜逾于我之所想，她解释道：\n「万安，我的密格滕！我是[brucilian_chantry_priestess.GetNameNoTooltip]修女，你最炽诚的仰慕者之一！当你宣告布瑞西连森林向外人开放，我欣喜不已！我去探索，多学那怪异宗教，竟有所发现。我们对精魂的崇拜与他们對造物主的崇拜，本可相容！精魂非自为的创造者，乃是造物主所遣、以创世界之使者！森林之女士、思绪之织者，皆造物主之使者！」\n\n见我全然惊愕，她又道：\n「我知并非所有布瑞西连人都如听我者般接纳此新念。我唯求一事，噢启迪我此番志业的密格滕。你可愿与吾辈同祷？」"
  DATAW_major_decision.00052.opt.a:0 "修女，我愿与你们同守此信仰！"
@@ -64,3 +64,4 @@
  nick_spirit_king:0 "精魂之[CHARACTER.Custom('GetQueenKing')|l|U]"
  nick_spirits_wrath:0 "精魂之怒"
  nick_spirits_will:0 "精魂之意志"
+

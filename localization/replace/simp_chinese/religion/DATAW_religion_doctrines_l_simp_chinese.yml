@@ -20,7 +20,7 @@
  doctrine_funeral_tree_sepulture_active_desc:0 "森林中满是危险的精魂，威胁着要折磨我们已然逝去的先祖。为护佑先人的魂与身，我们将他们的遗骸封入森林本体，借树木旺盛的生命掩去其形，使精魂无从窥见。如此，先祖便能在遗骸永不受扰的安宁中，归入森林之女麾下精魂之列。"
  doctrine_parameter_tree_sepulture_active:0 "[rulers|E]可让先祖安息于树中，获得[piety|E]并使[vassals|E]欣慰"
  doctrine_view_on_magic_name:0 "魔法观"
- doctrine_circle_system_name:0 "法师环制"
+ doctrine_circle_system_name:0 "法师之环制"
  doctrine_circle_system_desc:0 "[Concept('mage','Mages')|E]须被送往[circle|E]，以受训抵御[demonic_possession|E]，并习[dataw_magic|E]之用。若拒不从命，该法师便成[GetTrait('apostate').GetName(GetNullCharacter)]。若最坏之事发生，[templar|E]将确保[abomination|E]被除。"
  doctrine_mage_rule_name:0 "法师统治"
  doctrine_mage_rule_desc:0 "[dataw_magic|E]乃天赋，是如掌土之君般少数人才享有的特权。故而法师与[rulers|E]本为一体，实属自然。"
@@ -37,3 +37,4 @@
  doctrine_parameter_circle_system_active:0 "[circle|E] 政体现行。"
  doctrine_parameter_persecution_active:0 "法师将遭迫害，并会伺机逃离。"
  doctrine_parameter_tranquil_solution_active:0 "法师将被迫与[fade|E]断绝往来。"
+

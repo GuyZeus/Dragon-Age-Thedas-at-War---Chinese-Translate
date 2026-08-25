@@ -18,10 +18,10 @@ os.makedirs(DOCS, exist_ok=True)
 # ---------------- 特例表: 龙腾本体官方/通行译名 + 通用中世纪名标准译名 ----------------
 OVERRIDES = {
     # ===== Dragon Age 本体专有(官方/通行, 以游民星空/百科为准, 统一用字) =====
-    "Cousland": "哥斯兰", "Ferelden": "弗瑞登", "Theirin": "瑟林", "Orlais": "奥莱",
+    "Cousland": "哥斯兰", "Ferelden": "费罗登", "Theirin": "瑟林", "Orlais": "奥莱",
     "Highever": "海沃", "Cailan": "凯兰", "Loghain": "洛根", "Alistair": "亚力斯塔尔",
     "Wynne": "温妮", "Mahariel": "玛哈瑞尔", "Tabris": "塔布里斯", "Surana": "苏拉娜",
-    "Cadash": "卡达许", "Tevinter": "提文特", "Denerim": "丹纳利姆", "Orzammar": "奥兹玛",
+    "Cadash": "卡达许", "Tevinter": "特文特", "Denerim": "德内里姆", "Orzammar": "奥兹玛",
     "Qunari": "夸纳瑞", "Amell": "阿梅尔", "MacTir": "麦克提尔", "Mactir": "麦克提尔",
     "Trevelyan": "崔凡尼", "Arainai": "阿瑞奈", "Pavus": "帕弗斯", "Thedas": "塞达斯",
     "Andraste": "安德拉丝特", "Chasind": "查辛德", "Alamarri": "阿拉玛瑞", "Nevarra": "尼瓦拉",
@@ -41,7 +41,7 @@ OVERRIDES = {
     "Valta": "瓦尔塔", "Shaperate": "塑造者", "Valamyr": "瓦拉米尔", "Honnleath": "霍恩利斯",
     "Viddasala": "维达萨拉", "Corypheus": "科里菲斯", "Tamas": "塔玛斯", "Gereon": "格隆",
     "Tyrdda": "提尔达", "Urthemiel": "乌尔塞米尔", "Rivaini": "里瓦伊", "Antivan": "安提瓦",
-    "Nevarran": "尼瓦兰", "Orlesian": "奥莱", "Fereldan": "弗里尔登", "Tevene": "提文",
+    "Nevarran": "尼瓦兰", "Orlesian": "奥莱", "Fereldan": "费罗登", "Tevene": "特文特",
     "Avvar": "阿瓦尔", "Chantry": "教会", "Maker": "造物主", "Darkspawn": "枯潮",
     "GreyWarden": "灰袍守望者", "Grey": "灰", "Warden": "守望者", "Dalcash": "达尔卡什",
     "KalSharok": "卡尔沙洛克", "Kal": "卡尔", "Sharok": "沙洛克", "Orzammar": "奥兹玛",

@@ -33,8 +33,8 @@ RELIGION = {
     "Evanuris": "埃瓦努里", "the Evanuris": "埃瓦努里", "Elven": "精灵",
     "Qunari": "夸纳瑞", "the Qun": "昆道", "Tal-Vashoth": "塔尔瓦索斯",
     "saarebas": "萨瑞巴斯", "basra": "巴斯拉", "the Qunari": "夸纳瑞",
-    "thedas": "塞达斯", "Thedas": "塞达斯", "Tevene": "提文", "Teventer": "提文",
-    "Orlesian": "奥莱", "Fereldan": "弗里尔登", "Nevarran": "尼瓦兰",
+    "thedas": "塞达斯", "Thedas": "塞达斯", "Tevene": "特文特", "Teventer": "特文特",
+    "Orlesian": "奥莱", "Fereldan": "费罗登", "Nevarran": "尼瓦兰",
     "Rivaini": "里瓦伊", "Antivan": "安提瓦", "Anderfels": "安德费尔斯",
     "the Free Marches": "自由边境", "the Korcari Wilds": "科卡里荒野",
     "the Dales": "戴尔斯", "the Anderfels": "安德费尔斯", "the Imperium": "帝国",
@@ -57,9 +57,10 @@ PLACE = {
     "the Spiral of Faith": "信仰之螺旋", "the Blackmarsh": "黑沼",
     "the Western Approach": "西部荒径", "the Exalted Plains": "崇高平原",
     "the Emerald Graves": "翡翠墓园", "the Forbidden Oasis": "禁地绿洲",
-    "the Storm Coast": "风暴海岸", "the Hinterlands": "内陆", "Ferelden": "弗瑞登",
+    "the Storm Coast": "风暴海岸", "the Hinterlands": "内陆", "Ferelden": "费罗登",
     "Orlais": "奥莱", "Nevarra": "尼瓦拉", "Rivain": "里瓦伊", "Antiva": "安提瓦",
-    "Tevinter": "提文特", "Anders": "安德斯",
+    "Tevinter": "特文特", "Anders": "安德斯", "the Free Marches": "自由行省",
+    "Free Marches": "自由行省",
 }
 
 CULTURE = {
@@ -76,7 +77,7 @@ CULTURE = {
     "Neromenian": "内罗梅尼亚", "Hacian": "哈西安", "Orth": "奥尔斯",
     "Planasene": "普拉纳塞恩", "Daefad": "戴法德", "Ciriane": "西里亚尼",
     "Vollen": "沃伦", "Antivan": "安提瓦", "Rivaini": "里瓦伊", "Calenhad": "卡伦哈德",
-    "Fereldan": "弗里尔登", "Nevarran": "尼瓦兰", "Orlesian": "奥莱", "Tevene": "提文",
+    "Fereldan": "费罗登", "Nevarran": "尼瓦兰", "Orlesian": "奥莱", "Tevene": "特文特",
     "Andrastian": "安德拉丝特", "Andrastianism": "安德拉丝特教",
 }
 

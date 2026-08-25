@@ -1,0 +1,4 @@
+{
+ "DATAW_fortifying_for_the_coming_storm": "加固[GetGeographicalRegion('world_ferelden_brecilian_forest').GetName]",
+ "DATAW_opening_the_forest": "开放[GetGeographicalRegion('world_ferelden_brecilian_forest').GetName]"
+}

@@ -195,10 +195,10 @@
  inghirsh_clothing_gfx:0 "因吉尔什"
  inghirsh_coa_gfx:0 "因吉尔什"
  inghirsh_unit_gfx:0 "因吉尔什"
- tevene_building_gfx:0 "提文特"
- tevene_clothing_gfx:0 "提文特"
- tevene_coa_gfx:0 "提文特"
- tevene_unit_gfx:0 "提文特"
+ tevene_building_gfx:0 "特文特"
+ tevene_clothing_gfx:0 "特文特"
+ tevene_coa_gfx:0 "特文特"
+ tevene_unit_gfx:0 "特文特"
  ander_building_gfx:0 "安德尔"
  ander_clothing_gfx:0 "安德尔"
  ander_coa_gfx:0 "安德尔"
@@ -224,4 +224,5 @@
  vollen_coa_gfx:0 "沃伦"
  vollen_unit_gfx:0 "沃伦"
  gamoric_clothing_gfx:0 "加莫里克"
+
 
