@@ -1,0 +1,6 @@
+{
+  "greeting_foreign_ruler_negative": "致[second.Custom('InsultAdjective')][second.GetTitledFirstNameNoTooltip]，",
+  "greeting_foreign_ruler_positive": "致[second.Custom('ComplimentAdjective')][second.GetNameNoTooltip]，",
+  "greeting_generic_negative": "致[second.Custom('InsultAdjective')][second.GetFirstNameNoTooltip]，",
+  "greeting_generic_positive": "致[second.Custom('ComplimentAdjective')][second.GetFirstNameNoTooltip]，"
+}

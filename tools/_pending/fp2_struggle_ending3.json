@@ -1,0 +1,14 @@
+{
+  "struggle_ferelden_ending_hostility_decision_region_tt": "无其他[independent|E][struggle_involved|E][ruler|E]掌控超过[GetGeographicalRegion('custom_fereldan_struggle').GetName]的10%",
+  "fp2_struggle_hostility_conversion_tt": "[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]中的$task_conversion$及/或$task_promote_culture$[councillor_tasks|E]速度：#P +50%#!",
+  "fp2_struggle_hostility_conversion_holy_tt": "[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]中的$task_conversion$[councillor_task|E]速度：#P +50%#!",
+  "fp2_struggle_hostility_conversion_culture_tt": "[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]中的$task_promote_culture$[councillor_task|E]速度：#P +50%#!",
+  "struggle_ferelden_ending_compromise_decision_region_tt": "你掌控超过[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]的50%（当前：[SCOPE.ScriptValue('struggle_ferelden_ending_compromise_decision_region_owned_percent_value')|0]%）",
+  "struggle_ferelden_ending_compromise_decision_region_2_tt": "你掌控超过[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]的75%（当前：[SCOPE.ScriptValue('struggle_ferelden_ending_compromise_decision_region_owned_percent_value')|0]%）",
+  "struggle_ferelden_ending_compromise_decision_other_region_tt": "无其他[independent|E][struggle_involved|E][ruler|E]掌控[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]的20%或以上",
+  "struggle_ferelden_ending_compromise_decision_interloper_tt": "超过[SCOPE.ScriptValue('fp2_struggle_compromise_uninvolved_percent_value')]%的[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]由[struggle_interloper|E]或[struggle_uninvolved|E][rulers|E]持有（当前：[SCOPE.ScriptValue('struggle_ferelden_ending_compromise_decision_region_interloper_percent_value')|1]%）",
+  "fp2_struggle_compromise_create_new_kingdoms_tt": "[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]中的每一处[independent|E]或分离的[duchy|E]都成为[de_jure|E][kingdom|E]",
+  "fp2_struggle_compromise_create_new_empires_tt": "[GetGeographicalRegion('custom_fereldan_struggle').GetName][region|E]中每一处拥有超过[EmptyScope.ScriptValue('fp2_struggle_compromise_ending_minimal_empire_size')|0][counties|E]的[de_jure|E][kingdom|E]，都成为[de_jure|E][empire|E]。余下的[kingdoms|E]将归邻近[empire|E]的[de_jure|E]管辖。",
+  "fp2_struggle_conciliation_join_war_tt": "永久允许[struggle_involved|E][culture|E]与[faith|E][rulers|E]加入彼此针对[GetGeographicalRegion('custom_fereldan_struggle').GetName]外来入侵者的防御性[wars|E]",
+  "fp2_struggle_conciliation_caravanserai_unlock_tt": "永久允许在[GetGeographicalRegion('custom_fereldan_struggle').GetName]建造#V $building_type_caravanserai_01$#!系列的[buildings|E]"
+}
