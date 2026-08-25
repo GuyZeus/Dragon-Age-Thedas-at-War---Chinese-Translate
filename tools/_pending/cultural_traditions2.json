@@ -1,0 +1,3 @@
+{
+  "tradition_female_only_inheritance_requirements": "你必须拥有[GetFaithDoctrine('doctrine_gender_female_dominated').GetBaseName][faith|E]"
+}

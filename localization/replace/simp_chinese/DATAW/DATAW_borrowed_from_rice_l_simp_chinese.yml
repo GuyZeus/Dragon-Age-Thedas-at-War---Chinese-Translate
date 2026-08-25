@@ -21,4 +21,5 @@
  north_atlantic.0181.a.high:0 "堪称值得称道的结果！"
  culture_parameter_unlock_rice_whaling:0 "解锁[decision|E]以$RICE_north_atlantic_whale_hunt$"
  culture_parameter_unlock_rice_whaling_stations:0 "解锁[decisions|E]以$RICE_north_atlantic_whale_exempt_tax$，并为这[culture|E]的[counties|E]之[rulers|E]解锁$RICE_north_atlantic_whale_levy_extra_tax$"
- RICE_capital_coastal_county:0 "你的 首府 是 一 沿海 [county|E]"
+ RICE_capital_coastal_county:0 "你的首府是沿海[county|E]"
+

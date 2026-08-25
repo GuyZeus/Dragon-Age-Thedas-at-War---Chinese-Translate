@@ -14,7 +14,7 @@
  the_withering:0 "凋零"
  the_makers_return:0 "造物主之归"
  andrastes_return:0 "安德拉丝特之归"
- the_promised_end:0 "这 已承诺 结束"
+ the_promised_end:0 "应许的终结"
  the_second_union:0 "第二次联合"
  the_dinanshiral:0 "迪南希拉尔"
  epidemic_events.5010.denerim:0 "德拉孔河的温柔潮汐，如今载着的已不止淤泥与商旅。肿胀、被日头漂白的尸身顺流而下，痛苦的面容凝成无声的痉笑，爆裂的腹股沟腺肿在苍白的皮肤上显出青紫。\n\n那些旧城墙，曾无数次抵御生者的入侵，如今却以死者为垒。扭曲狭窄的街巷成了堆叠尸身的迷宫，老鼠以尸堆为庇护，亦以其为食。"
@@ -38,3 +38,4 @@
  epidemic_events.5900.t:0 "枯潮之疾"
  epidemic_events.5900.desc:0 "瘟疫蹑行于大地。\n\n可怖的、冒泡的腹股沟腺肿在受害者身上滋生，他们可怜的呼救渐被掐灭，如残烛般在充满脓液的喉间溺毙。\n\n从最卑微的顽童到最受颂扬的皇帝，皆畏惧这无情瘟疫无差别的镰刀。幸存者只能无助地看着周遭众生覆灭。\n\n虔诚者向神明祈求救主，权贵仗其财富，然无人能真正安枕。可怖的触须蔓延全境，扼之至其不复呼吸。\n\n黑死病已临吾等。[ROOT.Char.GetFaith.HighGodName]救救我们所有人。"
  epidemic_events.5900.fallback:0 "愿吾等于这严酷时世中坚韧不屈。"
+

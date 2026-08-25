@@ -157,9 +157,9 @@
  city_elf_tantervalean:0 "坦特瓦勒城市精灵"
  city_elf_tantervalean_prefix:0 "坦特瓦勒城市精灵"
  city_elf_tantervalean_collective_noun:0 "坦特瓦勒城市精灵"
- city_elf_tevinter:0 "特文特 城市 精灵"
- city_elf_tevinter_prefix:0 "特文特 城市 精灵"
- city_elf_tevinter_collective_noun:0 "特文特 城市 精灵"
+ city_elf_tevinter:0 "特文特城市精灵"
+ city_elf_tevinter_prefix:0 "特文特城市精灵"
+ city_elf_tevinter_collective_noun:0 "特文特城市精灵"
  city_elf_vollen:0 "沃伦城市精灵"
  city_elf_vollen_prefix:0 "沃伦城市精灵"
  city_elf_vollen_collective_noun:0 "沃伦城市精灵"
@@ -220,4 +220,5 @@
  vollen:0 "沃伦"
  vollen_prefix:0 "沃伦"
  vollen_collective_noun:0 "沃尔勒恩斯"
+
 

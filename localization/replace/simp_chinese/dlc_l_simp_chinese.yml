@@ -1,7 +1,7 @@
 ﻿l_simp_chinese:
  DLC:0 "DLC"
  DLC_CONTENT_AVAILABLE:0 "可用内容"
- DLC_CONTENT_OWNED:0 "满足的 你 自己的"
+ DLC_CONTENT_OWNED:0 "你拥有的内容"
  DLC_COMPLETE_COLLECTION:0 "集齐你的收藏"
  VISIT_STORE_BUTTON:0 "前往商店"
  DLC_ENABLED:0 "DLC 已启用"
@@ -11,7 +11,7 @@
  DLC001_PREORDER:0 "神圣罗马帝国的服饰"
  DLC002_SP_DAY1:0 "阿拔斯宫廷的时尚"
  DLC003_FP1:0 "北方领主"
- DLC004_EP1:0 "这 王室 宫廷"
+ DLC004_EP1:0 "王室宫廷"
  DLC005_FP2:0 "伊比利亚的命运"
  DLC006_BP1:0 "友与敌"
  DLC007_EP2:0 "巡游与锦标赛"
@@ -56,3 +56,4 @@
  dlc_015_desc:0 "为数个深受喜爱的系统带来新内容：旅行、活动与生活方式。让你的统治者踏上激动人心的旅程，无论为追逐财富、声望，还是自我成长。别让他们闲坐——冒险就在每个转角等候！"
  dlc_016:0 "$DLC016_CP2$"
  dlc_016_desc:0 "这套创作者内容包括灵感源自中世纪西斯拉夫服饰的衣物。它含有新衣装、腿装、华丽的头饰，以及多种可选纹样。"
+

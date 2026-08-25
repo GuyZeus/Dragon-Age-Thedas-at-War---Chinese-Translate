@@ -49,6 +49,25 @@ def strip_tokens(s):
     return s
 
 
+# CK3 localization 脚本函数名：含这些函数的整串是代码/脚本，不应要求翻译
+SCRIPT_FN = r'\b(?:Select_|Select_int32|SelectLocalization|Subtract_int32|AddTextIf|GreaterThan_|LessThan_|Concatenate|Localize)\b'
+
+
+def is_code_or_placeholder(v):
+    """判断值是否属于「代码/脚本串 / 纯大写占位符 / 无字母格式串」，此类无需翻译。"""
+    if not v:
+        return True
+    if re.search(SCRIPT_FN, v):
+        return True
+    v2 = re.sub(r'\\[nt]', '', v)              # 剥离字面 \n \t 转义（CK3 yml 以文本形式存储）
+    s = strip_tokens(v2)
+    if not re.search(r'[A-Za-z\u4e00-\u9fff]', s):
+        return True                                   # 只剩空白/换行/符号（如 \n\n、–）
+    if re.fullmatch(r"[\sA-Z0-9\-.'()_]+", s) and re.search(r'[A-Z]', s):
+        return True                                   # 纯大写缩写/占位（DLC/TODO/TE/CHANTRY_CALENDAR）
+    return False
+
+
 def load(path):
     raw = open(path, 'rb').read()
     bom = raw[:3] == b'\xef\xbb\xbf'
@@ -129,8 +148,15 @@ def main():
             if k in en:
                 ev, zv = en[k], zh[k]
                 for m in re.findall(r'\[[^\]]*\]', ev) + re.findall(r'\$[A-Za-z0-9_]+\$', ev):
-                    if m not in zv:
-                        miss_tok.append((k, m))
+                    if m in zv:
+                        continue
+                    # 脚本函数令牌（AddTextIf/SelectLocalization 等）：内部 '...' 引号串为可译正文，
+                    # 只要求代码骨架一致（引号串全部空化后比对）
+                    if re.search(SCRIPT_FN, m):
+                        skel = re.sub(r"'[^']*'", "''", m)
+                        if skel in re.sub(r"'[^']*'", "''", zv):
+                            continue
+                    miss_tok.append((k, m))
         print(f"[5] CK3 tokens preserved: missing={len(miss_tok)}")
         if miss_tok:
             for k, m in miss_tok[:20]:
@@ -139,6 +165,8 @@ def main():
         # 6 leftover English
         left = []
         for k, v in zh.items():
+            if is_code_or_placeholder(v):
+                continue   # 代码/脚本串、纯大写占位符、无字母格式串：不要求翻译
             s = strip_tokens(v)
             # 已是中文（含汉字）却夹有拉丁专有名词（如 al-Yatima、Sassanian）属正常，跳过
             if re.search(r'[一-鿿]', v):
@@ -161,6 +189,8 @@ def main():
             print("     empty:", empty[:20])
         left = []
         for k, v in zh.items():
+            if is_code_or_placeholder(v):
+                continue
             s = strip_tokens(v)
             if re.search(r'[A-Za-z]{3,}', s):
                 left.append(k)

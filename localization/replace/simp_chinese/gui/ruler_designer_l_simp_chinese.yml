@@ -1,6 +1,6 @@
 ﻿l_simp_chinese:
  RULER_DESIGNER_BIRTH_YEAR:0 "出生: $RULER_DESIGNER_YEAR_CONCAT$"
- mediterranean_ruler_designer:0 "Tevene"
+ mediterranean_ruler_designer:0 "特文特"
  avvar:0 "阿瓦尔"
  brecilian:0 "布瑞西连"
  chasind:0 "查辛德"
@@ -8,7 +8,7 @@
  edgehaller:0 "埃奇哈勒"
  jaderian:0 "贾德尔"
  ciriane:0 "西里亚内"
- gamoric:0 "Gamoric"
+ gamoric:0 "加莫里克"
  orlesian:0 "奥莱"
  vandalarien:0 "凡达拉林"
  borsol:0 "博尔索尔"
@@ -23,3 +23,4 @@
  elven_ear:0 "精灵之耳"
  elven_ear_disabled:0 "精灵之耳：已关闭"
  elven_ear_enabled:0 "精灵之耳：已开启"
+

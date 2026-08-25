@@ -56,6 +56,25 @@ def is_pure_var(v):
     return bool(re.fullmatch(r'\s*\$[A-Za-z0-9_]+\$\s*', v or ''))
 
 
+# CK3 localization 脚本函数名：含这些函数的整串是代码/脚本，不应要求翻译
+SCRIPT_FN = r'\b(?:Select_|Select_int32|SelectLocalization|Subtract_int32|AddTextIf|GreaterThan_|LessThan_|Concatenate|Localize)\b'
+
+
+def is_code_or_placeholder(v):
+    """判断值是否属于「代码/脚本串 / 纯大写占位符 / 无字母格式串」，此类无需翻译。"""
+    if not v:
+        return True
+    if re.search(SCRIPT_FN, v):
+        return True
+    v2 = re.sub(r'\\[nt]', '', v)              # 剥离字面 \n \t 转义（CK3 yml 以文本形式存储）
+    s = strip_tokens(v2)
+    if not re.search(r'[A-Za-z\u4e00-\u9fff]', s):
+        return True                                   # 只剩空白/换行/符号（如 \n\n、–）
+    if re.fullmatch(r"[\sA-Z0-9\-.'()_]+", s) and re.search(r'[A-Z]', s):
+        return True                                   # 纯大写缩写/占位（DLC/TODO/TE/CHANTRY_CALENDAR）
+    return False
+
+
 def load(path):
     if not os.path.exists(path):
         return {}
@@ -91,6 +110,8 @@ def scan_file(zh_path):
             reasons.append('cjk-space')
         if re.search(r'[一-鿿]-[一-鿿]', v):
             reasons.append('cjk-dash')
+        if is_code_or_placeholder(v):
+            continue   # 代码/脚本串、纯大写占位符、无字母格式串：不要求翻译
         s = strip_tokens(v)
         if re.search(r'[A-Za-z]{3,}', s) and not re.search(r'[一-鿿]', v):
             reasons.append('leftover-en')

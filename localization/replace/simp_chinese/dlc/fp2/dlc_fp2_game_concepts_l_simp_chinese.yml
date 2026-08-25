@@ -11,7 +11,7 @@
  game_concept_struggle_phase_ferelden_conciliation_desc:1 "作为显赫[struggle_phase_ferelden_compromise|E]的产物，在此$game_concept_struggle_phase_phase$期间，费罗登诸民之间的关系变得如此融洽，以至于外人难以理解他们的宽容。族[faith|E]间的[marriages|E]尤为常见。\n\n然而这不能永续，对信任的滥用终将令[fereldan_struggle|E]重回[struggle_phase_ferelden_compromise|E]。"
  game_concept_improve_city_province_decision:0 "$improve_city_province_decision_name$决策"
  game_concept_improve_city_province_decision_desc:0 "一项[decision|E]，使你能在[city_holding|E]中增加可用的[buildings|E]数量。"
- game_concept_border_raid:0 "边境 突袭"
+ game_concept_border_raid:0 "边境劫掠"
  game_concept_border_raids:0 "边境突袭"
  game_concept_border_raiding:0 "边境袭掠"
  game_concept_border_raid_desc:3 "这是[struggle|E]中[struggle_involved|E] [rulers|E]之间可用的一种特殊[war|E]，攻击方意在[siege|E]与其[realm|E]接壤的某个敌方[county|E]。\n\n[war_leader|E]因攻取[war_target|E]而获得[gold|E]，此地被夺后将失去[development|E]与[control|E]。[buildings|E]亦可能被摧毁，带来更多[gold|E]，其几率随[development|E]与[siege|E] [army|E]规模而增。\n\n攻击方在[occupying|E] [war_target|E]后将迅速获得[war_score|E]。"
@@ -25,3 +25,4 @@
  game_concept_iberian_reclaiming:0 "费罗登收复中"
  game_concept_iberian_reclamations:0 "费罗登收复行动"
  game_concept_iberian_reclamation_desc:2 "这是[fereldan_struggle|E]中[struggle_involved|E] [rulers|E]可用的一种特殊[war|E]。\n\n攻击方旨在征服一个[duchy|E]，其中含有任何由[struggle_interloper|E]或[struggle_uninvolved|E] [ruler|E]持有的[struggle_involved|E] [counties|E]；若他们在那公国之外不持有土地，则将其[vassalize|E]。"
+
