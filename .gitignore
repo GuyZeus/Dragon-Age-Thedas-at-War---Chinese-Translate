@@ -6,3 +6,7 @@ __pycache__/
 
 # Project meta (not part of the mod)
 .workbuddy/
+
+# Scan outputs
+_scan*.txt
+_scan.json

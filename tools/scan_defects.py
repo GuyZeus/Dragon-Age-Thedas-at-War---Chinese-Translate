@@ -86,6 +86,11 @@ def scan_file(zh_path):
             reasons.append('article-nonempty')
         if re.fullmatch(r'[这那的]\s*', v):
             reasons.append('article-word')
+        # 词对词机翻垃圾：CJK 间残留空格（狼 朋友）或连字符（红-锤）
+        if re.search(r'[一-鿿] [一-鿿]', v):
+            reasons.append('cjk-space')
+        if re.search(r'[一-鿿]-[一-鿿]', v):
+            reasons.append('cjk-dash')
         s = strip_tokens(v)
         if re.search(r'[A-Za-z]{3,}', s) and not re.search(r'[一-鿿]', v):
             reasons.append('leftover-en')
