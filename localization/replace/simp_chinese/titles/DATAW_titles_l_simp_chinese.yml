@@ -1,7 +1,7 @@
 ﻿l_simp_chinese:
  d_clan_lonely_hold:0 "孤守氏族"
  d_clan_lonely_hold_adj:0 "孤堡"
- d_emerald_knights_article:0 "这 "
+ d_emerald_knights_article:0 ""
  d_emerald_knights:0 "翡翠骑士"
  d_emerald_knights_adj:0 "翡翠"
  d_the_onion_guard:0 "洋葱卫队"
@@ -14,8 +14,8 @@
  d_the_dashing_explorers_adj:0 "潇洒"
  d_the_righteous_templars:0 "正义圣殿骑士团"
  d_the_righteous_templars_adj:0 "正义"
- d_templar_order_article:0 "这 "
- d_templar_order:0 "圣殿骑士 秩序"
+ d_templar_order_article:0 ""
+ d_templar_order:0 "圣殿骑士团"
  d_templar_order_adj:0 "圣殿骑士"
  e_nahashin:0 "纳哈辛"
  e_nahashin_adj:0 "纳哈辛"
@@ -24,3 +24,5 @@
  cindered_host:0 "灰烬之众"
  the_tribe_of_ash_and_andraste:0 "灰烬与安德拉丝特之部"
  the_tribe_vengeance:0 "复仇之部"
+
+
