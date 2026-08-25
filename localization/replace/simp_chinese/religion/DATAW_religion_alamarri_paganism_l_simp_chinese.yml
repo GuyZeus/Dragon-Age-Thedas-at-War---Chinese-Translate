@@ -69,12 +69,12 @@
  cult_of_the_sky_priest:0 "观天者"
  cult_of_the_sky_priest_plural:0 "观天者"
  chasind_old_gods:0 "万战之女"
- chasind_old_gods_adj:0 "全部 战争"
+ chasind_old_gods_adj:0 "全面战争"
  chasind_old_gods_adherent:0 "塞阿索尼特"
  chasind_old_gods_adherent_plural:0 "塞阿索尼特斯"
  chasind_old_gods_desc:0 "万战之女将四季尊奉为女战士，兼具新生与死亡之特质。"
- chasind_old_gods_old:0 "古老的 女子 的 全部 战争"
- chasind_old_gods_old_adj:0 "古老的 全部 战争"
+ chasind_old_gods_old:0 "全面战争之老妪"
+ chasind_old_gods_old_adj:0 "古老全面战争"
  chasind_old_gods_old_adherent:0 "古老季教徒"
  chasind_old_gods_old_adherent_plural:0 "古老季教徒"
  chasind_old_gods_high_god_name:0 "四季"
@@ -175,4 +175,5 @@
  holy_site_losthaven_name:0 "尔奥斯特赫阿夫恩"
  holy_site_losthaven_effect_name:0 "来自 [holy_site|E] #weak ($holy_site_skyhold_name$)#!"
  holy_site_losthaven_effects:0 "[GetTrait('witch').GetName(GetNullCharacter)|LV] 特质更常见"
+
 

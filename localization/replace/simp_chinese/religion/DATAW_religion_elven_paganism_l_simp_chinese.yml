@@ -59,7 +59,7 @@
  vir_evanuris_devotee_plural:0 "信徒"
  vir_evanuris_priest:0 "守护者"
  vir_evanuris_priest_plural:0 "守护者"
- vir_evanuris_bishop:0 "高的 守护者"
+ vir_evanuris_bishop:0 "高阶守护者"
  vir_evanuris_bishop_plural:0 "高阶守护者"
  vir_evanuris_divine_realm:0 "彼岸"
  vir_evanuris_divine_realm_2:0 "$vir_evanuris_divine_realm$"
@@ -122,7 +122,7 @@
  forgotten_ones_devotee_plural:0 "信徒"
  forgotten_ones_priest:0 "守护者"
  forgotten_ones_priest_plural:0 "守护者"
- forgotten_ones_bishop:0 "高的 守护者"
+ forgotten_ones_bishop:0 "高阶守护者"
  forgotten_ones_bishop_plural:0 "高阶守护者"
  forgotten_ones_divine_realm:0 "深渊"
  forgotten_ones_divine_realm_2:0 "$forgotten_ones_divine_realm$"
@@ -132,5 +132,6 @@
  forgotten_ones_negative_afterlife_3:0 "$forgotten_ones_negative_afterlife$"
  ghw_tel_avhenan:0 "泰拉维南"
  ghw_tel_avhenanas:0 "泰拉维南斯"
+
 
 

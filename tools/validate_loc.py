@@ -42,7 +42,7 @@ def parse(line):
 
 
 def strip_tokens(s):
-    s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)      # $vars$
+    s = re.sub(r'\$[A-Za-z0-9_]+(\|[^$]*)?\$', '', s)  # $vars$ 及 $X|=+0$ 格式令牌
     s = re.sub(r'\[[^\]]*\]', '', s)             # 所有 [...] CK3 令牌
     s = re.sub(r'#[A-Za-z][^#]*#!', '', s)       # #weak#! / #P ..#!
     s = re.sub(r'@[A-Za-z_]+!', '', s)           # @garments_icon! / @dataw_icon! 等图标令牌
@@ -103,7 +103,10 @@ def main():
         empty_whitelist = {k for k, v in en.items() if v.strip() == ''}
         # 中文无冠词：*_article 键刻意留空（清除「这 …」机翻垃圾）属正常
         article_ok = {k for k in empty if k.endswith('_article')}
-        real_empty = [k for k in empty if k not in empty_whitelist and k not in article_ok]
+        # EN 值本身是纯冠词（the/of，如 mercenary_company_band_of_new_orths='the '）
+        # 中文同样译为空，允许留空
+        article_like_en = {k for k, v in en.items() if re.fullmatch(r'(?:the|of)\s*', v, re.IGNORECASE)}
+        real_empty = [k for k in empty if k not in empty_whitelist and k not in article_ok and k not in article_like_en]
         print(f"[3] empty values: {len(empty)} (whitelisted-from-EN={len(set(empty)&empty_whitelist)}); real-empty={len(real_empty)}")
         if real_empty:
             print("     real-empty:", real_empty[:20]); fails.append('empty')

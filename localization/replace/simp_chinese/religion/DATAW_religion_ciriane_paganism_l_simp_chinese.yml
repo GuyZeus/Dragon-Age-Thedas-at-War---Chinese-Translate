@@ -78,11 +78,11 @@
  way_of_cinders_high_god_name_possessive:0 "灰烬的"
  way_of_cinders_devil_name:0 "大地之奇念"
  way_of_cinders_devil_name_possessive:0 "奇念的"
- way_of_cinders_house_of_worship:0 "环 的 灰"
+ way_of_cinders_house_of_worship:0 "灰烬之环"
  way_of_cinders_house_of_worship_plural:0 "灰烬之环"
  way_of_cinders_religious_symbol:0 "骨灰瓮"
  way_of_cinders_religious_text:0 "低语"
- way_of_cinders_religious_head_title:0 "灰 先知"
+ way_of_cinders_religious_head_title:0 "灰烬先知"
  way_of_cinders_religious_head_title_name:0 "先知海"
  way_of_cinders_devotee:0 "倾听者"
  way_of_cinders_devotee_plural:0 "倾听者"
@@ -108,4 +108,5 @@
  holy_site_val_royeaux_effect_name:0 "来自 [holy_site|E] #weak ($holy_site_archambon_name$)#!"
  holy_site_lanamesa_name:0 "尔阿恩阿姆厄斯阿"
  holy_site_lanamesa_effect_name:0 "来自 [holy_site|E] #weak ($holy_site_uthvhenas_name$)#!"
+
 

@@ -45,7 +45,7 @@ def parse(line):
 
 
 def strip_tokens(s):
-    s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)
+    s = re.sub(r'\$[A-Za-z0-9_]+(\|[^$]*)?\$', '', s)  # $vars$ 及 $X|=+0$ 格式令牌
     s = re.sub(r'\[[^\]]*\]', '', s)        # 所有 [...] CK3 令牌（[code|E] / [ROOT.Faith.X] / [Concept(...)|E]）
     s = re.sub(r'#[A-Za-z][^#]*#!', '', s)  # #E $X$#! 等
     s = re.sub(r'@[A-Za-z_]+!', '', s)      # @garments_icon! / @dataw_icon! / @abbasid_icon! 等图标令牌
@@ -81,6 +81,11 @@ def scan_file(zh_path):
             reasons.append('这-article')
         if '阿恩斯' in v or '阿恩斯' in v:
             reasons.append('long-translit')
+        # 中文无冠词：*_article 键应为空；值为纯冠词词（这/那/的）的退化条目同样是机翻垃圾
+        if k.endswith('_article') and v.strip():
+            reasons.append('article-nonempty')
+        if re.fullmatch(r'[这那的]\s*', v):
+            reasons.append('article-word')
         s = strip_tokens(v)
         if re.search(r'[A-Za-z]{3,}', s) and not re.search(r'[一-鿿]', v):
             reasons.append('leftover-en')
