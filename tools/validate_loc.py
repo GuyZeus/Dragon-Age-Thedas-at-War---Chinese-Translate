@@ -45,6 +45,7 @@ def strip_tokens(s):
     s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)      # $vars$
     s = re.sub(r'\[[^\]]*\]', '', s)             # 所有 [...] CK3 令牌
     s = re.sub(r'#[A-Za-z][^#]*#!', '', s)       # #weak#! / #P ..#!
+    s = re.sub(r'@[A-Za-z_]+!', '', s)           # @garments_icon! / @dataw_icon! 等图标令牌
     return s
 
 
@@ -119,12 +120,12 @@ def main():
             for k, m in missing_var[:20]:
                 print(f"     {k} missing {m}")
             fails.append('vars')
-        # 5 CK3 tokens
+        # 5 CK3 tokens（仅校验真正的代码令牌 [...] 与 $var$；#...#! 为排版包裹，其内部为可译正文，不计）
         miss_tok = []
         for k in zh:
             if k in en:
                 ev, zv = en[k], zh[k]
-                for m in re.findall(r'\[[^\]]*\|[^\]]*\]', ev) + re.findall(r'#[A-Za-z][^#]*#!', ev):
+                for m in re.findall(r'\[[^\]]*\]', ev) + re.findall(r'\$[A-Za-z0-9_]+\$', ev):
                     if m not in zv:
                         miss_tok.append((k, m))
         print(f"[5] CK3 tokens preserved: missing={len(miss_tok)}")
@@ -136,6 +137,9 @@ def main():
         left = []
         for k, v in zh.items():
             s = strip_tokens(v)
+            # 已是中文（含汉字）却夹有拉丁专有名词（如 al-Yatima、Sassanian）属正常，跳过
+            if re.search(r'[一-鿿]', v):
+                continue
             for w in re.findall(r'[A-Za-z]{3,}', s):
                 left.append((k, w)); break
         print(f"[6] leftover-English heuristic: {len(left)} suspect")

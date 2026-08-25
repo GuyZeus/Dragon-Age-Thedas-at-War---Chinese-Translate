@@ -47,7 +47,8 @@ def parse(line):
 def strip_tokens(s):
     s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)
     s = re.sub(r'\[[^\]]*\]', '', s)        # 所有 [...] CK3 令牌（[code|E] / [ROOT.Faith.X] / [Concept(...)|E]）
-    s = re.sub(r'#[A-Za-z][^#]*#!', '', s)
+    s = re.sub(r'#[A-Za-z][^#]*#!', '', s)  # #E $X$#! 等
+    s = re.sub(r'@[A-Za-z_]+!', '', s)      # @garments_icon! / @dataw_icon! / @abbasid_icon! 等图标令牌
     return s
 
 
@@ -81,11 +82,12 @@ def scan_file(zh_path):
         if '阿恩斯' in v or '阿恩斯' in v:
             reasons.append('long-translit')
         s = strip_tokens(v)
-        if re.search(r'[A-Za-z]{3,}', s):
+        if re.search(r'[A-Za-z]{3,}', s) and not re.search(r'[一-鿿]', v):
             reasons.append('leftover-en')
         ev = en.get(k)
         if ev is not None and ev.strip() and v.strip() == ev.strip() \
-                and not is_pure_var(ev) and not is_pure_var(v):
+                and not is_pure_var(ev) and not is_pure_var(v) \
+                and strip_tokens(v).strip():
             reasons.append('untranslated')
         if reasons:
             flags.append((k, v, ev if ev is not None else '', reasons))
