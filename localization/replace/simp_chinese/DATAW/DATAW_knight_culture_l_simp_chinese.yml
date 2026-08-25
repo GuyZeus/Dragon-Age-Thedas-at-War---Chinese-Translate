@@ -1,9 +1,10 @@
 ﻿l_simp_chinese:
- knight_mariner_no_tooltip:0 "Mariner"
- knight_mariner_no_tooltip_plural:0 "Mariners"
+ knight_mariner_no_tooltip:0 "航海者"
+ knight_mariner_no_tooltip_plural:0 "航海者们"
  knight_mariner_no_tooltip_lowercase:0 "航海者"
  knight_mariner_no_tooltip_lowercase_plural:0 "航海者们"
  knight_mariner_no_tooltip_lowercase_plural_possessive:0 "航海者之"
  knight_mariner_no_tooltip_lowercase_adjective:0 "航海者"
  knight_mariner:0 "[Concept( 'knight', '$knight_mariner_no_tooltip|q$' )|E]"
  knight_mariner_plural:0 "[Concept( 'knight', '$knight_mariner_no_tooltip_plural|q$' )|E]"
+

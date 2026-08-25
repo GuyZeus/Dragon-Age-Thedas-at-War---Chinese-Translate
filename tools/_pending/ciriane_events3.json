@@ -1,0 +1,6 @@
+{
+  "TRIBAL_ACCEPTANCE": "西里安[dataw_tribal_acceptance|E]",
+  "ciriane_story_counter_very_positive": "此举将#positive_value大幅提升#! [GetGlobalVariable('ciriane_culture_var').Culture.GetName]部落的[dataw_tribal_acceptance|E]",
+  "ciriane_story_counter_negative": "此举将#negative_value降低#! [GetGlobalVariable('ciriane_culture_var').Culture.GetName]部落的[dataw_tribal_acceptance|E]",
+  "ciriane_story_counter_very_negative": "此举将#negative_value大幅降低#! [GetGlobalVariable('ciriane_culture_var').Culture.GetName]部落的[dataw_tribal_acceptance|E]"
+}

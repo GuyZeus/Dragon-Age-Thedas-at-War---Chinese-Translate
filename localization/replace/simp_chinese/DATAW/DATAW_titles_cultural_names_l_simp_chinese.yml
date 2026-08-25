@@ -32,7 +32,7 @@
  cn_bormont:0 "博尔蒙特"
  cn_dalish_highlands:0 "达尔高地"
  cn_dalish_highlands_adj:0 "赫伊拉恩德尔"
- cn_dalish_highlands_article:0 "这 "
+ cn_dalish_highlands_article:0 ""
  cn_martinesse:0 "马丁内斯"
  cn_martinesse_adj:0 "玛尔蒂诺伊斯"
  cn_taris:0 "塔里斯"
@@ -62,7 +62,7 @@
  cn_tarac:0 "塔拉克"
  cn_emerald_graves:0 "翡翠墓地"
  cn_emerald_graves_adj:0 "埃梅拉尔迪内"
- cn_emerald_graves_article:0 "这 "
+ cn_emerald_graves_article:0 ""
  cn_boullac:0 "布拉克"
  cn_boullac_adj:0 "布奥乌尔勒恩斯"
  cn_carcalun:0 "卡尔卡伦"
@@ -132,3 +132,4 @@
  cn_pamont:0 "帕蒙特"
  cn_drallon:0 "德拉隆"
  cn_gomasse:0 "戈马斯"
+

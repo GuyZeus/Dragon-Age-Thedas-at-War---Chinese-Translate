@@ -181,9 +181,9 @@
  building_fort_drakon_02_desc:0 "随着时光推移、投资涌入与聚落扩张，丹德里姆镇日益壮大。工匠们如今在昔日草木之地建起房舍劳作。最重要的是，城市已大到船只可直接停泊于扩张的港口，无需再借陆路。"
  building_fort_drakon_03:0 "丹德里姆城"
  building_fort_drakon_03_desc:0 "丹德里姆愈发壮大，无数人涌向这座费罗登最大的城市。其规模之大，乃至须架桥以便北岸居民更易前往城中他处。随着丹德里姆集市等诸多设施的奠基，此城无疑可被认作费罗登第一大城。"
- building_type_landsmeet_01:0 "Landsmeet"
+ building_type_landsmeet_01:0 "大地议会"
  building_type_landsmeet_01_desc:0 "兰兹米特（Landsmeet）是全丹德里姆任何敢登王座者权力之所在，它不止是议事厅，更是一项传统——世代统治这片土地者，于此辩论并票选下任统治者。在兰兹米特原址践行古礼，对任何统治者皆是其敬重传统之明证。然而无论是否恪守兰兹米特，丹德里姆对每位统治者合法性的审视都更为严苛，随时可能由爱戴骤转为憎恨，无论吉凶。"
- building_landsmeet_01:0 "Landsmeet"
+ building_landsmeet_01:0 "大地议会"
  building_landsmeet_01_desc:0 "$building_type_landsmeet_01_desc$"
  building_type_landsmeet_01_effect:0 "#flavor 对郡守之影响：#!\n[GetLaw('saxon_elective_succession_law').GetName] [succession|E] [prestige|E] 耗费降低：#P +50%#!"
  special_building_cheaper_landsmeet_cost:0 "兰兹米特特殊建筑"
@@ -536,3 +536,4 @@
  building_aeonar_01_desc:0 "伊奥纳踞于帝国大道北端，是第一次枯潮前特文特帝国所建双塔之一，用于魔法实验与研究。先知安德拉丝特殒于帝国的消息传来后，其门徒攻占此塔，屠戮其中法师。实验与屠杀之下，帷幕（Veil）被留得危险地稀薄。"
  building_aeonar_02:0 "伊奥纳塔"
  building_aeonar_02_desc:0 "伊奥纳踞于帝国大道北端，是第一次枯潮前特文特帝国所建双塔之一，用于魔法实验与研究。今固握于教会之手，其位置是教会与圣殿骑士层级中少数人所知的秘密。伊奥纳被圣殿骑士用作监狱，囚禁被控的邪术师、异端，乃至助其的非魔法者。帷幕既如此稀薄，伊奥纳便成试炼之火，以定法师之罪。"
+

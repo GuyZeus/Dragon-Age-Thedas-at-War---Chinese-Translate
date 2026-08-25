@@ -1,13 +1,13 @@
 ﻿l_simp_chinese:
  ciriane_rebellion:0 "西里亚尼叛乱"
  CIRIANE_REBELLION_NAME:0 "西里亚尼叛乱"
- cleansing_the_frontiers_name:0 "这 入侵 的 [TITLE.GetBaseName] 为了 奥莱"
- cleansing_the_frontiers_NAME:0 "这 入侵 的 [TITLE.GetBaseName] 为了 奥莱"
+ cleansing_the_frontiers_name:0 "为奥莱入侵[TITLE.GetBaseName]"
+ cleansing_the_frontiers_NAME:0 "为奥莱入侵[TITLE.GetBaseName]"
  first_exalted_march:0 "首次崇高远征"
  FIRST_EXALTED_MARCH_NAME:0 "首次崇高远征"
  war_of_the_dales_NAME:1 "达尔战争"
  war_of_the_dales:0 "达尔战争"
- WAR_OF_THE_DALES_NAME:0 "[holy_war|E] 为了 这 [TITLE.GetBaseName]"
+ WAR_OF_THE_DALES_NAME:0 "为[TITLE.GetBaseName]而战的[holy_war|E]"
  DATAW_CAEDMON_GREAT_WAR_OF_DEFIANCE_NAME:0 "对[ATTACKER.GetFirstName] [ATTACKER.GetHouse.GetName]的公然违抗"
  DATAW_caedmon_great_war_of_defiance:0 "对[ATTACKER.GetFirstName] [ATTACKER.GetHouse.GetName]的公然违抗"
  DATAW_CAEDMON_GREAT_WAR_OF_DEFIANCE_NAME_BASE:0 "对[ATTACKER.GetFirstName] [ATTACKER.GetHouse.GetName]的公然违抗"
@@ -15,3 +15,4 @@
  DATAW_elven_rebellion_NAME:0 "精灵叛乱"
  DATAW_elven_rebellion:0 "精灵叛乱"
  DATAW_ELVEN_REBELLION_NAME:0 "精灵叛乱"
+

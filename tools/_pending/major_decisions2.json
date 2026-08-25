@@ -1,0 +1,20 @@
+{
+  "sylvan_army": "精魂军队",
+  "DATAW_ciriane_rebellion_united_in_faith_confirm": "为了荣耀!",
+  "DATAW_ciriane_rebellion_ally_with_serault_confirm": "为了同盟!",
+  "DATAW_ciriane_rebellion_ally_with_alyons_confirm": "为了同盟!",
+  "DATAW_ciriane_rebellion_claim_the_northern_lands": "宣称北方领地",
+  "DATAW_ciriane_rebellion_claim_the_northern_lands_tooltip": "宣称北方领地",
+  "DATAW_ciriane_rebellion_claim_the_southern_lands": "宣称南方领地",
+  "DATAW_ciriane_rebellion_claim_the_southern_lands_tooltip": "宣称南方领地",
+  "DATAW_ciriane_rebellion_drain_the_northern_marshes_confirm": "开始干活!",
+  "the_mountains_brought_low_decision": "群山低头",
+  "storm_of_the_wolf_decision": "狼之风暴",
+  "an_ancient_territory_decision": "远古领地",
+  "an_ancient_territory_decision_confirm": "守夜可曾坚持?",
+  "into_the_hinterlands_decision_tooltip": "古老的敌人已不复存在。",
+  "bloodlust_sated_decision_confirm": "狼手才是费罗登真正的国王!",
+  "crown_of_ferelden_decision_generic": "费罗登王冠",
+  "the_fate_of_ferelden_decision": "费罗登的命运",
+  "DATAW_integrate_brecilian_forest_decision_tooltip": "[GetTitleByKey('k_brecilian_forest').GetBaseNameNoTier]的领地成为[GetTitleByKey('k_gwaren').GetName]的[de_jure|E]属地"
+}

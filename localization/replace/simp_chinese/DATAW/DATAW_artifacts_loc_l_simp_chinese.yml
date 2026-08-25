@@ -59,7 +59,7 @@
  talon_of_the_skies_desc:0 "此刃饰以天空女士之徽记。"
  tooth_mountain_father_name:0 "山父之齿"
  tooth_mountain_father_desc:0 "此刃饰以山父科斯之徽记。"
- dogs_of_war_name:0 "这 犬 的 战争"
+ dogs_of_war_name:0 "战争之犬"
  dogs_of_war_desc:0 ""
  tacitus_name:0 "塔西佗之锤"
  tacitus_desc:0 "塔西佗·瓦勒里乌斯在执政官提达里昂血腥统治的全部岁月里，任特文特军团元首。传闻他所携之锤击碎过如此多[old_god|E]祭司，其血永将其与怨愤熔铸一体，使无人能立于曾击倒他们的兵器之前。"
@@ -95,7 +95,7 @@
  common_gems_desc:0 "一小包于深路深处发现的宝石。尽管美丽，它们在旧矮人帝国深处相当常见，只令不识者惊叹。"
  old_axe_of_the_thaigs_name:0 "誓盟之城古斧"
  old_axe_of_the_thaigs_desc:0 "这把斧发现于深路被遗忘的幽深处，是古矮人帝国时期铁匠种系的杰作。虽久未启用，斧刃仍锐利得可干净斩下魔锁之首。"
- lost_crown_of_kal_repartha_name:0 "卡尔-雷帕塔失冠"
+ lost_crown_of_kal_repartha_name:0 "卡尔·雷帕塔失落的王冠"
  lost_crown_of_kal_repartha_desc:0 "神秘地表誓盟之城卡尔·雷帕塔久失的王冠，这顶宏伟的矮人工艺之冠，是石赐予塞达斯其余之地的礼物——任何戴此冠的矮人皆可称卡尔·雷帕塔及其周边领地的正当之主，他人亦会因这古冠绝美而获声望。"
  crown_of_a_forgotten_thaig_name:0 "遗忘誓盟之冠"
  crown_of_a_forgotten_thaig_desc:0 "此冠所代表的誓盟之城名，早已湮没于史册，然王冠的威仪长存。凭旧铁匠种系的精工与内嵌的光辉金属，此冠自令人敬畏与景从。"
@@ -105,3 +105,4 @@
  mirror_of_placid_lakes_desc:0 "一面抛光银制的手镜，仿巨湖之形。"
  tapestry_of_open_skies_name:0 "开阔天空之毯"
  tapestry_of_open_skies_desc:0 "一幅挂毯，描绘四季可见的星辰与天体。"
+

@@ -15,7 +15,7 @@
  DATAW_jader_flavour_main.0002.desc:0 "贾德尔人自来便是个奇特的民族。分明亲近费罗登的阿拉玛瑞，却操着奥莱人的语言，我们总像是这段畸形关系里被疏远的子嗣。\n\n然于差异之中我们反倒繁荣，因我们是追随伊索拉斯的阿拉玛瑞之后裔，既御帝国边陲以抗阿瓦尔与克莱恩，又充任双方与西里安人之间的调人。\n\n今日，我注视着这段记忆，明了这历史已在大博弈中定义了我们。\n\n然我族将追随其中哪一部分？"
  DATAW_jader_flavour_main.0002.opt.a:0 "我要使自己成为伟大的守护者。"
  DATAW_jader_flavour_main.0002.opt.b:0 "我要使自己成为沟通的桥梁。"
- DATAW_bridge_of_the_people_modifier:0 "桥 的 这 人民"
+ DATAW_bridge_of_the_people_modifier:0 "人民之桥"
  DATAW_defender_of_the_people_modifier:0 "万民守护者"
  DATAW_jader_flavour_travel.0001.tit:0 "联结众人之民"
  DATAW_jader_flavour_travel.0001.desc:0 "[GetTitleByKey('k_jader').GetBaseNameNoTier]，我们的故土，向来是[GetTitleByKey('e_ferelden').GetBaseNameNoTier]的阿拉玛瑞与[GetTitleByKey('h_orlais').GetBaseNameNoTier]的西里安之间的纽带，正因如此，贾德尔人学会了成为两者间的桥梁，兼采一方的习俗与另一方的语言。\n\n或许此刻正是彰显我们能成为连接万民之桥的时机，无论对方是谁。\n\n地平线上，我望见两名旅人正争执。细察之下，其一似是[traveler.GetCulture.GetName]，另一则似带[traveler_2_culture.GetName]血统。"
@@ -39,3 +39,4 @@
  DATAW_jader_flavour_travel.0002.opt.d:0 "你犯下危害我族之罪，我将把你下狱。"
  DATAW_safer_coasts_modifier:0 "更安全的海岸"
  DATAW_safer_coasts_modifier_desc:0 "因一名当地劫掠者船难遭擒，海盗惮于撞上那令不幸之徒漂流上岸的缘故，纷纷避让此地，令享受更安全海岸的当地人欣喜不已"
+

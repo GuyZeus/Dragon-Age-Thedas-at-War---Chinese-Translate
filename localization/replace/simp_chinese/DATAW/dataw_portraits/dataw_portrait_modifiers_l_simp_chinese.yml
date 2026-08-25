@@ -25,7 +25,7 @@
  PORTRAIT_MODIFIER_custom_cloaks_female_cloaks_secular_orlesian_tabbard_01:1 "@dataw_icon! 奥莱祭披"
  PORTRAIT_MODIFIER_custom_cloaks_female_cloaks_secular_orlesian_dress_cloak_01:1 "@dataw_icon! 奥莱披肩"
  PORTRAIT_MODIFIER_custom_cloaks_female_cloaks_secular_orlesian_dress_cloak_02:1 "@dataw_icon! 奥莱家族披肩"
- PORTRAIT_MODIFIER_custom_finery:1 "Finery"
+ PORTRAIT_MODIFIER_custom_finery:1 "华服"
  PORTRAIT_MODIFIER_custom_finery_male_empty:1 "无华饰"
  PORTRAIT_MODIFIER_custom_finery_female_empty:1 "$PORTRAIT_MODIFIER_custom_finery_male_empty$"
  PORTRAIT_MODIFIER_custom_finery_boy_empty:1 "$PORTRAIT_MODIFIER_custom_finery_male_empty$"
@@ -113,3 +113,4 @@
  PORTRAIT_MODIFIER_facepaint_colour_facepaint_colour_4:0 "颜色 4"
  PORTRAIT_MODIFIER_facepaint_colour_facepaint_colour_5:0 "颜色 5"
  PORTRAIT_MODIFIER_custom_hair_dataw_male_shorter_hair:1 "@dataw_icon! 较短发型"
+
