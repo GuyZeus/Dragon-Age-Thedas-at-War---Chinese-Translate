@@ -26,18 +26,19 @@ def extract_value(line, qpos):
         if c == '"':
             if p + 1 < n and line[p + 1] == '"':
                 val.append('"'); p += 2; continue
-            return ''.join(val), p
+            return ''.join(val), p + 1   # 闭引号【之后】的位置（off-by-one 已修）
         val.append(c); p += 1
     return ''.join(val), p
 
 
 def parse(line):
+    """返回 (key, value, trail)。trail 为闭引号之后的内容（含换行）。"""
     m = KEY_RE.match(line)
     if not m:
         return None
     qpos = m.end() - 1
-    v, _ = extract_value(line, qpos)
-    return m.group(2), v
+    v, after = extract_value(line, qpos)
+    return m.group(2), v, line[after:]
 
 
 def strip_tokens(s):
@@ -65,6 +66,7 @@ def main():
     znl = '\r\n' if '\r\n' in ztext else '\n'
     zlines = ztext.split(znl)
     zh = {}
+    zh_trail = {}
     lf_only = 0
     for ln in zlines:
         if '\n' in ln or '\r' in ln:
@@ -76,6 +78,7 @@ def main():
         p = parse(ln)
         if p:
             zh[p[0]] = p[1]
+            zh_trail[p[0]] = p[2]
 
     fails = []
     # 1 BOM
@@ -97,7 +100,9 @@ def main():
             if p:
                 en[p[0]] = p[1]
         empty_whitelist = {k for k, v in en.items() if v.strip() == ''}
-        real_empty = [k for k in empty if k not in empty_whitelist]
+        # 中文无冠词：*_article 键刻意留空（清除「这 …」机翻垃圾）属正常
+        article_ok = {k for k in empty if k.endswith('_article')}
+        real_empty = [k for k in empty if k not in empty_whitelist and k not in article_ok]
         print(f"[3] empty values: {len(empty)} (whitelisted-from-EN={len(set(empty)&empty_whitelist)}); real-empty={len(real_empty)}")
         if real_empty:
             print("     real-empty:", real_empty[:20]); fails.append('empty')
@@ -156,6 +161,18 @@ def main():
         for k in left[:30]:
             print(f"     {k}: {zh[k][:40]}")
         print("[7] spot-check skipped (no EN)")
+
+    # 8 doubled closing quote (corruption: value wrongly ends with a stray ")
+    # 正常 CK3 值不会以裸 " 结尾；此签名捕获 apply 工具 off-by-one 产生的 "value"" 损坏。
+    dbl = []
+    for k, v in zh.items():
+        if v.endswith('"'):
+            dbl.append(k)
+    print(f"[8] doubled closing quote (value ends with stray \"): {len(dbl)} suspect")
+    for k in dbl[:30]:
+        print(f"     {k}: value={zh[k][-12:]!r}")
+    if dbl:
+        fails.append('dblquote')
 
     print("\nRESULT:", "ALL PASS" if not fails else f"FAILS={fails}")
     sys.exit(1 if fails else 0)

@@ -3,12 +3,13 @@
 """
 将翻译映射应用到 CK3 本地化 yml（增量补丁，非整体重写）。
 - 仅改写 map 中给出的键；其余行（注释/其它键/缩进/锁号/BOM/CRLF）原样保留。
+- 支持重复键：同一 key 出现多次时，所有出现处都会被更新（取首个出现的缩进/锁号/尾随）。
 - 支持从英文源插入「中文缺失、英文有」的键（追加到文件末，带英文锁号）。
 - 值中的 " 自动转义为 ""（CK3 规则）。
 用法:
   python apply_translations.py --zh <中文yml> --map <map.json> [--en <英文yml>] [--backup]
 """
-import re, os, sys, json, argparse
+import re, os, json, argparse, time
 
 KEY_RE = re.compile(r'^(\s*)([A-Za-z][\w\x27’]*)(:\s*\d*)?(\s*)(")')
 
@@ -23,7 +24,7 @@ def extract_value(line, qpos):
         if c == '"':
             if p + 1 < n and line[p + 1] == '"':
                 val.append('"'); p += 2; continue
-            return ''.join(val), p
+            return ''.join(val), p + 1   # 返回闭引号【之后】的位置（修复 off-by-one）
         val.append(c); p += 1
     return ''.join(val), p
 
@@ -47,21 +48,21 @@ def apply_map(zh_path, map_dict, en_path=None, backup=False):
     lines = text.split(nl)
     had_trailing = text.endswith('\n') or text.endswith('\r\n')
 
-    key_to_idx = {}
+    key_to_idxs = {}
     parsed = []
     for i, line in enumerate(lines):
         p = parse_key_line(line)
         parsed.append(p)
-        if p and p['key'] not in key_to_idx:
-            key_to_idx[p['key']] = i
+        if p:
+            key_to_idxs.setdefault(p['key'], []).append(i)
 
     applied, not_found = [], []
     for key, newval in map_dict.items():
-        if key in key_to_idx:
-            i = key_to_idx[key]
-            p = parsed[i]
-            safe = str(newval).replace('"', '""')
-            lines[i] = f'{p["indent"]}{key}{p["lock"]}{p["spaces"]}"{safe}"{p["trail"]}'
+        if key in key_to_idxs:
+            for i in key_to_idxs[key]:
+                p = parsed[i]
+                safe = str(newval).replace('"', '""')
+                lines[i] = f'{p["indent"]}{key}{p["lock"]}{p["spaces"]}"{safe}"{p["trail"]}'
             applied.append(key)
         else:
             not_found.append(key)
@@ -87,10 +88,10 @@ def apply_map(zh_path, map_dict, en_path=None, backup=False):
     out = nl.join(lines)
     if had_trailing:
         out += nl
+
     if backup:
         bdir = os.path.join(os.path.dirname(os.path.abspath(zh_path)), '_backups')
         os.makedirs(bdir, exist_ok=True)
-        import time
         open(os.path.join(bdir, os.path.basename(zh_path) + '.' + str(int(time.time())) + '.bak'),
              'wb').write(raw)
 
