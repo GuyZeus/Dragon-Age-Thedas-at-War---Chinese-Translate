@@ -81,6 +81,47 @@ OVERRIDES = {
     "Milda": "米尔达", "Rurik": "鲁里克", "Sigrund": "西格隆德", "Thora": "索拉", "Ygritte": "伊格丽特",
     "Branka": "布兰卡", "Dulin": "杜林", "Endrin": "恩德林", "Gaven": "加文", "Hedda": "赫达",
     "Rica": "里卡", "Trian": "特里安", "Venarch": "韦纳克", "Whet": "维特",
+    # ===== 第二批补缺: DA 角色官方/通行译名 =====
+    "Zevran": "泽弗兰", "Oghren": "奥格伦", "Irving": "厄文", "Uldred": "乌尔德雷德",
+    "Greagoir": "格里高伊尔", "Jowan": "乔万", "Riordan": "里奥登", "Nathaniel": "纳撒尼尔",
+    "Donnic": "唐尼克", "Bodahn": "博丹", "Sandral": "桑德拉尔", "Lily": "莉莉",
+    "Fergus": "弗格斯", "Vaughan": "沃恩", "Niall": "尼尔", "Duncan": "邓肯",
+    "Howe": "豪", "Flemeth": "弗莱玛斯", "Anora": "阿诺拉", "Sten": "斯坦",
+    "Shale": "莎尔", "Anders": "安德斯", "Justice": "正义", "Sigrun": "西格伦",
+    "Aveline": "艾弗琳", "Marethari": "玛蕾莎丽", "Zathrian": "扎斯里安", "Velanna": "维兰娜",
+    "Athenril": "阿瑟尼尔", "Annamaria": "安娜玛丽亚", "Aristide": "阿里斯蒂德",
+    "Aurelian": "奥雷利安", "Baldassare": "巴尔达萨雷", "Barnabas": "巴纳巴斯",
+    "Beaulieu": "博利厄", "Adelheide": "阿德尔海德", "Aloicious": "阿洛伊修斯",
+    "Bandelor": "班德洛尔", "Andarateia": "安达拉蒂亚", "Harrowmont": "哈罗蒙特",
+    "Aeducan": "艾杜卡恩", "Trian": "特里安", "Lanaya": "兰娜雅", "Bhelen": "贝伦",
+    "Cammen": "卡门", "Gheyna": "盖娜", "Varathorn": "瓦拉索恩", "Elora": "埃洛拉",
+    "Dailish": "达利什", "Keeper": "守护者", "Warden": "守望者", "Arlessa": "女领主",
+    "Arl": "领主", "Teyrn": "提恩", "Bann": "藩王", "Ser": "爵士",
+    # ===== 第三批补缺: 通行/标准译名(常见西方人名) =====
+    "Dante": "但丁", "Earl": "厄尔", "Earnest": "欧内斯特", "Fernan": "费尔南",
+    "Fernao": "费尔南多", "Fisher": "费舍尔", "Granger": "格兰杰", "Heather": "希瑟",
+    "Keller": "凯勒", "Holden": "霍尔登", "Lloyd": "劳埃德", "Rayan": "拉延",
+    "Reiner": "赖纳", "Rupert": "鲁珀特", "Terrence": "特伦斯", "Walder": "瓦尔德",
+    "Unger": "昂格尔", "Colbert": "科尔伯特", "Crescens": "克雷森斯", "Prosper": "普罗斯珀",
+    "Hermelin": "赫梅林", "Herve": "埃尔韦", "Marceau": "马尔索", "Meursault": "默索",
+    "Deirde": "迪尔德丽", "Perrin": "佩兰", "Erlina": "埃莉娜", "Erden": "埃尔登",
+    "Ether": "埃瑟", "Galten": "加尔滕", "Osher": "奥舍", "Renke": "伦克",
+    "Ricter": "里克特", "Velker": "维尔克", "Verland": "韦兰", "Vertis": "韦尔蒂斯",
+    "Zerlinda": "泽琳达", "Jammer": "贾默", "Kelder": "凯尔德", "Keir": "基尔",
+    "Leske": "莱斯克", "Lynden": "林登", "Nester": "内斯特", "Qerth": "克尔斯",
+    "Anke": "安克", "Anwer": "安维尔", "Calpernia": "卡尔珀尼亚", "Ciskera": "奇斯凯拉",
+    "Condesa": "孔德萨", "Corimer": "科里默", "Dernal": "德纳尔", "Derren": "德伦",
+    "Farinden": "法林登", "Freyette": "弗雷特", "Fulbert": "富尔伯特", "Gherlen": "格尔伦",
+    "Hyndel": "欣德尔", "Isseya": "伊塞亚", "Jelden": "杰尔登", "Kerrwig": "克尔维格",
+    "Lantena": "兰泰纳", "Minderel": "明德雷尔", "Penteri": "彭泰里", "Perrine": "佩林",
+    "Zaldereon": "扎尔德龙", "Ceorlic": "基奥利克", "Liese": "莉泽", "Lourenco": "洛伦索",
+    "Reynerius": "雷内里乌斯", "Blanche": "布兰奇", "Elodie": "埃洛迪",
+    "Almeric": "阿尔梅里", "Celsa": "塞尔萨", "Darrian": "达里安", "Lamarr": "拉玛",
+    "Magarl": "马加尔", "Marlein": "玛琳", "Klera": "克莱拉", "Scaea": "斯卡娅",
+    "Vaea": "瓦娅", "Czibor": "齐博尔", "Kaitlyn": "凯特琳", "Cuilinn": "奎林",
+    "Bonnie": "邦妮", "Sinclair": "辛克莱尔", "Friedal": "弗里达尔", "Tara": "塔拉",
+    "Guillen": "吉列恩", "Flavia": "弗拉维娅", "Antonia": "安东尼娅", "Victoria": "维多利亚",
+    "Chloe": "克洛伊", "Faith": "费丝", "Neel": "尼尔", "Mourao": "莫朗",
 }
 
 # ---------------- 音节表 ----------------
@@ -146,6 +187,33 @@ SYLL = {
     'scha': '沙', 'sche': '谢', 'schi': '希', 'scho': '绍', 'schu': '舒',
     'tra': '特拉', 'tre': '特雷', 'tri': '特里', 'tro': '特罗', 'tru': '特鲁',
     'psa': '普萨', 'pse': '普塞', 'psi': '普西', 'pso': '普索', 'psu': '普苏',
+    # 词首 l/r 双元音与常见尾缀（Lain->莱恩, Remy->雷米, Karen->卡伦, son->森）
+    'lai': '莱', 'lay': '莱', 'len': '伦', 'lin': '琳', 'lan': '兰', 'lon': '隆',
+    'lea': '莉', 'lia': '莉娅', 'lio': '利奥', 'lor': '洛尔', 'ley': '莱', 'leo': '莱昂',
+    'rai': '赖', 'ray': '雷', 'ren': '伦', 'rin': '林', 'ran': '兰', 'ron': '龙',
+    'rei': '蕾', 'roa': '罗', 'rio': '里奥', 'rue': '吕', 'rya': '里娅', 'roy': '罗伊',
+    'son': '森', 'san': '桑', 'sin': '辛', 'sun': '孙', 'sen': '森', 'dan': '丹',
+    'ton': '顿', 'tin': '廷', 'tan': '坦', 'den': '登', 'ven': '文', 'van': '万', 'vin': '文',
+    'mar': '玛尔', 'mel': '梅尔', 'mil': '米尔', 'mor': '莫尔', 'mur': '穆尔',
+    'gal': '加尔', 'gar': '加尔', 'ger': '格尔', 'gil': '吉尔', 'gon': '贡',
+    'ber': '伯尔', 'bert': '伯特', 'hard': '哈德', 'wald': '沃尔德', 'ric': '里克',
+    'bert': '伯特', 'field': '菲尔德', 'mund': '蒙德', 'mund': '蒙德',
+    # 词首 l/r + 元音组（y 也算元音时会拉长元音组，须整段收录）
+    'lie': '莉', 'loy': '洛伊', 'lou': '卢', 'lui': '路易', 'loi': '洛伊',
+    'ree': '莉', 'rey': '雷', 'ruy': '鲁伊', 'rie': '莉', 'raya': '拉亚',
+    # C+双元音 家族（-ia/-iu/-au/-ai/-ie/-io，Ariana->阿里娅纳, Flavius->弗拉维乌斯）
+    'ria': '里娅', 'via': '维娅', 'nia': '妮娅', 'sia': '西娅', 'nea': '妮娅',
+    'cia': '西娅', 'dria': '德里娅', 'dia': '迪娅', 'tia': '蒂娅', 'thia': '蒂娅',
+    'pia': '皮娅', 'stia': '斯蒂娅', 'bia': '比娅', 'mia': '米娅', 'sea': '西娅',
+    'riu': '里乌', 'niu': '尼乌', 'liu': '利乌', 'viu': '维乌', 'giu': '吉乌',
+    'xiu': '克西乌', 'driu': '德里乌', 'siu': '西乌', 'diu': '迪乌', 'tiu': '提乌',
+    'clau': '克劳', 'fau': '福', 'vau': '沃', 'nau': '诺', 'lau': '劳', 'mou': '莫',
+    'cai': '凯', 'kai': '凯', 'fai': '法伊', 'mai': '梅', 'may': '梅', 'mae': '梅',
+    'clai': '克莱', 'sae': '塞', 'cui': '奎', 'cie': '西', 'sley': '斯莱',
+    'nie': '妮', 'die': '迪', 'gie': '吉', 'trie': '特里', 'rio': '里奥',
+    'cio': '西奥', 'fio': '菲奥', 'mio': '米奥', 'dio': '迪奥', 'moi': '莫伊',
+    'mee': '米', 'mya': '米娅', 'mui': '穆伊', 'sna': '斯纳', 'brya': '布赖',
+    'nee': '尼',
 }
 
 CULTURE_MAP = {
@@ -155,42 +223,127 @@ CULTURE_MAP = {
 }
 
 
+# 元音组 + 尾 r 音节（ar/er/ir/or/ur/ear...）→ 中文
+V_R = {'ar': '阿尔', 'er': '尔', 'ir': '伊尔', 'or': '奥尔', 'ur': '乌尔',
+       'ear': '厄尔', 'our': '奥尔', 'air': '艾尔', 'are': '阿尔', 'ire': '艾尔',
+       'ore': '奥尔', 'ure': '乌尔', 'yr': '伊尔', 'eer': '伊尔', 'ier': '伊尔'}
+
+
+def split_cons(c):
+    """把辅音簇从右往左贪心拆成 CONS 已知组合（如 ndr -> n+dr, nstr -> n+str）"""
+    if not c:
+        return []
+    if c in CONS or len(c) <= 1:
+        return [c]
+    parts = []
+    i = len(c)
+    while i > 0:
+        matched = False
+        for L in (4, 3, 2, 1):
+            if i >= L and c[i - L:i] in CONS:
+                parts.insert(0, c[i - L:i])
+                i -= L
+                matched = True
+                break
+        if not matched:
+            parts.insert(0, c[i - 1:i])
+            i -= 1
+    return parts
+
+
 def split_syl(w):
+    """按 (辅音簇列表, 元音组) 切分；元音组可吸收尾部 r；双写辅音折叠"""
     out = []
     i = 0
-    while i < len(w):
+    n = len(w)
+    while i < n:
         c = ''
-        while i < len(w) and w[i] not in 'aeiouy':
+        while i < n and w[i] not in 'aeiouy':
             c += w[i]; i += 1
         v = ''
-        while i < len(w) and w[i] in 'aeiouy':
+        while i < n and w[i] in 'aeiouy':
             v += w[i]; i += 1
-        out.append((c, v))
+        # 词尾 r 不吸收（非卷舌音，Potter->波特, Gunnar->古纳尔）；仅当 r 后跟辅音(词中)时并入元音组
+        # r 后跟词尾 l/r 时也不吸收（carl->卡+尔, 避免 卡尔尔）
+        if i < n and w[i] == 'r' and i + 1 < n and w[i + 1] not in 'aeiouy' \
+                and not (w[i + 1] in 'lr' and i + 2 == n):
+            v += 'r'; i += 1
+        # 双写辅音折叠（ll→l、nn→n 等）
+        if len(c) > 1:
+            cc = ''
+            prev = ''
+            for ch in c:
+                if ch != prev:
+                    cc += ch
+                prev = ch
+            c = cc
+        out.append((split_cons(c), v))
     return out
 
 
 def transliterate(name, culture='human', max_len=4):
+    # 贵族姓氏前缀 "of X" -> 德·X（法语式 de/d'）
+    if name.lower().startswith('of '):
+        return '德·' + transliterate(name[3:].strip(), culture, max_len)
     key = re.sub(r'[^A-Za-z]', '', name)
     if key in OVERRIDES:
         return OVERRIDES[key]
     if key.lower() in OVERRIDES:
         return OVERRIDES[key.lower()]
     w = key.lower()
+    syls = split_syl(w)
+    # 哑音词尾 e：最后一个音节 v=='e' 且前面还有音节时忽略
+    if len(syls) > 1 and syls[-1][1] == 'e' and not syls[-1][0]:
+        syls = syls[:-1]
     hans = []
-    for c, v in split_syl(w):
+    for c_list, v in syls:
         if not v:
-            if c:
+            for c in c_list:
                 han = CONS.get(c, '')
                 if han:
                     hans.append(han)
             continue
-        seg = c + v
+        # 词首 e/er：先试"辅音+e"音节（re->雷, me->梅, be->贝...）；纯 e/er 开头读"埃/埃尔"
+        # 有辅音前缀且无音节命中时（fer 等）落到常规规则（fer->费尔），不走"埃"兜底
+        if v in ('e', 'er') and len(hans) == 0:
+            seg0 = (c_list[-1] if c_list else '') + v
+            if seg0 in SYLL:
+                han = SYLL[seg0]
+            elif seg0 in DIP:
+                han = DIP[seg0]
+            elif not c_list:
+                han = '埃尔' if v == 'er' else '埃'
+            else:
+                han = None
+            if han is not None:
+                for c in c_list[:-1]:
+                    pre = CONS.get(c, '')
+                    if pre:
+                        han = pre + han
+                hans.append(han)
+                continue
+        seg = (c_list[-1] if c_list else '') + v
         if seg in SYLL:
             han = SYLL[seg]
+        elif v in V_R:
+            if c_list:
+                # 辅音+元音+r: 用 C+元音 再加"尔" (carl->卡尔, fern->费尔, gordon->戈尔登)
+                stem = c_list[-1] + v[:-1]
+                if stem in SYLL:
+                    han = SYLL[stem] + '尔'
+                else:
+                    han = CONS.get(c_list[-1], '') + '尔'
+            else:
+                han = V_R[v]
         elif v in DIP:
-            han = (CONS.get(c, '') if c else '') + DIP[v]
+            han = (CONS.get(c_list[-1], '') if c_list else '') + DIP[v]
         else:
-            han = (CONS.get(c, '') if c else '') + VOWEL.get(v[0], '')
+            han = (CONS.get(c_list[-1], '') if c_list else '') + VOWEL.get(v[0], '')
+        # 前缀辅音（除最后一个用于拼音节的外）
+        for c in c_list[:-1]:
+            pre = CONS.get(c, '')
+            if pre:
+                han = pre + han
         hans.append(han)
     res = ''.join(hans)
     if not res:
