@@ -46,7 +46,7 @@ def parse(line):
 
 def strip_tokens(s):
     s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)
-    s = re.sub(r'\[[^\]]*\|[^\]]*\]', '', s)
+    s = re.sub(r'\[[^\]]*\]', '', s)        # 所有 [...] CK3 令牌（[code|E] / [ROOT.Faith.X] / [Concept(...)|E]）
     s = re.sub(r'#[A-Za-z][^#]*#!', '', s)
     return s
 
@@ -101,7 +101,7 @@ def main():
 
     files = []
     if args.zh:
-        files = [args.zh]
+        files = [os.path.abspath(args.zh)]
     else:
         cat = args.cat or '.'
         base = os.path.join(ZH_ROOT, cat)

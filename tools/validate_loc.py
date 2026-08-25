@@ -43,7 +43,7 @@ def parse(line):
 
 def strip_tokens(s):
     s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)      # $vars$
-    s = re.sub(r'\[[^\]]*\|[^\]]*\]', '', s)     # [code|E]
+    s = re.sub(r'\[[^\]]*\]', '', s)             # 所有 [...] CK3 令牌
     s = re.sub(r'#[A-Za-z][^#]*#!', '', s)       # #weak#! / #P ..#!
     return s
 
