@@ -46,6 +46,10 @@ def norm_tok(t):
         if re.match(r'^[A-Za-z0-9_]+$', s):
             return "'" + s + "'"
         return "''"
+    # AddTextIf(条件, '文本') 的字符串字面量是显示文本（如 Thedas 纪元名），
+    # 汉化时允许翻译；条件内的 '(int32)NNN'/$VAR$ 本就不匹配纯标识符。
+    if t.startswith('[AddTextIf('):
+        return re.sub(r"'([^']*)'", lambda mo: "''", t)
     return re.sub(r"'([^']*)'", repl, t)
 
 files = []
