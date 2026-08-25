@@ -6,23 +6,20 @@ import os, re, io, json
 EN_ROOT = r"D:/steam/steamapps/workshop/content/1158310/3767974559/localization/replace/english"
 ZH_ROOT = r"D:/practice(练习)/web/Dragon-Age-Thedas-at-War---Chinese-Translate/Dragon-Age-Thedas-at-War---Chinese-Translate/localization/replace/simp_chinese"
 
-KEY_RE = re.compile(r'^\s*([A-Za-z][\w\x27’]*)\s*:\s*(?:"(.*)"|(\'.*\'))\s*$')
+KEY_RE = re.compile(r'^\s*([A-Za-z][\w\x27’.]*)\s*:\s*\d*\s*(?:"(.*)"|\'(.*)\')\s*$')
 
 def read_keys(path):
-    """读取 yml 键->值，处理 BOM/CRLF，兼容 key:0 "val" 与 key: "val" 两种格式"""
+    """读取 yml 键->值，处理 BOM/CRLF，兼容 key:0 "val" / key:2 "val" / key: "val" 与点号键"""
     keys = {}
     with io.open(path, 'r', encoding='utf-8-sig', newline='') as f:
         for ln in f:
             ln = ln.strip()
-            if not ln or ln.startswith('#') or not ln.endswith('"') and not ln.endswith("'"):
+            if not ln or ln.startswith('#'):
                 continue
-            # 处理 key:0 "value" / key: "value"
-            m = re.match(r'^([A-Za-z][\w\x27’]*)\s*:\s*0?\s*(".*")$', ln)
-            if not m:
-                m = re.match(r'^([A-Za-z][\w\x27’]*)\s*:\s*(".*")$', ln)
+            m = KEY_RE.match(ln)
             if not m:
                 continue
-            keys[m.group(1)] = m.group(2)
+            keys[m.group(1)] = m.group(2) if m.group(2) is not None else m.group(3)
     return keys
 
 def rel(p, root):
