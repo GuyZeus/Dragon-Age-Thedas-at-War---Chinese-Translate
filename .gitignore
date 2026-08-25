@@ -1,0 +1,8 @@
+# Translation working artifacts
+_backups/
+__pycache__/
+*.pyc
+*.bak
+
+# Project meta (not part of the mod)
+.workbuddy/

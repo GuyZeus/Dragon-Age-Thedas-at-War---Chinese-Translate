@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+校验 CK3 本地化 yml（每批/全量）。检查项:
+ 1. BOM 存在
+ 2. CRLF 与原文件一致（报告意外 LF-only 行数）
+ 3. 无空值（英文本就为空的键白名单豁免）
+ 4. $vars$ 完整：英文值含 $X$ 的键，中文须含同样 $X$
+ 5. CK3 令牌 [..|..] / #weak#! / #P ..#! 保留
+ 6. 无遗留英文：剔除 $vars$/[..] 后仍有 >=3 连续 ASCII 字母即报警
+ 7. spot-check：打印前若干 键|EN|ZH
+用法:
+  python validate_loc.py --zh <中文yml> [--en <英文yml>] [--spot 5]
+"""
+import re, os, sys, argparse
+
+KEY_RE = re.compile(r'^(\s*)([A-Za-z][\w\x27’]*)(:\s*\d*)?(\s*)(")')
+
+
+def extract_value(line, qpos):
+    p = qpos + 1
+    n = len(line)
+    val = []
+    while p < n:
+        c = line[p]
+        if c == '"':
+            if p + 1 < n and line[p + 1] == '"':
+                val.append('"'); p += 2; continue
+            return ''.join(val), p
+        val.append(c); p += 1
+    return ''.join(val), p
+
+
+def parse(line):
+    m = KEY_RE.match(line)
+    if not m:
+        return None
+    qpos = m.end() - 1
+    v, _ = extract_value(line, qpos)
+    return m.group(2), v
+
+
+def strip_tokens(s):
+    s = re.sub(r'\$[A-Za-z0-9_]+\$', '', s)      # $vars$
+    s = re.sub(r'\[[^\]]*\|[^\]]*\]', '', s)     # [code|E]
+    s = re.sub(r'#[A-Za-z][^#]*#!', '', s)       # #weak#! / #P ..#!
+    return s
+
+
+def load(path):
+    raw = open(path, 'rb').read()
+    bom = raw[:3] == b'\xef\xbb\xbf'
+    text = (raw[3:] if bom else raw).decode('utf-8')
+    return bom, text
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--zh', required=True)
+    ap.add_argument('--en', default=None)
+    ap.add_argument('--spot', type=int, default=5)
+    args = ap.parse_args()
+
+    zbom, ztext = load(args.zh)
+    znl = '\r\n' if '\r\n' in ztext else '\n'
+    zlines = ztext.split(znl)
+    zh = {}
+    lf_only = 0
+    for ln in zlines:
+        if '\n' in ln or '\r' in ln:
+            pass
+        if ln.endswith('\r') or ln.endswith('\n'):
+            # count lines that are LF-only (no \r) while file uses CRLF
+            if znl == '\r\n' and not ln.endswith('\r'):
+                lf_only += 1
+        p = parse(ln)
+        if p:
+            zh[p[0]] = p[1]
+
+    fails = []
+    # 1 BOM
+    print(f"[1] BOM: {'PASS' if zbom else 'FAIL (missing)'}")
+    if not zbom:
+        fails.append('BOM')
+    # 2 CRLF
+    print(f"[2] CRLF consistency: file uses {repr(znl)}; unexpected LF-only lines={lf_only}")
+    if znl == '\r\n' and lf_only > 0:
+        fails.append('CRLF')
+    # 3 empty values
+    empty = [k for k, v in zh.items() if v.strip() == '']
+    if args.en:
+        ebom, etext = load(args.en)
+        enl = '\r\n' if '\r\n' in etext else '\n'
+        en = {}
+        for ln in etext.split(enl):
+            p = parse(ln)
+            if p:
+                en[p[0]] = p[1]
+        empty_whitelist = {k for k, v in en.items() if v.strip() == ''}
+        real_empty = [k for k in empty if k not in empty_whitelist]
+        print(f"[3] empty values: {len(empty)} (whitelisted-from-EN={len(set(empty)&empty_whitelist)}); real-empty={len(real_empty)}")
+        if real_empty:
+            print("     real-empty:", real_empty[:20]); fails.append('empty')
+        # 4 $vars$
+        missing_var = []
+        for k in zh:
+            if k in en:
+                ev, zv = en[k], zh[k]
+                for m in re.findall(r'\$[A-Za-z0-9_]+\$', ev):
+                    if m not in zv:
+                        missing_var.append((k, m))
+        print(f"[4] $vars$ completeness: missing={len(missing_var)}")
+        if missing_var:
+            for k, m in missing_var[:20]:
+                print(f"     {k} missing {m}")
+            fails.append('vars')
+        # 5 CK3 tokens
+        miss_tok = []
+        for k in zh:
+            if k in en:
+                ev, zv = en[k], zh[k]
+                for m in re.findall(r'\[[^\]]*\|[^\]]*\]', ev) + re.findall(r'#[A-Za-z][^#]*#!', ev):
+                    if m not in zv:
+                        miss_tok.append((k, m))
+        print(f"[5] CK3 tokens preserved: missing={len(miss_tok)}")
+        if miss_tok:
+            for k, m in miss_tok[:20]:
+                print(f"     {k} missing {m!r}")
+            fails.append('token')
+        # 6 leftover English
+        left = []
+        for k, v in zh.items():
+            s = strip_tokens(v)
+            for w in re.findall(r'[A-Za-z]{3,}', s):
+                left.append((k, w)); break
+        print(f"[6] leftover-English heuristic: {len(left)} suspect")
+        for k, w in left[:30]:
+            print(f"     {k}: {w!r}  (zh={zh[k][:40]})")
+        if left:
+            fails.append('english')
+        # 7 spot-check
+        print(f"[7] spot-check (first {args.spot}):")
+        for i, k in enumerate(list(zh.keys())[:args.spot]):
+            ev = en.get(k, '?')
+            print(f"     {k}\n       EN: {ev[:60]}\n       ZH: {zh[k][:60]}")
+    else:
+        print(f"[3] empty values: {len(empty)} (no EN given, cannot whitelist)")
+        if empty:
+            print("     empty:", empty[:20])
+        left = []
+        for k, v in zh.items():
+            s = strip_tokens(v)
+            if re.search(r'[A-Za-z]{3,}', s):
+                left.append(k)
+        print(f"[6] leftover-English heuristic: {len(left)} suspect (no EN given)")
+        for k in left[:30]:
+            print(f"     {k}: {zh[k][:40]}")
+        print("[7] spot-check skipped (no EN)")
+
+    print("\nRESULT:", "ALL PASS" if not fails else f"FAILS={fails}")
+    sys.exit(1 if fails else 0)
+
+
+if __name__ == '__main__':
+    main()
